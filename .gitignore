@@ -1,0 +1,30 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+_pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data files
+data/gtfs_static/
+data/processed/
+data/interim/
+
+# output files
+outputs/profiling_reports/
+
+# Environment variables
+.env
+.env.*
+
+# vS Code settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
