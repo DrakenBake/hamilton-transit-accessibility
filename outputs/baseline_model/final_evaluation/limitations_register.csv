@@ -1,0 +1,9 @@
+limitation,impact,mitigation
+Census–GTFS temporal mismatch,Prevents causal or contemporaneous interpretation,Describe findings as cross-period screening
+Scheduled service only,Does not capture actual service reliability,Use observed operations data if available
+Zero accessibility percentile threshold,Cannot distinguish low positive service levels,Test positive-service thresholds
+Single spatial catchment methodology,Results depend on geographic assignment rules,Recalculate alternative catchment scenarios
+Single reference GTFS date,Service variation across dates is untested,Evaluate additional valid service dates
+Unverified coverage definition,Coverage screening changes the gap set,Verify upstream calculation and interpretation
+Census tract aggregation,Within-tract variation is not represented,Consider finer geographic units if feasible
+No independent outcome labels,Predictive accuracy cannot be evaluated,Use robustness metrics and external review

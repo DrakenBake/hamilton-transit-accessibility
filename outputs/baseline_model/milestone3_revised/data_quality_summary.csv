@@ -1,0 +1,6 @@
+check,passed,failed
+Growth values reconcile within tolerance,150,0
+Accessible service fields valid,150,0
+Coverage percentages within 0–100,139,11
+Core modelling eligible,139,11
+90% coverage-screen eligible,63,87

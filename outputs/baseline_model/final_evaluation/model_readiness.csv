@@ -1,0 +1,13 @@
+requirement,status
+Integrated census and GTFS data,Complete
+Model-ready feature dataset,Complete
+Working baseline classification,Complete
+Internal classification validation,Complete
+Percentile sensitivity analysis,Complete
+Alternative indicator evaluation,Complete
+Spatial mapping and export,Complete
+Alternative catchment sensitivity,Outstanding
+Alternative service-date sensitivity,Outstanding
+Coverage indicator definition verified,Outstanding
+GitHub README and execution instructions,Review required
+Milestone report and demonstration video,Review required

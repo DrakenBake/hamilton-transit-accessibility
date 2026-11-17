@@ -1,0 +1,3 @@
+variable,valid_count,invalid_count,minimum,maximum
+stop_coverage_pct,150,0,0.0,100.0
+service_coverage_pct,150,0,0.0,100.0

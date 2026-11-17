@@ -1,0 +1,6 @@
+method,strength,limitation,project_role
+Percentile rule-based baseline,Transparent and reproducible,Sensitive to thresholds and zero ties,Primary baseline
+Nearest-stop proximity,Simple geographic accessibility proxy,Does not directly measure service frequency,Spatial diagnostic
+"Departures per 1,000 residents",Accounts for population size,Sensitive to small denominators,Sensitivity analysis
+Cumulative-opportunity accessibility,Measures reachable destinations,Requires routing and destination data,Future methodological extension
+Continuous accessibility scoring,Preserves indicator variation,Does not directly produce gap categories,Potential future comparison

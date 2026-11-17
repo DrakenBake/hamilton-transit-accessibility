@@ -1,0 +1,16 @@
+{
+    "census_tracts": 150,
+    "growth_threshold_pct": 6.783626544140938,
+    "accessibility_threshold_departures": 0.0,
+    "growth_transit_gap_tracts": 11,
+    "growth_transit_gap_pct": 7.333333333333333,
+    "stable_reference_gap_tracts": 10,
+    "threshold_scenarios": 9,
+    "minimum_scenario_gap_count": 10,
+    "maximum_scenario_gap_count": 12,
+    "gap_tracts_nearest_stop_over_800m": 6,
+    "gap_tracts_below_90pct_coverage": 11,
+    "spatial_validation_passed": true,
+    "mapping_export_validation_passed": true,
+    "evaluation_validation_passed": true
+}

@@ -1,0 +1,13 @@
+measure,value
+csv_records,150
+csv_columns,23
+csv_unique_tracts,150
+spatial_records,150
+spatial_unique_tracts,150
+expected_tracts,150
+csv_spatial_id_match,True
+missing_csv_values,0
+available_candidate_variables,12
+missing_spatial_geometries,0
+invalid_spatial_geometries,0
+spatial_crs,EPSG:26917

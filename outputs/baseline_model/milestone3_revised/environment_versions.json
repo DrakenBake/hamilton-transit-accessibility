@@ -1,0 +1,9 @@
+{
+  "python": "3.13.17",
+  "pandas": "2.3.3",
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.0",
+  "geopandas": "1.2.0",
+  "shapely": "2.2.0",
+  "pyproj": "3.8.0"
+}

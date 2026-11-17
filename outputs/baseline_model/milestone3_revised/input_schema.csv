@@ -1,0 +1,9 @@
+column,dtype,missing_count
+CTUID,string,0
+population_2016,float64,0
+population_2021,float64,0
+population_growth_pct_calculated,float64,0
+accessible_boardable_departures,int64,0
+accessible_boardable_route_count,int64,0
+accessible_boarding_stops,int64,0
+service_coverage_pct,float64,0

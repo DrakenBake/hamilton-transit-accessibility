@@ -1,0 +1,4 @@
+scenario,tract_count,gap_count,retained_reference_gaps,jaccard
+"90% coverage, fixed thresholds",63,0,0,0.0
+"90% coverage, recalibrated",63,3,0,0.0
+"Departures per 1,000 residents",139,11,11,1.0

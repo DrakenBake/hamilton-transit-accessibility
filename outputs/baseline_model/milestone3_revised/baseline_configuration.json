@@ -1,0 +1,21 @@
+{
+  "source_csv": "outputs\\census_transit_integration\\data\\hamilton_census_transit_integrated.csv",
+  "source_geopackage": "outputs\\census_transit_integration\\data\\hamilton_census_transit_integrated.gpkg",
+  "census_period": "2016\u20132021",
+  "gtfs_reference_year": 2026,
+  "service_day": "Tuesday (verify actual date in upstream GTFS notebook)",
+  "growth_column": "population_growth_pct_calculated",
+  "access_column": "accessible_boardable_departures",
+  "growth_percentile": 75,
+  "access_percentile": 25,
+  "coverage_screen_pct": 90.0,
+  "growth_reconciliation_tolerance_pct_points": 0.01,
+  "expected_tracts": 150,
+  "model_type": "deterministic_rule_based_screening",
+  "observed_tract_count": 150,
+  "eligible_tract_count": 139,
+  "growth_threshold_pct": 6.598630472830527,
+  "access_threshold_departures": 0.0,
+  "reference_gap_count": 11,
+  "spatial_status": "validated_and_exported"
+}

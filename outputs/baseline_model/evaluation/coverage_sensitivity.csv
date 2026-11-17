@@ -1,0 +1,4 @@
+scenario,tract_count,growth_threshold,access_threshold,baseline_gap_count,scenario_gap_count,retained_baseline_gaps,new_gap_tracts,lost_baseline_gaps,baseline_retention_pct,jaccard_similarity
+Full baseline,150,6.783626544140938,0.0,11,11,11,0,0,100.0,1.0
+90% coverage — fixed thresholds,74,6.783626544140938,0.0,11,0,0,0,11,0.0,0.0
+90% coverage — recalibrated,74,6.602084697493108,184.5,11,3,0,3,11,0.0,0.0

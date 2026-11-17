@@ -1,0 +1,10 @@
+validation_check,passed
+Nine threshold scenarios generated,True
+All scenarios contain 150 tracts,True
+Reference scenario present,True
+Reference scenario identifies 11 gaps,True
+Reference gap set preserved,True
+Stability calculated for 150 tracts,True
+Coverage scenarios generated,True
+Normalized scenarios generated,True
+Spatial proxy scenarios generated,True

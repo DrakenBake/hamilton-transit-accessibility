@@ -1,0 +1,6 @@
+category,tract_count
+Total census tracts,150
+Core model eligible,150
+Core model ineligible,0
+Eligible under 90% coverage screen,74
+Core eligible but below coverage screen,76

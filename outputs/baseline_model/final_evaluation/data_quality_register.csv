@@ -1,0 +1,8 @@
+issue,observed,treatment,status
+Zero scheduled departures,54 of 150 census tracts,Retained in primary baseline,Documented
+Population growth outliers,Extreme growth observations present,Retained and flagged,Documented
+Departure distribution skewness,Strong right-skew,Log transformation for visualization,Documented
+Small population denominators,Two tracts below 500 residents,Sensitivity analysis completed,Evaluated
+Coverage-screen interpretation,All 11 gaps below 90% coverage,Retain all tracts; evaluate screen separately,Definition requires verification
+GTFS service-date uncertainty,Single reference Tuesday,Document temporal limitation,Alternative dates not tested
+Spatial catchment assumptions,Single upstream catchment methodology,Nearest-stop proximity comparison,Alternative catchments not tested

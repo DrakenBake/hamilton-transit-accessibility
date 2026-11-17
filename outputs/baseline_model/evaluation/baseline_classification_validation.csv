@@ -1,0 +1,10 @@
+validation_check,passed
+150 census tracts retained,True
+Unique CTUIDs,True
+All categories valid,True
+All eligible tracts classified,True
+Ineligible tracts unclassified,True
+Gap category satisfies thresholds,True
+All labels match classification rules,True
+Category totals equal dataset size,True
+Zero-departure tracts classified as low access,True

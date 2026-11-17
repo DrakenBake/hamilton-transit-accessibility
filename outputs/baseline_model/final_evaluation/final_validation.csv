@@ -1,0 +1,10 @@
+validation_check,passed
+150 census tracts retained,True
+Baseline CTUIDs unique,True
+11 reference gaps identified,True
+10 reference gaps stable,True
+Nine threshold scenarios evaluated,True
+Spatial validation passed,True
+Mapping export validation passed,True
+Evaluation validation passed,True
+Classification totals equal 150,True

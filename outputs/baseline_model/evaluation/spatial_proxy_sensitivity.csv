@@ -1,0 +1,4 @@
+distance_threshold_m,baseline_gap_count,scenario_gap_count,retained_baseline_gaps,new_gap_tracts,lost_baseline_gaps,baseline_retention_pct,jaccard_similarity
+400,11,10,10,0,1,90.9090909090909,0.9090909090909091
+800,11,6,6,0,5,54.54545454545454,0.5454545454545454
+1200,11,3,3,0,8,27.27272727272727,0.2727272727272727

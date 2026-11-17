@@ -1,0 +1,4 @@
+variable,lower_bound,upper_bound,outlier_count
+population_growth_pct_calculated,-11.886724541529547,17.98583719554323,19
+accessible_boardable_departures,-1067.625,1779.375,7
+nearest_stop_distance_m,-374.33254074461763,912.3457697821192,22

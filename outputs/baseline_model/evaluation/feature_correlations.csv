@@ -1,0 +1,5 @@
+accessibility_variable,n,spearman_rho,p_value
+accessible_boardable_departures,150,0.16428036922189534,0.04455266120086621
+departures_per_1000_residents,150,0.1515621674355755,0.06410743825944128
+accessible_boardable_route_count,150,0.16392241278645275,0.04502549717853874
+nearest_stop_distance_m,150,-0.18440480412897117,0.02388311124518836

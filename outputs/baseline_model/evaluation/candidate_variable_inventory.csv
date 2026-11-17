@@ -1,0 +1,15 @@
+variable,available,status
+CTUID,True,Available
+population_2016,True,Available
+population_2021,True,Available
+population_growth_pct,False,Not Found
+population_growth_pct_calculated,True,Available
+population_density_2021,True,Available
+accessible_stop_count,True,Available
+accessible_boarding_stops,True,Available
+accessible_route_count,True,Available
+accessible_boardable_route_count,True,Available
+accessible_scheduled_arrivals,True,Available
+accessible_boardable_departures,True,Available
+nearest_stop_distance_m,True,Available
+stop_service_coverage,False,Not Found

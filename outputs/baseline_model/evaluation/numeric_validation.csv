@@ -1,0 +1,10 @@
+variable,missing_count,invalid_conversion_count,zero_count,negative_count
+population_2016,0,0,0,0
+population_2021,0,0,0,0
+population_growth_pct_calculated,0,0,0,43
+accessible_boardable_departures,0,0,54,0
+accessible_boardable_route_count,0,0,54,0
+accessible_boarding_stops,0,0,54,0
+nearest_stop_distance_m,0,0,0,0
+stop_coverage_pct,0,0,6,0
+service_coverage_pct,0,0,8,0

@@ -1,0 +1,11 @@
+validation_check,passed
+150 census tracts retained,True
+Unique CTUIDs,True
+No missing CTUIDs,True
+Population growth complete,True
+Scheduled departures complete,True
+Scheduled departures nonnegative,True
+54 zero-departure tracts retained,True
+Log transformation reconciles,True
+All tracts core eligible,True
+Outlier flags available,True

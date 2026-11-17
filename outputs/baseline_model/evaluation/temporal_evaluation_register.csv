@@ -1,0 +1,5 @@
+evaluation,status,requirement
+Reference Tuesday,Baseline available,Confirm selected date and validated service calendar
+Alternative weekday,Not yet tested,Recalculate tract-level scheduled departures
+Weekend service,Not yet tested,Apply weekend GTFS service definitions
+Seasonal variation,Not yet tested,Compare valid dates within feed coverage

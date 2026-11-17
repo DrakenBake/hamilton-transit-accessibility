@@ -1,0 +1,9 @@
+evaluation_component,status,output
+Threshold sensitivity,Completed,threshold_sensitivity_df
+Tract classification stability,Completed,tract_stability_df
+Coverage-screen sensitivity,Completed,coverage_sensitivity_df
+Alternative accessibility measure,Completed,normalized_sensitivity_df
+Population denominator sensitivity,Completed,population_sensitivity_df
+Nearest-stop proximity proxy,Completed,spatial_proxy_sensitivity_df
+Alternative catchment radius,Requires upstream recalculation,Not yet available
+Alternative GTFS service dates,Requires upstream recalculation,Not yet available
