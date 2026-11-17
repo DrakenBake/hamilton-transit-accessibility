@@ -1,0 +1,4 @@
+Variable,Skewness,Interpretation
+population_2021,0.5210407001245373,Moderately right-skewed
+occupied_dwellings_2021,0.262984527120306,Approximately symmetric
+total_dwellings_2021,0.31045470727000596,Approximately symmetric

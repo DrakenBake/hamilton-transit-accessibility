@@ -1,0 +1,4 @@
+Variable,Lower Bound,Upper Bound,Outlier Count,Outlier Percentage
+population_2021,115.5,7405.5,5,3.3333333333333335
+occupied_dwellings_2021,67.5,2833.5,4,2.666666666666667
+total_dwellings_2021,-40.25,3093.75,2,1.3333333333333335

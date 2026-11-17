@@ -1,0 +1,11 @@
+Validation Measure,Result
+Total Hamilton boundary CTUID,150.0
+Total growth dataset CTUID,205.0
+Matching CTUID,150.0
+Unmatched boundary CTUID,0.0
+Unmatched growth CTUID,55.0
+Duplicate boundary CTUID,0.0
+Duplicate growth CTUID,0.0
+Missing boundary CTUID,0.0
+Missing growth CTUID,0.0
+Geographic match rate (%),100.0

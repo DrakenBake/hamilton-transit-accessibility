@@ -1,0 +1,4 @@
+Variable,Total Records,Missing Values,Negative Values,Zero Values,Unique Values
+population_2021,150,0,0,0,145
+occupied_dwellings_2021,150,0,0,1,142
+total_dwellings_2021,150,0,0,1,145

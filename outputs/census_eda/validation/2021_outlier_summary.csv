@@ -1,0 +1,4 @@
+Variable,Q1,Q3,IQR,Lower Bound,Upper Bound,Outlier Count
+population_2021,2849.25,4671.75,1822.5,115.5,7405.5,5
+occupied_dwellings_2021,1104.75,1796.25,691.5,67.5,2833.5,4
+total_dwellings_2021,1135.0,1918.5,783.5,-40.25,3093.75,2
