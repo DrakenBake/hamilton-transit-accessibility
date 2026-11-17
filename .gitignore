@@ -7,8 +7,16 @@ env/
 _pycache__/
 *.pyc
 
+# Jupyter Notebook
+04_census_data_explorationDNU.ipynb
+06_census_geography_validation.ipynb
+
+# Backup folder containing old Jupyter notebooks
+/notebooks/archive/
+
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
+
 
 # Data files
 data/gtfs_static/
@@ -17,6 +25,10 @@ data/interim/
 
 # output files
 outputs/profiling_reports/
+outputs/GTFS_documents_images/
+outputs/figures/
+outputs/tables/
+outputs/census/
 
 # Environment variables
 .env
@@ -28,3 +40,7 @@ outputs/profiling_reports/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Logs
+
+# archive files
