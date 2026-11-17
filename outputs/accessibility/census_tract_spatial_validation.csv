@@ -1,0 +1,8 @@
+validation_check,issue_count,passed
+Census tract count differs from 150,0,True
+Missing CTUID,0,True
+Duplicate CTUID,0,True
+Missing geometry,0,True
+Empty geometry,0,True
+Invalid geometry,0,True
+Non-positive tract area,0,True

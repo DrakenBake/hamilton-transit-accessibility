@@ -1,0 +1,5 @@
+validation_check,observed,expected,passed
+Total stop records,2381,2381,True
+Unique stop identifiers,2381,2381,True
+Assigned and unassigned reconciliation,2381,2381,True
+Unassigned stops match coverage check,48,48,True

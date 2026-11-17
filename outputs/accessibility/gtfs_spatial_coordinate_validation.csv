@@ -1,0 +1,9 @@
+validation_check,issue_count,passed
+Missing latitude,0,True
+Missing longitude,0,True
+Latitude outside valid range,0,True
+Longitude outside valid range,0,True
+Duplicate stop IDs,0,True
+Missing scheduled arrivals,0,True
+Negative scheduled arrivals,0,True
+Negative route counts,0,True
