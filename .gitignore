@@ -1,3 +1,9 @@
+# Visual Studio temporary files
+.vs/
+
+# VS Code local settings
+.vscode/
+
 # Python virtual environments
 .venv/
 venv/
@@ -6,6 +12,10 @@ env/
 # Python cache files
 _pycache__/
 *.pyc
+
+# Raw Census and GTFS datasets
+data/census/
+data/gtfs/
 
 # Jupyter Notebook
 04_census_data_explorationDNU.ipynb
@@ -16,7 +26,6 @@ _pycache__/
 
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
-
 
 # Data files
 data/gtfs_static/
@@ -44,3 +53,16 @@ Thumbs.db
 # Logs
 
 # archive files
+archive/
+
+# Generated intermediate datasets
+outputs/cleaned_gtfs/
+outputs/backup/
+
+# Temporary profiling reports
+outputs/profiling_reports/temp/
+
+# Large generated spatial datasets
+*.gpkg
+
+# Keep notebooks, scripts and documentation tracked
