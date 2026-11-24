@@ -54,6 +54,7 @@ Thumbs.db
 
 # archive files
 archive/
+outputs/figures/archive/
 
 # Generated intermediate datasets
 outputs/cleaned_gtfs/
