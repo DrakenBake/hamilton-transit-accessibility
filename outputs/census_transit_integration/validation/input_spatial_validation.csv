@@ -1,0 +1,3 @@
+dataset,records,CRS,missing_geometry,empty_geometry,invalid_geometry
+Census,150,EPSG:3347,0,0,0
+Boundaries,150,EPSG:26917,0,0,0

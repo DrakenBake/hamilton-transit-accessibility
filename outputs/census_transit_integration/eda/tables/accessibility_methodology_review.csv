@@ -1,0 +1,6 @@
+indicator,definition_to_verify,upstream_rule,status
+accessible_stop_count,Which stops qualify as accessible?,Pending verification,Review
+accessible_boardable_route_count,Are routes counted using stops inside tracts or reachable stops?,Pending verification,Review
+nearest_stop_distance_m,Distance from which tract reference point or geometry?,Pending verification,Review
+stop_coverage_pct,Which stop buffers and tract area denominator are used?,Pending verification,Review
+service_coverage_pct,Are buffers restricted to stops with verified scheduled service?,Pending verification,Review

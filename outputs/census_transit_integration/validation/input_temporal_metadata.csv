@@ -1,0 +1,7 @@
+item,value,verification_status
+Census reference year,2021,Identified
+Population growth period,2016–2021,Verify geographic comparability
+Transit source file,hamilton_tract_transit_accessibility_2026_11_03.csv,Identified
+GTFS service date,Not yet confirmed from source metadata,Requires verification
+GTFS service day,Tuesday — intended analytical day,Requires verification
+Calendar exceptions,Expected to be applied in upstream processing,Requires verification

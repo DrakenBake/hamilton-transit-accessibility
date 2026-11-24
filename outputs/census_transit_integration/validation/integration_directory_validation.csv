@@ -1,0 +1,9 @@
+directory,path,exists,status
+Project root,E:\CIND_820_Big_Data_Analytics_Project\Hamilton_Trans_Access,True,PASS
+Notebooks,E:\CIND_820_Big_Data_Analytics_Project\Hamilton_Trans_Access\notebooks,True,PASS
+Census data,E:\CIND_820_Big_Data_Analytics_Project\Hamilton_Trans_Access\census_data,False,MISSING
+Outputs,E:\CIND_820_Big_Data_Analytics_Project\Hamilton_Trans_Access\outputs,True,PASS
+Integrated datasets,E:\CIND_820_Big_Data_Analytics_Project\Hamilton_Trans_Access\outputs\census_transit_integration\data,True,PASS
+Validation reports,E:\CIND_820_Big_Data_Analytics_Project\Hamilton_Trans_Access\outputs\census_transit_integration\validation,True,PASS
+Figures,E:\CIND_820_Big_Data_Analytics_Project\Hamilton_Trans_Access\outputs\census_transit_integration\figures,True,PASS
+Statistical tables,E:\CIND_820_Big_Data_Analytics_Project\Hamilton_Trans_Access\outputs\census_transit_integration\tables,True,PASS

@@ -1,0 +1,4 @@
+scenario,agreement_with_primary_pct,jaccard_similarity,tracts_added,tracts_removed
+Strict (<10%),63.64,0.3333,0,4
+Primary (<25%),100.0,1.0,0,0
+Broader (<50%),81.82,0.75,2,0

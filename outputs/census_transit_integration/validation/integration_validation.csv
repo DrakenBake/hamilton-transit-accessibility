@@ -1,0 +1,7 @@
+validation_check,observed,expected,passed
+Integrated record count,150,150,True
+Unique CTUID count,150,150,True
+Unmatched census tracts,0,0,True
+Duplicate CTUID,0,0,True
+Missing transit values,0,0,True
+Missing geometry,0,0,True

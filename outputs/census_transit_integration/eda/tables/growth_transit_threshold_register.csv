@@ -1,0 +1,5 @@
+indicator,classification,method,threshold
+population_growth_pct_calculated,High growth,75th percentile,6.783626544140938
+accessible_scheduled_arrivals,Low accessibility,25th percentile,0.0
+accessible_scheduled_arrivals,Zero scheduled service,Zero arrivals,0.0
+accessible_scheduled_arrivals,Alternative low accessibility,Median,154.0

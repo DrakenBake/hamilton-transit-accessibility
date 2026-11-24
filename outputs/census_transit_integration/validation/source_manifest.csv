@@ -1,0 +1,4 @@
+dataset,path,sha256,bytes,modified_utc
+Census population growth,outputs\spatial\hamilton_population_growth_2021_ct.gpkg,16d607c869f561b328fa4da8774b6e9408afa99ae16871e5f157beeea3ba75f3,794624,2026-11-04T18:58:27.356611490+00:00
+Transit accessibility,outputs\accessibility\hamilton_tract_transit_accessibility_2026_11_03.csv,83a9c41b223465189ac8fdd380649568e3510b870688012d38d646d065513712,12163,2026-11-15T02:51:04.901050329+00:00
+2021 census tract boundaries,outputs\spatial\hamilton_2021_verified_tracts.gpkg,409370ddeb8ae51c57d2adc37aa86f49f61762beb571bed75aebdd4c3050782e,782336,2026-10-23T13:38:03.769186258+00:00

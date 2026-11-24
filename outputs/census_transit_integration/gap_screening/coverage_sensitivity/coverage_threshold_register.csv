@@ -1,0 +1,4 @@
+scenario,coverage_threshold_pct,comparison_operator,description
+Strict (<10%),10.0,<,Flag tract if service coverage is below 10%
+Primary (<25%),25.0,<,Flag tract if service coverage is below 25%
+Broader (<50%),50.0,<,Flag tract if service coverage is below 50%

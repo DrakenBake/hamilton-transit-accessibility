@@ -1,0 +1,5 @@
+stability_category,tract_count
+Flagged at 25% and 50%,4
+Not flagged under tested thresholds,3
+Flagged under all thresholds,2
+Flagged only at 50%,2

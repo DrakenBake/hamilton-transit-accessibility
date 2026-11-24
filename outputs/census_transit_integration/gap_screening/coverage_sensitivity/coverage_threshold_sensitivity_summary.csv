@@ -1,0 +1,4 @@
+scenario,coverage_threshold_pct,flagged_tracts,flagged_pct_of_11,population_2021_in_flagged_tracts
+Strict (<10%),10.0,2,18.18,11514
+Primary (<25%),25.0,6,54.55,30033
+Broader (<50%),50.0,8,72.73,36429

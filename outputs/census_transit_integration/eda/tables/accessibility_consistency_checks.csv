@@ -1,0 +1,5 @@
+check,count
+Zero routes but positive arrivals,0
+Zero routes but positive boardable departures,0
+Zero routes but positive boarding stops,0
+Zero routes but >=90% service coverage,11

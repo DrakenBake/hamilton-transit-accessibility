@@ -1,0 +1,4 @@
+dataset,records,columns,CTUID_present,geometry_present
+Census,150,17,True,True
+Transit,150,10,True,False
+Boundaries,150,9,True,True

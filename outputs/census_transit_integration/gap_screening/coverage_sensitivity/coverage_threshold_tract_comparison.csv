@@ -1,0 +1,12 @@
+CTUID,population_growth_pct_calculated,population_2021,service_coverage_pct,gap_coverage_lt10,gap_coverage_lt25,gap_coverage_lt50,threshold_stability_category
+5370100.04,30.352413933591365,6399.0,0.0,True,True,True,Flagged under all thresholds
+5370100.05,10.666378191259197,5115.0,0.0,True,True,True,Flagged under all thresholds
+5370100.03,61.46847228099873,7631.0,13.04871124181844,False,True,True,Flagged at 25% and 50%
+5370140.08,157.76935571196535,4761.0,14.152476774004288,False,True,True,Flagged at 25% and 50%
+5370140.05,41.86975629244906,3551.0,17.509644521550342,False,True,True,Flagged at 25% and 50%
+5370065.00,6.8879668049792535,2576.0,20.112781419537267,False,True,True,Flagged at 25% and 50%
+5370123.02,21.21750722061764,5456.0,39.56410985071151,False,False,True,Flagged only at 50%
+5370068.00,9.684947491248542,940.0,39.72710135520801,False,False,True,Flagged only at 50%
+5370120.04,33.030252934369315,8047.0,53.05727560241539,False,False,False,Not flagged under tested thresholds
+5370080.03,32.60766682442026,8406.0,67.79491326038203,False,False,False,Not flagged under tested thresholds
+5370080.05,20.75657432147377,8587.0,73.38411948724244,False,False,False,Not flagged under tested thresholds

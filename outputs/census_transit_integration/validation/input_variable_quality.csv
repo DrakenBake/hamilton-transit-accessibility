@@ -1,0 +1,16 @@
+dataset,variable,dtype,missing_count,nonnumeric_count,status
+Census,population_2016,float64,0,0,PASS
+Census,population_2021,float64,0,0,PASS
+Census,population_growth_pct_calculated,float64,0,0,PASS
+Census,population_density_2021,float64,0,0,PASS
+Census,total_dwellings_2021,float64,0,0,PASS
+Census,occupied_dwellings_2021,float64,0,0,PASS
+Transit,accessible_stop_count,int64,0,0,PASS
+Transit,accessible_boarding_stops,int64,0,0,PASS
+Transit,accessible_route_count,int64,0,0,PASS
+Transit,accessible_boardable_route_count,int64,0,0,PASS
+Transit,accessible_scheduled_arrivals,int64,0,0,PASS
+Transit,accessible_boardable_departures,int64,0,0,PASS
+Transit,nearest_stop_distance_m,float64,0,0,PASS
+Transit,stop_coverage_pct,float64,0,0,PASS
+Transit,service_coverage_pct,float64,0,0,PASS

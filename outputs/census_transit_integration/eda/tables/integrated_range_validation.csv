@@ -1,0 +1,15 @@
+variable,check,issue_count
+population_2016,Negative values,0
+population_2021,Negative values,0
+population_density_2021,Negative values,0
+total_dwellings_2021,Negative values,0
+occupied_dwellings_2021,Negative values,0
+accessible_stop_count,Negative values,0
+accessible_boarding_stops,Negative values,0
+accessible_route_count,Negative values,0
+accessible_boardable_route_count,Negative values,0
+accessible_scheduled_arrivals,Negative values,0
+accessible_boardable_departures,Negative values,0
+nearest_stop_distance_m,Negative values,0
+stop_coverage_pct,Outside 0–100%,0
+service_coverage_pct,Outside 0–100%,0

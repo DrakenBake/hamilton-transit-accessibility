@@ -1,0 +1,10 @@
+variable,role
+population_growth_pct_calculated,Population growth indicator
+accessible_scheduled_arrivals,Primary transit accessibility indicator
+accessible_boardable_route_count,Supporting transit accessibility indicator
+accessible_boardable_departures,Supporting transit accessibility indicator
+accessible_scheduled_arrivals,Supporting transit accessibility indicator
+accessible_boarding_stops,Supporting transit accessibility indicator
+nearest_stop_distance_m,Supporting transit accessibility indicator
+stop_coverage_pct,Supporting transit accessibility indicator
+service_coverage_pct,Supporting transit accessibility indicator

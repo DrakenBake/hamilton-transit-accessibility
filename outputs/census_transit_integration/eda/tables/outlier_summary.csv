@@ -1,0 +1,6 @@
+variable,lower_bound,upper_bound,outlier_count,outlier_pct
+population_growth_pct_calculated,-11.886724541529547,17.98583719554323,19,12.666666666666668
+population_density_2021,-3011.7999999999993,8425.8,6,4.0
+accessible_scheduled_arrivals,-1067.625,1779.375,7,4.666666666666667
+accessible_scheduled_arrivals,-1067.625,1779.375,7,4.666666666666667
+nearest_stop_distance_m,-374.33254074461763,912.3457697821192,22,14.666666666666666

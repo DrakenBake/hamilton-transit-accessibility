@@ -1,0 +1,5 @@
+scenario,flagged_tracts,flagged_pct,agreement_with_primary_pct,jaccard_similarity
+"Primary: Q75 growth, Q25 arrivals",11,7.33,100.0,1.0
+"Broader growth: median growth, Q25 arrivals",21,14.0,93.33,0.5238
+"Broader accessibility: Q75 growth, median arrivals",16,10.67,96.67,0.6875
+"Alternative: Q75 growth, zero boardable routes",11,7.33,100.0,1.0
