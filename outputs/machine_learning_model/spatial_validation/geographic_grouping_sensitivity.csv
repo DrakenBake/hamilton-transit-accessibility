@@ -1,0 +1,4 @@
+n_groups,min_validation_n,max_validation_n,min_validation_positives,max_validation_positives,folds_without_positives,single_class_training_folds
+3,16,54,1,5,0,0
+4,9,54,1,4,0,0
+5,3,53,0,4,1,0

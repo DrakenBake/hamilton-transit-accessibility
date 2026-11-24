@@ -1,0 +1,36 @@
+{
+  "notebook": "13_machine_learning_model_development_evaluation",
+  "source_relative_path": "outputs\\census_transit_integration\\data\\hamilton_census_transit_integrated.csv",
+  "source_sha256": "c4060af082ebfa55380b3dbc1ce445363d0a14362d6226ead7af689bcc2732de",
+  "n_tracts": 150,
+  "positive_rule_labels": 11,
+  "growth_percentile": 75,
+  "access_percentile": 25,
+  "growth_threshold": 6.783626544140938,
+  "access_threshold": 0.0,
+  "features": [
+    "accessible_boardable_route_count",
+    "accessible_boarding_stops",
+    "nearest_stop_distance_m",
+    "stop_coverage_pct",
+    "service_coverage_pct",
+    "population_density_2021",
+    "land_area_km2",
+    "total_dwellings_2021",
+    "occupied_dwellings_2021"
+  ],
+  "random_seed": 42,
+  "split": "stratified random 75/25",
+  "cv_folds_on_training": 5,
+  "cv_splitter": "StratifiedKFold(shuffle=True, random_state=42)",
+  "selected_model": "Logistic regression",
+  "classification_threshold": 0.5,
+  "interpretation": "Conditional reproduction of rule-derived Growth\u2013Transit Gap classifications",
+  "environment": {
+    "python": "3.13.17",
+    "pandas": "2.3.3",
+    "numpy": "2.3.5",
+    "scikit_learn": "1.9.1",
+    "joblib": "1.6.0"
+  }
+}

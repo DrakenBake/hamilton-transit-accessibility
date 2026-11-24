@@ -1,0 +1,9 @@
+component,status,verification
+Analytical dataset integrity,Pass,Automated
+Saved model artifact loading,Pass,Automated
+Selected model prediction consistency,Pass,Automated
+Evaluation output availability,Pass,Automated
+Clean-kernel notebook execution,Pending,Manual
+Source data and licenses documented,Pending,Manual
+GitHub README and run instructions,Pending,Manual
+Milestone 3 report and demonstration,Pending,Manual

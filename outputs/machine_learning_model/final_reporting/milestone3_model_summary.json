@@ -1,0 +1,34 @@
+{
+    "project": "Hamilton Transit Accessibility",
+    "milestone": 3,
+    "selected_model": "Logistic regression",
+    "classification_threshold": 0.5,
+    "analytical_tracts": 150,
+    "training_tracts": 112,
+    "holdout_tracts": 38,
+    "positive_training_cases": 8,
+    "positive_holdout_cases": 3,
+    "predictor_count": 9,
+    "stratified_cv": {
+        "balanced_accuracy": 0.8278571428571428,
+        "recall": 0.8,
+        "f1": 0.5111111111111111,
+        "average_precision": 0.6674603174603175
+    },
+    "spatial_cv_four_groups": {
+        "balanced_accuracy": 0.7148680124223603,
+        "precision": 0.22619047619047616,
+        "recall": 0.6875,
+        "f1": 0.32386363636363635,
+        "average_precision": 0.5843253968253967
+    },
+    "model_scope": "Provisional rule-replication screening benchmark",
+    "limitations": [
+        "Rule-derived classification target",
+        "Limited positive training observations",
+        "Potential direct and indirect target reconstruction",
+        "Geographic validation sensitivity",
+        "Historical census and 2026 GTFS temporal mismatch",
+        "Scheduled rather than observed transit operations"
+    ]
+}

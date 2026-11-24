@@ -1,0 +1,10 @@
+feature,missing_n,distinct_n
+accessible_boardable_route_count,0,11
+accessible_boarding_stops,0,18
+nearest_stop_distance_m,0,150
+stop_coverage_pct,0,119
+service_coverage_pct,0,117
+population_density_2021,0,149
+land_area_km2,0,127
+total_dwellings_2021,0,145
+occupied_dwellings_2021,0,142

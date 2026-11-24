@@ -1,0 +1,23 @@
+{
+    "selected_model": "Logistic regression",
+    "selection_status": "Provisional screening benchmark",
+    "reference_threshold": 0.5,
+    "feature_set": "Full nine-feature set",
+    "selection_basis": [
+        "Stratified cross-validation",
+        "Minority-class recall",
+        "Balanced accuracy",
+        "Feature-set comparison",
+        "Interpretability",
+        "Spatial robustness assessment"
+    ],
+    "holdout_used_for_selection": false,
+    "limitations": [
+        "Rule-derived target",
+        "Eight positive training observations",
+        "Potential target reconstruction",
+        "Geographic validation sensitivity",
+        "Temporal mismatch between census and GTFS data"
+    ],
+    "recorded_utc": "2026-11-16T22:49:47.835071+00:00"
+}

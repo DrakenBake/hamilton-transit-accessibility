@@ -1,0 +1,15 @@
+check,observed,expected,passed
+Total analytical tracts,150,150,True
+Unique census tract identifiers,150,150,True
+Training observations,112,112,True
+Holdout observations,38,38,True
+Total partitioned observations,150,150,True
+Positive cases overall,11,11,True
+Positive training cases,8,8,True
+Positive holdout cases,3,3,True
+Predictor count,9,9,True
+Missing training predictor values,0,0,True
+Missing holdout predictor values,0,0,True
+Training feature names unique,1,1,True
+Training/holdout feature order matches,1,1,True
+Target contains binary classes only,1,1,True

@@ -1,0 +1,6 @@
+component,passed
+Data integrity,True
+Model artifact loading,True
+Prediction consistency,True
+Evaluation output availability,True
+Final results summary,True

@@ -1,0 +1,6 @@
+check,passed
+Feature count matches,True
+Feature schema matches when available,True
+Probabilities valid,True
+Repeated predictions identical,True
+Saved and in-memory probabilities match,True

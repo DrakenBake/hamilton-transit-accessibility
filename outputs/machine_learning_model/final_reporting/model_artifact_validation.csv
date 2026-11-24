@@ -1,0 +1,4 @@
+model,filename,matches_found,loaded,supports_predict,supports_predict_proba,error
+Dummy (majority),dummy_majority.joblib,1,True,True,True,
+Logistic regression,logistic_regression.joblib,1,True,True,True,
+Random forest,random_forest.joblib,1,True,True,True,
