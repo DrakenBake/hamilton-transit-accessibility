@@ -1,0 +1,12 @@
+Validation Measure,Result
+Original census tract records,150
+Merged census tract records,150
+Record counts match,True
+Unique CTUID,150
+Duplicate CTUID,0
+Missing CTUID,0
+Missing geometries,0
+Empty geometries,0
+Invalid geometries,0
+CRS match,True
+Growth discrepancies (>0.1 percentage points),0
