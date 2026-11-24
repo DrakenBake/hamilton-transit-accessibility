@@ -1,0 +1,33 @@
+validation_section,validation_check,issue_count,classification,status,validation_outcome,analytical_treatment
+9.11 Active trip and stop times,Active trips without stop times,10,Documented limitation,Documented exclusion,Documented exclusion,
+9.11 Active trip and stop times,Trips with fewer than two stops,13,Documented limitation,Documented exclusion,Documented exclusion,
+9.11 Active trip and stop times,Missing or invalid stop sequences,0,Error,Pass,Pass,
+9.11 Active trip and stop times,Nonpositive stop sequences,0,Error,Pass,Pass,
+9.11 Active trip and stop times,Noninteger stop sequences,0,Error,Pass,Pass,
+9.11 Active trip and stop times,Duplicate stop sequences,0,Error,Pass,Pass,
+9.11 Active trip and stop times,Missing arrival or departure times,0,Requires review,Pass,Pass,
+9.11 Active trip and stop times,Invalid time formats,0,Error,Pass,Pass,
+9.11 Active trip and stop times,Departure before arrival,0,Error,Pass,Pass,
+9.11 Active trip and stop times,Invalid trip chronology,0,Error,Pass,Pass,
+9.11 Active trip and stop times,Valid overnight time records,37986,Informational,Observed — valid,Observed — valid,
+9.12 Referential integrity,Invalid trip-to-route references,0,Acceptable,Pass,Pass,
+9.12 Referential integrity,Invalid stop-time-to-stop references,0,Acceptable,Pass,Pass,
+9.12 Referential integrity,Invalid stop-time-to-trip references,0,Acceptable,Pass,Pass,
+9.12 Referential integrity,Duplicate route IDs,0,Acceptable,Pass,Pass,
+9.12 Referential integrity,Duplicate stop IDs,0,Acceptable,Pass,Pass,
+9.12 Referential integrity,Duplicate source trip IDs,0,Acceptable,Pass,Pass,
+9.12 Referential integrity,Duplicate active trip-date records,0,Acceptable,Pass,Pass,
+9.12 Referential integrity,Missing route IDs,0,Acceptable,Pass,Pass,
+9.12 Referential integrity,Missing stop IDs,0,Acceptable,Pass,Pass,
+9.12 Referential integrity,Missing source trip IDs,0,Acceptable,Pass,Pass,
+9.12 Referential integrity,Missing active trip IDs,0,Acceptable,Pass,Pass,
+9.12 Referential integrity,Missing active service dates,0,Acceptable,Pass,Pass,
+9.13 Geographic coordinates,Missing latitude,0,Pass,,Pass,Retain; no missing latitude values
+9.13 Geographic coordinates,Missing longitude,0,Pass,,Pass,Retain; no missing longitude values
+9.13 Geographic coordinates,Nonnumeric latitude,0,Pass,,Pass,Retain; numeric conversion successful
+9.13 Geographic coordinates,Nonnumeric longitude,0,Pass,,Pass,Retain; numeric conversion successful
+9.13 Geographic coordinates,Latitude outside valid range,0,Pass,,Pass,Validate latitude range
+9.13 Geographic coordinates,Longitude outside valid range,0,Pass,,Pass,Validate longitude range
+9.13 Geographic coordinates,Stop records sharing coordinates,6,Documented review,,Documented review,Retain unique stop IDs; avoid automatic deduplication
+9.13 Geographic coordinates,Distinct shared-coordinate locations,3,Documented review,,Documented review,Document shared locations; verify physical and operational equivalence where necessary
+9.13 Geographic coordinates,Stops outside screening bounds,0,Pass,,Pass,Use preliminary bounds for screening only; do not automatically exclude stops

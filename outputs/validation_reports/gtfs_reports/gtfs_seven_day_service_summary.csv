@@ -1,0 +1,8 @@
+date,day,active_services,service_additions,service_removals,scheduled_trips,scheduled_stop_times,trips_without_stop_times
+2026-07-06,Monday,4,3,0,3719,171683,0
+2026-07-07,Tuesday,4,3,0,3719,171683,0
+2026-07-08,Wednesday,4,3,0,3719,171683,0
+2026-07-09,Thursday,4,3,0,3719,171683,0
+2026-07-10,Friday,4,3,0,3719,171683,0
+2026-07-11,Saturday,3,2,0,2991,132860,0
+2026-07-12,Sunday,4,3,0,2476,110871,0

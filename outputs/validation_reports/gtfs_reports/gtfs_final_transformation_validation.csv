@@ -1,0 +1,27 @@
+validation_category,validation_check,passed
+Identifiers,Total stop records,True
+Identifiers,Unique stop identifiers,True
+Identifiers,Missing stop identifiers,True
+Identifiers,Duplicate stop identifiers,True
+Coordinates,Missing latitude,True
+Coordinates,Missing longitude,True
+Coordinates,Latitude outside valid range,True
+Coordinates,Longitude outside valid range,True
+Service indicators,Scheduled arrivals reconciliation,True
+Service indicators,Boardable departures reconciliation,True
+Service indicators,Stops with regular boarding,True
+Service indicators,Stops without regular boarding,True
+Route connectivity,Negative route counts,True
+Route connectivity,Boardable service with zero routes,True
+Route connectivity,Routes without boardable service,True
+Route connectivity,Route count exceeds boardable departures,True
+Temporal indicators,Morning peak exceeds total departures,True
+Temporal indicators,Afternoon peak exceeds total departures,True
+Temporal indicators,Negative service spans,True
+Temporal indicators,Missing span for served stops,True
+Temporal indicators,Span assigned to stops without boarding,True
+Classification,Regular boarding available,True
+Classification,No scheduled Tuesday events,True
+Classification,"Scheduled events, no regular boarding",True
+Classification,No unexpected classifications,True
+Indicator completeness,Required indicators complete,True

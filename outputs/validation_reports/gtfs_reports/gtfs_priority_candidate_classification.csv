@@ -1,0 +1,8 @@
+lost_stop_id,gained_stop_id,public_route,distance_m,summer_arrivals,fall_arrivals,direction_status,sequence_status,geographic_status,route41_geo_assessed,candidate_classification,physical_replacement_status
+355942_merged_2208684,355942_merged_2208685,05,0.0,40,40,Same direction set,Identical adjacent patterns,,False,Strong candidate — directional and sequence support,Not independently verified
+2018,356392,21,19.9,53,65,Same direction set,Identical adjacent patterns,,False,Strong candidate — directional and sequence support,Not independently verified
+356273,356355,41,59.1,30,34,Same direction set,No exact adjacent match,Partial geographic continuity,True,Candidate — partial geographic continuity,Not independently verified
+355354,356394,18,63.1,55,55,Same direction set,Identical adjacent patterns,,False,Strong candidate — directional and sequence support,Not independently verified
+356273,356369,41,71.1,30,34,Different direction sets,No exact adjacent match,Geographic continuity not supported at threshold,True,Candidate — geographic continuity not supported,Not independently verified
+2361,356355,41,74.6,30,34,Different direction sets,No exact adjacent match,Geographic continuity not supported at threshold,True,Candidate — geographic continuity not supported,Not independently verified
+2361,356369,41,86.8,30,34,Same direction set,No exact adjacent match,Partial geographic continuity,True,Candidate — partial geographic continuity,Not independently verified

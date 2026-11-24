@@ -1,0 +1,4 @@
+metric,observed,expected,passed
+Active services,4,4,True
+Scheduled trips,3719,3719,True
+Scheduled stop times,171683,171683,True

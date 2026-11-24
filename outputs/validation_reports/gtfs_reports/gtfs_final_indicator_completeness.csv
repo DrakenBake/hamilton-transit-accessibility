@@ -1,0 +1,11 @@
+indicator,missing_count,missing_pct
+scheduled_arrivals,0,0.0
+boardable_departures,0,0.0
+route_count,0,0.0
+trip_count,0,0.0
+morning_peak_boardings,0,0.0
+afternoon_peak_boardings,0,0.0
+evening_boardings,0,0.0
+overnight_boardings,0,0.0
+service_span_hours,90,3.77992440151197
+service_availability,0,0.0

@@ -1,0 +1,10 @@
+validation_check,issue_count,classification,analytical_treatment
+Missing latitude,0,Pass,Retain; no missing latitude values
+Missing longitude,0,Pass,Retain; no missing longitude values
+Nonnumeric latitude,0,Pass,Retain; numeric conversion successful
+Nonnumeric longitude,0,Pass,Retain; numeric conversion successful
+Latitude outside valid range,0,Pass,Retain; latitude values within global range
+Longitude outside valid range,0,Pass,Retain; longitude values within global range
+Stop records sharing coordinates,6,Documented review,Retain unique stop IDs; avoid automatic deduplication
+Distinct shared-coordinate locations,3,Documented review,Document shared locations; verify physical and operational equivalence where necessary
+Stops outside screening bounds,0,Pass,Use preliminary bounds for screening only; do not automatically exclude stops

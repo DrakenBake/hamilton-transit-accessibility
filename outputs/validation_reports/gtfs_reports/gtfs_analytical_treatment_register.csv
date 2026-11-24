@@ -1,0 +1,7 @@
+finding,result,analytical_treatment,limitation
+Identifier integrity,All checks passed,Retain records,None identified by these checks
+Referential integrity,All checks passed,Retain records,Does not establish date-specific service
+Stop coordinates,Basic checks passed,Retain records,Shared coordinates and geographic accuracy require separate review
+Calendar structural validation,All checks passed,Apply date-specific service definitions,Scheduled service does not confirm actual operation
+Trips without established operating dates,110 trips,Retain raw records; exclude from date-specific counts,Operating dates remain unverified
+Scheduled stop times,All checks passed,Retain records,Published schedules do not measure actual reliability

@@ -1,0 +1,38 @@
+validation_check,issue_count,status,notes
+stops: missing stop_id,0,Pass,Primary identifier must be populated
+stops: duplicate stop_id,0,Pass,Primary identifier must be unique
+routes: missing route_id,0,Pass,Primary identifier must be populated
+routes: duplicate route_id,0,Pass,Primary identifier must be unique
+trips: missing trip_id,0,Pass,Primary identifier must be populated
+trips: duplicate trip_id,0,Pass,Primary identifier must be unique
+calendar: missing service_id,0,Pass,Primary identifier must be populated
+calendar: duplicate service_id,0,Pass,Primary identifier must be unique
+stop_times: missing composite key,0,Pass,trip_id and stop_sequence must be populated
+stop_times: duplicate composite key,0,Pass,trip_id + stop_sequence must be unique
+trips.route_id → routes.route_id,0,Pass,Source identifier must be populated and exist in the target table
+stop_times.stop_id → stops.stop_id,0,Pass,Source identifier must be populated and exist in the target table
+stop_times.trip_id → trips.trip_id,0,Pass,Source identifier must be populated and exist in the target table
+trips.service_id → service definitions,0,Pass,Service ID must exist in calendar or calendar_dates
+Missing or nonnumeric stop coordinates,0,Pass,Required for point-based spatial analysis
+Out-of-range stop coordinates,0,Pass,Latitude ±90; longitude ±180
+Invalid calendar start_date,0,Pass,Must be YYYYMMDD and a valid date
+Invalid calendar end_date,0,Pass,Must be YYYYMMDD and a valid date
+Calendar start after end,0,Pass,Start date must not exceed end date
+Invalid calendar monday flag,0,Pass,Expected 0 or 1
+Invalid calendar tuesday flag,0,Pass,Expected 0 or 1
+Invalid calendar wednesday flag,0,Pass,Expected 0 or 1
+Invalid calendar thursday flag,0,Pass,Expected 0 or 1
+Invalid calendar friday flag,0,Pass,Expected 0 or 1
+Invalid calendar saturday flag,0,Pass,Expected 0 or 1
+Invalid calendar sunday flag,0,Pass,Expected 0 or 1
+Invalid calendar_dates date,0,Pass,Exception date must be valid
+Invalid calendar_dates exception_type,0,Pass,Expected 1 or 2
+Duplicate calendar exception service-date,0,Pass,Each service ID and date must have one exception
+Calendar exception outside feed coverage,0,Pass,Exception date must fall within declared feed coverage
+Missing arrival_time,0,Pass,Review timepoint and interpolation requirements
+Invalid arrival_time format,0,Pass,Expected HH:MM:SS; hours may exceed 23
+Missing departure_time,0,Pass,Review timepoint and interpolation requirements
+Invalid departure_time format,0,Pass,Expected HH:MM:SS; hours may exceed 23
+Invalid stop_sequence,0,Pass,Nonnegative integer expected
+Departure before arrival at stop,0,Pass,Departure must not precede arrival at the same stop
+Next arrival before previous departure,0,Pass,Review trip-level scheduled time chronology

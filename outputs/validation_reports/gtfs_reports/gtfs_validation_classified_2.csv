@@ -1,0 +1,30 @@
+﻿validation_check,issue_count,notebook_status,classification,resolution_status,action_required
+stops: missing stop_id,0,Pass,Acceptable,Passed in saved notebook execution,None for this check; rerun on current snapshot
+stops: duplicate stop_id,0,Pass,Acceptable,Passed in saved notebook execution,None for this check; rerun on current snapshot
+routes: missing route_id,0,Pass,Acceptable,Passed in saved notebook execution,None for this check; rerun on current snapshot
+routes: duplicate route_id,0,Pass,Acceptable,Passed in saved notebook execution,None for this check; rerun on current snapshot
+trips: missing trip_id,0,Pass,Acceptable,Passed in saved notebook execution,None for this check; rerun on current snapshot
+trips: duplicate trip_id,0,Pass,Acceptable,Passed in saved notebook execution,None for this check; rerun on current snapshot
+calendar: missing service_id,0,Pass,Acceptable,Passed in saved notebook execution,None for this check; rerun on current snapshot
+calendar: duplicate service_id,0,Pass,Acceptable,Passed in saved notebook execution,None for this check; rerun on current snapshot
+stop_times: missing composite key,0,Pass,Acceptable,Passed in saved notebook execution,None for this check; rerun on current snapshot
+stop_times: duplicate composite key,0,Pass,Acceptable,Passed in saved notebook execution,None for this check; rerun on current snapshot
+trips.route_id → routes.route_id,0,Pass,Acceptable,Passed in saved notebook execution,None for this check; rerun on current snapshot
+stop_times.stop_id → stops.stop_id,0,Pass,Acceptable,Passed in saved notebook execution,None for this check; rerun on current snapshot
+stop_times.trip_id → trips.trip_id,0,Pass,Acceptable,Passed in saved notebook execution,None for this check; rerun on current snapshot
+trips.service_id → service definitions,0,Pass,Acceptable,Passed in saved notebook execution,None for this check; rerun on current snapshot
+Missing or nonnumeric stop coordinates,0,Pass,Acceptable,Passed in saved notebook execution,None for this check; rerun on current snapshot
+Out-of-range stop coordinates,0,Pass,Acceptable,Passed in saved notebook execution,None for this check; rerun on current snapshot
+Invalid calendar start_date,0,Pass,Acceptable,Passed in saved notebook execution,None for this check; rerun on current snapshot
+Invalid calendar end_date,0,Pass,Acceptable,Passed in saved notebook execution,None for this check; rerun on current snapshot
+Calendar start after end,0,Pass,Acceptable,Passed in saved notebook execution,None for this check; rerun on current snapshot
+Invalid calendar monday flag,0,Pass,Acceptable,Passed in saved notebook execution,None for this check; rerun on current snapshot
+Invalid calendar tuesday flag,0,Pass,Acceptable,Passed in saved notebook execution,None for this check; rerun on current snapshot
+Invalid calendar wednesday flag,0,Pass,Acceptable,Passed in saved notebook execution,None for this check; rerun on current snapshot
+Invalid calendar thursday flag,0,Pass,Acceptable,Passed in saved notebook execution,None for this check; rerun on current snapshot
+Invalid calendar friday flag,0,Pass,Acceptable,Passed in saved notebook execution,None for this check; rerun on current snapshot
+Invalid calendar saturday flag,0,Pass,Acceptable,Passed in saved notebook execution,None for this check; rerun on current snapshot
+Invalid calendar sunday flag,0,Pass,Acceptable,Passed in saved notebook execution,None for this check; rerun on current snapshot
+Invalid arrival_time format,0,Pass,Acceptable,Passed in saved notebook execution,None for this check; rerun on current snapshot
+Invalid departure_time format,0,Pass,Acceptable,Passed in saved notebook execution,None for this check; rerun on current snapshot
+Invalid stop_sequence,0,Pass,Acceptable,Passed in saved notebook execution,None for this check; rerun on current snapshot

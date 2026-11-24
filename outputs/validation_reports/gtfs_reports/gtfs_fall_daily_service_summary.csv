@@ -1,0 +1,8 @@
+period,date,day,active_service_count,service_additions,service_removals,active_trip_count,scheduled_stop_times,services_without_trips,trips_without_stop_times,trips_with_stop_times
+Fall,2026-10-19,Monday,4,3,0,4097,187764,0,0,4097
+Fall,2026-10-20,Tuesday,4,3,0,4097,187764,0,0,4097
+Fall,2026-10-21,Wednesday,4,3,0,4097,187764,0,0,4097
+Fall,2026-10-22,Thursday,4,3,0,4097,187764,0,0,4097
+Fall,2026-10-23,Friday,4,3,0,4097,187764,0,0,4097
+Fall,2026-10-24,Saturday,4,3,0,3066,135727,0,10,3056
+Fall,2026-10-25,Sunday,4,3,0,2504,113261,0,0,2504

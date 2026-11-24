@@ -1,0 +1,5 @@
+measure,count,percentage_of_all_trips
+Total GTFS trip records,24145,100.0
+Initially affected zero-weekday trips,6017,24.92
+Trips with added-date definitions,5907,24.46
+Trips without established operating dates,110,0.46

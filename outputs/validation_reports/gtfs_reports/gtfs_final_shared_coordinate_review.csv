@@ -1,0 +1,7 @@
+stop_lat,wheelchair_boarding,stop_code,stop_lon,stop_timezone,stop_url,parent_station,stop_desc,stop_name,location_type,stop_id,zone_id,scheduled_arrivals,trip_count,boardable_departures,boardable_trip_count,route_count,morning_peak_boardings,afternoon_peak_boardings,evening_boardings,overnight_boardings,first_departure_seconds,last_departure_seconds,service_span_hours,service_availability
+43.218096,0,1434.0,-79.863219,,,,,LIME RIDGE TERMINAL PLATFORM 2,0,356044,,109,109,109,109,1,25,31,21,11,16500,92340,21.066666666666666,Regular boarding available
+43.218096,0,2239.0,-79.863219,,,3.0,,LIME RIDGE TERMINAL PLATFORM 1,0,2012,,154,154,76,76,1,17,20,15,4,19020,88740,19.366666666666667,Regular boarding available
+43.219555,0,1152.0,-79.769656,,,,KING ST E & CENTENNIAL PY S,KING opposite STONEY CREEK CEMETERY,0,355942_merged_2208684,,0,0,0,0,0,0,0,0,0,,,,No scheduled Tuesday events
+43.219555,0,1152.0,-79.769656,,,,KING ST E & CENTENNIAL PY S,At 132 KING,0,355942_merged_2208685,,40,40,40,40,1,8,8,9,5,18995,92915,20.533333333333335,Regular boarding available
+43.31296,0,1802.0,-79.85652,,,,,ALDERSHOT GO VIA STATION PLATFORM 10,0,356069,,55,55,55,55,1,12,12,10,6,19500,91800,20.083333333333332,Regular boarding available
+43.31296,0,1800.0,-79.85652,,,,ALDERSHOT GO STATION & PLATFORM 10,ALDERSHOT GO VIA STATION PLATFORM 10,0,355340,,118,118,56,56,1,12,12,11,6,18000,90900,20.25,Regular boarding available

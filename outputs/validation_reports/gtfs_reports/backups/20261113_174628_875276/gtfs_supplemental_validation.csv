@@ -1,0 +1,10 @@
+validation_step,validation_check,result,status,action_required
+10.7.2,Calendar exception types,541 additions; 6 removals,Passed,Apply exceptions to service dates
+10.7.2,Calendar exception date parsing,0 invalid dates,Passed,None
+10.7.3,Zero-day service reassessment,5907 trips linked to added-date service IDs,Partially resolved,Apply date-specific exceptions
+10.7.4,Unresolved service definitions,110 trips across 3 service IDs,Unresolved limitation,Retain raw trips; exclude from date-specific analysis
+10.7.5,Summer calendar reconstruction,3719 trips; 4 active service IDs,Passed,Use reconstructed schedule
+10.7.5,Fall calendar reconstruction,4097 trips; 4 active service IDs,Passed,Use reconstructed schedule
+10.7.6,Calendar contribution reconciliation,Summer +70 trips; Fall +259 trips,Passed,Document seasonal differences
+10.7.7,Active trip and stop-time integrity,0 missing or invalid references on both Tuesdays,Passed,Use validated active trips
+10.7.8,Feed metadata and coverage,2026-06-28 to 2026-12-26,Passed,None for selected dates

@@ -1,0 +1,5 @@
+validation_check,issue_count,passed
+Missing latitude,0,True
+Missing longitude,0,True
+Latitude outside valid range,0,True
+Longitude outside valid range,0,True

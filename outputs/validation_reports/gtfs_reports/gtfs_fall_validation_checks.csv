@@ -1,0 +1,5 @@
+validation_check,issue_count,status
+Dates without active services,0,Pass
+Active-service dates without trips,0,Pass
+Dates with services lacking trips,0,Pass
+Active trips without stop times,10,Finding requires documented treatment

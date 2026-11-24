@@ -1,0 +1,3 @@
+season,total_stops,served_stops,zero_service_stops,expected_arrivals,actual_arrivals,passed
+Summer,2381,2318,63,171683,171683,True
+Fall,2381,2292,89,187764,187764,True

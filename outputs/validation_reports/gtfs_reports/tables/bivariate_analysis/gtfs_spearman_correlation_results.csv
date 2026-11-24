@@ -1,0 +1,5 @@
+season,population,stop_count,spearman_rho,p_value,passed
+Summer,All stops,2381,0.5476,2.104744606831872e-186,True
+Summer,Served stops,2318,0.4955,6.426064053573553e-144,True
+Fall,All stops,2381,0.6017,1.6532935775596624e-234,True
+Fall,Served stops,2292,0.5375,9.589827268128412e-172,True

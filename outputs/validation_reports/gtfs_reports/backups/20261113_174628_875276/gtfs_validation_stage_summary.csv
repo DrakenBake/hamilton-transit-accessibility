@@ -1,0 +1,4 @@
+validation_section,total_checks,checks_with_zero_issues,checks_with_positive_findings,passed_checks,valid_observations,documented_exclusions,documented_reviews
+9.11 Active trip and stop times,11,8,3,8,1,2,0
+9.12 Referential integrity,12,12,0,12,0,0,0
+9.13 Geographic coordinates,9,7,2,7,0,0,2

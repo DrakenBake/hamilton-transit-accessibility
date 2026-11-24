@@ -1,0 +1,11 @@
+validation_check,review_requirement,finding_count,classification,resolution_status,action_required,evidence
+Missing required values,Inspect missing required identifiers and fields,,Pending review,Not verified,,
+Duplicate identifiers,Check primary-key uniqueness,,Pending review,Not verified,,
+Invalid route references,Verify trips.route_id against routes,,Pending review,Not verified,,
+Invalid trip references,Verify stop_times.trip_id against trips,,Pending review,Not verified,,
+Invalid stop references,Verify stop_times.stop_id against stops,,Pending review,Not verified,,
+Invalid service references,Verify trips.service_id against calendar,,Pending review,Not verified,,
+Calendar date ranges,Check valid service periods,,Pending review,Not verified,,
+Stop coordinates,Check geographic validity,,Pending review,Not verified,,
+Scheduled times,Check time formats and service sequencing,,Pending review,Not verified,,
+Connectivity consistency,Reconcile stop and route counts,,Pending review,Not verified,,

@@ -1,0 +1,33 @@
+source_section,validation_section,validation_check,issue_count,validation_outcome,analytical_treatment,original_classification,original_status
+9.11,Active trip and stop times,Active trips without stop times,10,Documented limitation,Retain source records; exclude affected trips from date-specific scheduled-service calculations.,Documented limitation,Documented exclusion
+9.11,Active trip and stop times,Trips with fewer than two stops,13,Documented limitation,Retain source records; exclude affected trips from date-specific scheduled-service calculations.,Documented limitation,Documented exclusion
+9.11,Active trip and stop times,Missing or invalid stop sequences,0,Pass,Retain; no invalid stop sequences identified.,Error,Pass
+9.11,Active trip and stop times,Nonpositive stop sequences,0,Pass,Retain; no nonpositive stop sequences identified.,Error,Pass
+9.11,Active trip and stop times,Noninteger stop sequences,0,Pass,Retain; no noninteger stop sequences identified.,Error,Pass
+9.11,Active trip and stop times,Duplicate stop sequences,0,Pass,Retain; no duplicate stop sequences identified.,Error,Pass
+9.11,Active trip and stop times,Missing arrival or departure times,0,Pass,Retain; no missing arrival or departure times identified.,Requires review,Pass
+9.11,Active trip and stop times,Invalid time formats,0,Pass,Retain; no invalid time formats identified.,Error,Pass
+9.11,Active trip and stop times,Departure before arrival,0,Pass,Retain; no departure-before-arrival violations identified.,Error,Pass
+9.11,Active trip and stop times,Invalid trip chronology,0,Pass,Retain; no invalid trip chronology identified.,Error,Pass
+9.11,Active trip and stop times,Valid overnight time records,37986,Informational,Retain; valid GTFS times beyond 24:00:00 are not treated as errors.,Informational,Observed — valid
+9.12,Referential integrity,Invalid trip-to-route references,0,Pass,Retain; all checked trip-route references are valid.,Acceptable,Pass
+9.12,Referential integrity,Invalid stop-time-to-stop references,0,Pass,Retain; all checked stop-time-stop references are valid.,Acceptable,Pass
+9.12,Referential integrity,Invalid stop-time-to-trip references,0,Pass,Retain; all checked stop-time-trip references are valid.,Acceptable,Pass
+9.12,Referential integrity,Duplicate route IDs,0,Pass,Retain; no duplicate route identifiers identified.,Acceptable,Pass
+9.12,Referential integrity,Duplicate stop IDs,0,Pass,Retain; no duplicate stop identifiers identified.,Acceptable,Pass
+9.12,Referential integrity,Duplicate source trip IDs,0,Pass,Retain; no duplicate source trip identifiers identified.,Acceptable,Pass
+9.12,Referential integrity,Duplicate active trip-date records,0,Pass,Retain; no duplicate active trip-date records identified.,Acceptable,Pass
+9.12,Referential integrity,Missing route IDs,0,Pass,Retain; no missing route identifiers identified.,Acceptable,Pass
+9.12,Referential integrity,Missing stop IDs,0,Pass,Retain; no missing stop identifiers identified.,Acceptable,Pass
+9.12,Referential integrity,Missing source trip IDs,0,Pass,Retain; no missing source trip identifiers identified.,Acceptable,Pass
+9.12,Referential integrity,Missing active trip IDs,0,Pass,Retain; no missing active trip identifiers identified.,Acceptable,Pass
+9.12,Referential integrity,Missing active service dates,0,Pass,Retain; no missing dates in validated active-trip records.,Acceptable,Pass
+9.13,Geographic coordinates,Missing latitude,0,Pass,Retain; no missing latitude values,Pass,
+9.13,Geographic coordinates,Missing longitude,0,Pass,Retain; no missing longitude values,Pass,
+9.13,Geographic coordinates,Nonnumeric latitude,0,Pass,Retain; numeric conversion successful,Pass,
+9.13,Geographic coordinates,Nonnumeric longitude,0,Pass,Retain; numeric conversion successful,Pass,
+9.13,Geographic coordinates,Latitude outside valid range,0,Pass,Retain; latitude values within global range,Pass,
+9.13,Geographic coordinates,Longitude outside valid range,0,Pass,Retain; longitude values within global range,Pass,
+9.13,Geographic coordinates,Stop records sharing coordinates,6,Documented review,Retain unique stop IDs; avoid automatic deduplication,Documented review,
+9.13,Geographic coordinates,Distinct shared-coordinate locations,3,Documented review,Document shared locations; verify physical and operational equivalence where necessary,Documented review,
+9.13,Geographic coordinates,Stops outside screening bounds,0,Pass,Use preliminary bounds for screening only; do not automatically exclude stops,Pass,

@@ -1,0 +1,6 @@
+validation_stage,total_checks,passed_checks,failed_checks
+6.9 — Stop-level aggregation,16,16,0
+6.13 — Service classification,6,6,0
+6.14 — Final export,6,6,0
+7.1 — Dataset preparation,5,5,0
+7.3 — Indicator completeness,6,6,0

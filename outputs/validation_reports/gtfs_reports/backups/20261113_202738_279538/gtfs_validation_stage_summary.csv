@@ -1,0 +1,4 @@
+source_section,total_validation_measures,pass_checks,informational_checks,limitation_checks,review_checks,zero_finding_measures,positive_finding_measures
+9.11,11,8,1,2,0,8,3
+9.12,12,12,0,0,0,12,0
+9.13,9,7,0,0,2,7,2

@@ -1,0 +1,24 @@
+trip_id,finding,stop_count,analytical_decision,service_id,route_id,period,service_date
+2208514,No stop-time records,0,Exclude from accessibility baseline,24202_merged_2208710,5832,Fall,2026-10-24
+2208515,No stop-time records,0,Exclude from accessibility baseline,24202_merged_2208710,5832,Fall,2026-10-24
+2208516,No stop-time records,0,Exclude from accessibility baseline,24202_merged_2208710,5832,Fall,2026-10-24
+2208517,No stop-time records,0,Exclude from accessibility baseline,24202_merged_2208710,5832,Fall,2026-10-24
+2208518,No stop-time records,0,Exclude from accessibility baseline,24202_merged_2208710,5832,Fall,2026-10-24
+2208519,No stop-time records,0,Exclude from accessibility baseline,24202_merged_2208710,5832,Fall,2026-10-24
+2208520,No stop-time records,0,Exclude from accessibility baseline,24202_merged_2208710,5832,Fall,2026-10-24
+2208521,No stop-time records,0,Exclude from accessibility baseline,24202_merged_2208710,5832,Fall,2026-10-24
+2208522,No stop-time records,0,Exclude from accessibility baseline,24202_merged_2208710,5832,Fall,2026-10-24
+2208523,No stop-time records,0,Exclude from accessibility baseline,24202_merged_2208710,5832,Fall,2026-10-24
+2208490,Only one scheduled stop,1,Exclude from accessibility baseline,24202_merged_2208710,5832,Fall,2026-10-24
+2208491,Only one scheduled stop,1,Exclude from accessibility baseline,24202_merged_2208710,5832,Fall,2026-10-24
+2208492,Only one scheduled stop,1,Exclude from accessibility baseline,24202_merged_2208710,5832,Fall,2026-10-24
+2208493,Only one scheduled stop,1,Exclude from accessibility baseline,24202_merged_2208710,5832,Fall,2026-10-24
+2208494,Only one scheduled stop,1,Exclude from accessibility baseline,24202_merged_2208710,5832,Fall,2026-10-24
+2208495,Only one scheduled stop,1,Exclude from accessibility baseline,24202_merged_2208710,5832,Fall,2026-10-24
+2208496,Only one scheduled stop,1,Exclude from accessibility baseline,24202_merged_2208710,5832,Fall,2026-10-24
+2208497,Only one scheduled stop,1,Exclude from accessibility baseline,24202_merged_2208710,5832,Fall,2026-10-24
+2208499,Only one scheduled stop,1,Exclude from accessibility baseline,24202_merged_2208710,5832,Fall,2026-10-24
+2208500,Only one scheduled stop,1,Exclude from accessibility baseline,24202_merged_2208710,5832,Fall,2026-10-24
+2208507,Only one scheduled stop,1,Exclude from accessibility baseline,24202_merged_2208710,5832,Fall,2026-10-24
+2208508,Only one scheduled stop,1,Exclude from accessibility baseline,24202_merged_2208710,5832,Fall,2026-10-24
+2208512,Only one scheduled stop,1,Exclude from accessibility baseline,24202_merged_2208710,5832,Fall,2026-10-24

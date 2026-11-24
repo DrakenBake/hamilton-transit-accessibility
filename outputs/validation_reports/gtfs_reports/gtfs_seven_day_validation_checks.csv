@@ -1,0 +1,6 @@
+validation_check,passed,detail
+Seven consecutive dates,True,Monday through Sunday
+Dates within feed coverage,True,All dates must fall within feed_info coverage
+Active trips do not exceed source trips,True,Daily active trips cannot exceed total trip records
+No trips missing stop-time records,True,Every active trip should have stop-time records
+Nonnegative daily service counts,True,Counts must be nonnegative

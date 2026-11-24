@@ -1,0 +1,8 @@
+limitation,treatment,status
+Scheduled rather than observed service,Interpret indicators as planned service supply,Analytical limitation
+Single Tuesday selected,Evaluate alternative dates in sensitivity analysis,Evaluation pending
+Overnight GTFS service-day convention,Preserve service-day times; document temporal assumptions,Documented
+Shared-coordinate stop locations,Retain distinct IDs; avoid duplicate physical-location counts,Spatial review required
+Stop geographic membership in Hamilton,Validate using Hamilton census tract boundaries,Spatial integration pending
+110 trips without established operating dates,Retain raw records; exclude from unverified date-specific service,Documented; reconciliation required
+Pedestrian accessibility not measured,Document spatial-distance assumptions,Methodological limitation

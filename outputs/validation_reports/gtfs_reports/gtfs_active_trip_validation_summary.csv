@@ -1,0 +1,12 @@
+validation_check,issue_count,classification,status
+Active trips without stop times,10,Documented limitation,Documented exclusion
+Trips with fewer than two stops,13,Documented limitation,Documented exclusion
+Missing or invalid stop sequences,0,Error,Pass
+Nonpositive stop sequences,0,Error,Pass
+Noninteger stop sequences,0,Error,Pass
+Duplicate stop sequences,0,Error,Pass
+Missing arrival or departure times,0,Requires review,Pass
+Invalid time formats,0,Error,Pass
+Departure before arrival,0,Error,Pass
+Invalid trip chronology,0,Error,Pass
+Valid overnight time records,37986,Informational,Observed — valid

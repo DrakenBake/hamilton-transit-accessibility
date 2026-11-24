@@ -1,0 +1,40 @@
+validation_stage,validation_check,observed,expected,passed
+6.9 — Stop-level aggregation,Reference stop inventory,2381,2381,True
+6.9 — Stop-level aggregation,Duplicate stop identifiers,0,0,True
+6.9 — Stop-level aggregation,Missing stop identifiers,0,0,True
+6.9 — Stop-level aggregation,Scheduled events reconcile,187764,187764,True
+6.9 — Stop-level aggregation,Regular boardable departures reconcile,183362,183362,True
+6.9 — Stop-level aggregation,Boardable departures exceed scheduled events,0,0,True
+6.9 — Stop-level aggregation,Boardable trip counts exceed scheduled trip counts,0,0,True
+6.9 — Stop-level aggregation,Boardable routes exceed scheduled routes,0,0,True
+6.9 — Stop-level aggregation,Period totals disagree with boardable departures,0,0,True
+6.9 — Stop-level aggregation,Missing count indicators,0,0,True
+6.9 — Stop-level aggregation,Negative count indicators,0,0,True
+6.9 — Stop-level aggregation,Missing spans for boardable stops,0,0,True
+6.9 — Stop-level aggregation,Defined spans for non-boardable stops,0,0,True
+6.9 — Stop-level aggregation,Missing geographic coordinates,0,0,True
+6.9 — Stop-level aggregation,Invalid latitude values,0,0,True
+6.9 — Stop-level aggregation,Invalid longitude values,0,0,True
+6.13 — Service classification,All reference stops classified,2381,2381,True
+6.13 — Service classification,Classification counts reconcile,2381,2381,True
+6.13 — Service classification,Incorrect regular-boarding classifications,0,0,True
+6.13 — Service classification,Incorrect restricted-service classifications,0,0,True
+6.13 — Service classification,Incorrect no-service classifications,0,0,True
+6.13 — Service classification,Duplicate stop identifiers,0,0,True
+6.14 — Final export,Exported stop count,2381,2381,True
+6.14 — Final export,Unique stop identifiers,2381,2381,True
+6.14 — Final export,Scheduled event total,187764,187764,True
+6.14 — Final export,Boardable departure total,183362,183362,True
+6.14 — Final export,Missing service classifications,0,0,True
+6.14 — Final export,Classification distribution matches,"{'Regular boarding available': 2291, 'No scheduled Tuesday events': 89, 'Scheduled events, no regular boarding': 1}","{'Regular boarding available': 2291, 'No scheduled Tuesday events': 89, 'Scheduled events, no regular boarding': 1}",True
+7.1 — Dataset preparation,Required analytical columns present,0,0,True
+7.1 — Dataset preparation,Reference stop count,2381,2381,True
+7.1 — Dataset preparation,Unique stop identifiers,2381,2381,True
+7.1 — Dataset preparation,Missing stop identifiers,0,0,True
+7.1 — Dataset preparation,Service classification present,2381,2381,True
+7.3 — Indicator completeness,Required-field missing values,0,0,True
+7.3 — Indicator completeness,Negative count indicators,0,0,True
+7.3 — Indicator completeness,Missing service spans,90,90,True
+7.3 — Indicator completeness,Missing spans at boardable stops,0,0,True
+7.3 — Indicator completeness,Defined spans at non-boardable stops,0,0,True
+7.3 — Indicator completeness,Invalid service-availability classifications,0,0,True

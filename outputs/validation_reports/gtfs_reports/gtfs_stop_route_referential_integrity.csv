@@ -1,0 +1,13 @@
+validation_check,issue_count,classification,status
+Invalid trip-to-route references,0,Acceptable,Pass
+Invalid stop-time-to-stop references,0,Acceptable,Pass
+Invalid stop-time-to-trip references,0,Acceptable,Pass
+Duplicate route IDs,0,Acceptable,Pass
+Duplicate stop IDs,0,Acceptable,Pass
+Duplicate source trip IDs,0,Acceptable,Pass
+Duplicate active trip-date records,0,Acceptable,Pass
+Missing route IDs,0,Acceptable,Pass
+Missing stop IDs,0,Acceptable,Pass
+Missing source trip IDs,0,Acceptable,Pass
+Missing active trip IDs,0,Acceptable,Pass
+Missing active service dates,0,Acceptable,Pass

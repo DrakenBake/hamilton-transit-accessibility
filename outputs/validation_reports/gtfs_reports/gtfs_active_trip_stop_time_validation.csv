@@ -1,0 +1,8 @@
+validation_check,issue_count,classification,status
+Active trips without stop times,0,Acceptable,Passed
+Trips with fewer than two stops,0,Acceptable,Passed
+Missing arrival or departure times,0,Acceptable,Passed
+Missing or invalid stop sequences,0,Acceptable,Passed
+Duplicate stop sequences,0,Acceptable,Passed
+Departure before arrival,0,Acceptable,Passed
+Invalid trip chronology,0,Acceptable,Passed

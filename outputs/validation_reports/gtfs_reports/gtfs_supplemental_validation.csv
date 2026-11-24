@@ -1,0 +1,9 @@
+source_section,validation_check,result,status,action_required
+6.3–6.4,Calendar exception validation,541 additions; 6 removals; 14 calendar checks previously reported as passed,Previously documented,Apply date-specific exceptions; retain source validation evidence
+6.5,Zero-weekday service reassessment,"5,907 trips linked to service IDs with added-date evidence",Documented,Determine operating trips separately for each selected date
+6.5.1,Unresolved service definitions,110 trips across 3 service IDs without established operating dates,Documented limitation,Retain source trips; exclude from date-specific counts until verified
+6.6,Summer calendar reconstruction,"3,719 trips; 4 active service IDs",Pass,Use reconstructed summer schedule subject to documented limitations
+6.6,Fall calendar reconstruction,"4,097 trips; 4 active service IDs",Pass,Use reconstructed fall schedule subject to documented limitations
+6.6.1,Calendar contribution reconciliation,Summer +70 trips; Fall +259 trips,Pass,Document date-specific changes from calendar exceptions
+6.6.2,Tuesday active trip and stop-time validation,"Summer: 171,683 stop-time records; Fall: 187,764; 0 incomplete trip-date findings; 0 invalid stop references",Pass,Use validated Tuesday trip populations
+6.7,Feed metadata validation,7 checks; 0 reported issues,Pass,Confirm metadata and selected analysis-date coverage

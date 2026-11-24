@@ -1,0 +1,52 @@
+{
+  "notebook": "04_gtfs_cleaning_transformation",
+  "analysis_date": "2026-11-03",
+  "reference_stops": 2381,
+  "validation_checks": 39,
+  "passed_checks": 39,
+  "failed_checks": 0,
+  "files": [
+    {
+      "filename": "gtfs_consolidated_validation.csv",
+      "record_count": 39,
+      "file_size_bytes": 3155,
+      "verified": true
+    },
+    {
+      "filename": "gtfs_validation_stage_summary.csv",
+      "record_count": 5,
+      "file_size_bytes": 240,
+      "verified": true
+    },
+    {
+      "filename": "gtfs_shared_coordinate_stops.csv",
+      "record_count": 6,
+      "file_size_bytes": 1544,
+      "verified": true
+    },
+    {
+      "filename": "gtfs_shared_coordinate_locations.csv",
+      "record_count": 3,
+      "file_size_bytes": 107,
+      "verified": true
+    },
+    {
+      "filename": "gtfs_indicator_completeness.csv",
+      "record_count": 17,
+      "file_size_bytes": 533,
+      "verified": true
+    },
+    {
+      "filename": "gtfs_indicator_completeness_validation.csv",
+      "record_count": 6,
+      "file_size_bytes": 298,
+      "verified": true
+    },
+    {
+      "filename": "gtfs_analytical_limitations.md",
+      "record_count": "<NA>",
+      "file_size_bytes": 1950,
+      "verified": true
+    }
+  ]
+}

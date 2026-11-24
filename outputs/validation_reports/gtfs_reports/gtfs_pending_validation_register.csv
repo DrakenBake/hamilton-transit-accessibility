@@ -1,0 +1,6 @@
+﻿validation_activity,classification,resolution_status,required_action
+Tuesday active service selection,Pending review,Not verified,"Confirm service_id active on selected Tuesday, including date ranges and weekday flags"
+Stop locations within Hamilton,Pending review,Not verified,Spatially validate stop points against study area boundary
+Stop-time chronology,Pending review,Not verified,Check ordering and any permissible missing/interpolated time conventions
+Stop-connectivity reconciliation,Pending review,Not verified,"Resolve 2,378 versus 2,381 stops and maximum route count 14 versus 30"
+Scheduled service-frequency indicators,Pending review,Not verified,Recompute with one documented service date and consistent stop/route definitions

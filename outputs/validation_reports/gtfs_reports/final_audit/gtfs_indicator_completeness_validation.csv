@@ -1,0 +1,7 @@
+validation_check,observed,expected,passed
+Required-field missing values,0,0,True
+Negative count indicators,0,0,True
+Missing service spans,90,90,True
+Missing spans at boardable stops,0,0,True
+Defined spans at non-boardable stops,0,0,True
+Invalid service-availability classifications,0,0,True
