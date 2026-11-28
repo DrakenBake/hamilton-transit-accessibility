@@ -1,0 +1,14 @@
+validation_check,passed
+All 150 reference tracts retained,True
+Exact reference tract membership,True
+Unique tract identifiers,True
+All accessibility counts complete,True
+All accessibility counts non-negative,True
+All accessibility counts integer typed,True
+Boarding stops do not exceed accessible stops,True
+Boardable departures do not exceed arrivals,True
+Boardable routes do not exceed scheduled routes,True
+Boardable tract-route relationships are scheduled,True
+Zero-stop tracts have zero service counts,True
+Boarding stops and departures agree on availability,True
+Boardable routes and departures agree on availability,True

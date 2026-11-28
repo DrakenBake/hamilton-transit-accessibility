@@ -1,0 +1,13 @@
+validation_check,passed,status
+Exactly one primary indicator selected,True,PASS
+Primary indicator available in transit dataset,True,PASS
+Primary indicator available in reconstructed dataset,True,PASS
+Expected tract count,True,PASS
+No missing primary indicator values,True,PASS
+All primary indicator values are finite,True,PASS
+All primary indicator values are non-negative,True,PASS
+Primary indicator contains whole-number counts,True,PASS
+Independent accessibility reconstruction passed,True,PASS
+Historical primary indicator retained,True,PASS
+Baseline reconciliation passed,True,PASS
+Accessibility threshold agrees with reconciled benchmark,True,PASS

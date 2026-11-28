@@ -1,0 +1,2 @@
+tracts_compared,equal_coverage_tracts,service_coverage_below_stop_coverage,service_coverage_above_stop_coverage,zero_stop_coverage_tracts,zero_service_coverage_tracts,mean_coverage_difference_pp,maximum_absolute_difference_pp
+150,123,27,0,6,8,1.1534082156356917,59.908300293678664

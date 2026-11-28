@@ -1,0 +1,3 @@
+pickup_type_raw_normalized,pickup_type_normalized,pickup_type_clean_normalized,pickup_type_classification,regular_boarding_allowed,record_count
+1,1.0,1,No passenger service,False,4402
+<BLANK>,<BLANK>,0,Regular service,True,183362

@@ -1,0 +1,6 @@
+validation_check,passed
+Expected upstream stop count,True
+Upstream stop identifiers complete,True
+Upstream stop identifiers unique,True
+Upstream boarding counts valid,True
+Reference stop membership identical,True

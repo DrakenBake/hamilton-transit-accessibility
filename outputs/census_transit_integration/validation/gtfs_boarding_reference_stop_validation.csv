@@ -1,0 +1,7 @@
+validation_check,passed
+Reference stops available,True
+Expected reference stop count,True
+Reference stop identifiers complete,True
+Reference stop identifiers unique,True
+Boarding stop identifiers complete,True
+All boarding stops in reference universe,True

@@ -1,0 +1,11 @@
+validation_check,passed
+All 150 tracts retained,True
+Exact reference tract membership,True
+Unique tract identifiers,True
+Positive tract areas,True
+Complete coverage values,True
+Finite coverage values,True
+Coverage values non-negative,True
+Coverage values within upper tolerance,True
+Service coverage does not exceed stop coverage,True
+Zero stop coverage implies zero service coverage,True

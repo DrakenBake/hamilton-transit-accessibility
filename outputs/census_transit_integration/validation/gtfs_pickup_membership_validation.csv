@@ -1,0 +1,2 @@
+original_records,transformed_records,matching_stop_events,missing_transformed_events,unexpected_transformed_events,passed
+187764,187764,187764,0,0,True

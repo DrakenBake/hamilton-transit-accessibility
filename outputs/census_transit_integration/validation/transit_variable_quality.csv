@@ -1,0 +1,10 @@
+variable,records,valid_records,missing_records,nonfinite_records,below_minimum_records,above_maximum_records,zero_records,minimum,maximum,mean,median,passed
+accessible_stop_count,150,150,0,0,0,0,51,0.0,24.0,4.64,4.0,True
+accessible_boarding_stops,150,150,0,0,0,0,54,0.0,22.0,4.48,4.0,True
+accessible_scheduled_arrivals,150,150,0,0,0,0,54,0.0,4188.0,444.8466666666667,154.0,True
+accessible_boardable_departures,150,150,0,0,0,0,54,0.0,4041.0,438.93333333333334,139.0,True
+accessible_route_count,150,150,0,0,0,0,54,0.0,17.0,1.48,1.0,True
+accessible_boardable_route_count,150,150,0,0,0,0,54,0.0,17.0,1.48,1.0,True
+stop_coverage_pct,150,150,0,0,0,0,6,0.0,100.00000000000009,75.58458827580436,91.52765119187144,True
+service_coverage_pct,150,150,0,0,0,0,8,0.0,100.00000000000009,74.43118006016867,89.26668092335488,True
+nearest_stop_distance_m,150,150,0,0,0,0,0,2.5968716552526923,12540.986229636812,739.6835812616289,279.94628226617067,True

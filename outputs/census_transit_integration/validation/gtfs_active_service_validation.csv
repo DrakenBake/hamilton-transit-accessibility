@@ -1,0 +1,7 @@
+validation_check,passed
+Active trip dataset contains records,True
+Service identifiers complete,True
+Trip identifiers complete,True
+Trip identifiers unique,True
+No unexpected active services,True
+All expected services represented,True

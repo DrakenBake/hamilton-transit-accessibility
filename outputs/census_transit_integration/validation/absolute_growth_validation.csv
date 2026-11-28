@@ -1,0 +1,4 @@
+indicator,variable,records_compared,matching_records,mismatched_records,stored_net_change,recalculated_net_change,passed
+Population,population_change,150,150,0,32436,32436,True
+Total dwellings,total_dwellings_change,150,150,0,10646,10646,True
+Occupied dwellings,occupied_dwellings_change,150,150,0,11211,11211,True

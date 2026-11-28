@@ -1,0 +1,6 @@
+category,expected_count,observed_count,percentage,passed
+High population and dwelling growth,25,25,16.666666666666664,True
+High population growth only,13,13,8.666666666666668,True
+High dwelling growth only,13,13,8.666666666666668,True
+Neither high growth,98,98,65.33333333333333,True
+Uncertain/undefined,1,1,0.6666666666666667,True

@@ -1,0 +1,7 @@
+validation_item,expected,observed,status
+Configured service date,2026-11-03,2026-11-03,PASS
+Representative weekday,Tuesday,Tuesday,PASS
+Accessibility filename date,2026_11_03,hamilton_tract_transit_accessibility_2026_11_03.csv,PASS
+Actual GTFS service date,2026-11-03,Awaiting upstream evidence inspection,PENDING
+GTFS feed validity period,Selected date within feed validity period,Awaiting feed metadata verification,PENDING
+Calendar exceptions applied,Date-specific additions and removals,Awaiting calendar processing evidence,PENDING

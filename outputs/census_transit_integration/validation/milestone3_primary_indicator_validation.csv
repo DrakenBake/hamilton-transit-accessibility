@@ -1,0 +1,9 @@
+validation_check,passed
+Original and revised growth indicators agree,True
+Original and revised accessibility indicators agree,True
+Historical accessibility indicator is boardable departures,True
+Historical growth indicator available,True
+Historical accessibility indicator available,True
+Current growth indicator available,True
+Current accessibility indicator available,True
+Independent accessibility reconstruction passed,True

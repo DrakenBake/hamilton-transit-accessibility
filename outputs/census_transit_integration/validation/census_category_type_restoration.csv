@@ -1,0 +1,4 @@
+variable,original_dtype,restored_dtype,valid_records,missing_records,unique_categories,blank_labels,missingness_preserved,passed
+growth_category,object,string,150,0,3,0,True,True
+dwelling_growth_category,object,string,150,0,4,0,True,True
+combined_growth_category,object,string,150,0,5,0,True,True

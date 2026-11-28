@@ -1,0 +1,11 @@
+validation_check,passed
+Original population growth count equals 38,True
+Expanded growth count equals 51,True
+All original growth candidates retained,True
+No original growth candidates lost,True
+Exactly 13 additional growth candidates,True
+Additional tract membership matches Notebook 09,True
+All additional candidates are dwelling-only growth,True
+Additional candidates meet dwelling growth threshold,True
+Additional candidates below population growth threshold,True
+Additional dwelling growth reconciles to 1400 units,True

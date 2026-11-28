@@ -1,0 +1,4 @@
+scenario,eligible_tracts,growth_percentile,access_percentile,growth_threshold,access_threshold,high_growth_tracts,low_access_tracts,gap_tracts
+Original M3 reconstruction,150,75.0,25.0,6.783626544140938,0.0,38,54,11
+Revised M3 reconstruction,139,75.0,25.0,6.598630472830527,0.0,35,54,11
+Current population-only benchmark,150,75.0,25.0,6.783626544140938,0.0,38,54,11

@@ -1,0 +1,7 @@
+indicator,records_compared,matching_records,mismatched_records,reconstructed_total,exported_total,reconstructed_zero_tracts,exported_zero_tracts,maximum_absolute_difference,passed
+accessible_stop_count,150,150,0,696,696,51,51,0,True
+accessible_boarding_stops,150,150,0,672,672,54,54,0,True
+accessible_scheduled_arrivals,150,150,0,66727,66727,54,54,0,True
+accessible_boardable_departures,150,150,0,65840,65840,54,54,0,True
+accessible_route_count,150,150,0,222,222,54,54,0,True
+accessible_boardable_route_count,150,150,0,222,222,54,54,0,True

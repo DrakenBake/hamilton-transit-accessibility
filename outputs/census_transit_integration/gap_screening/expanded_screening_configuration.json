@@ -1,0 +1,17 @@
+{
+    "service_date": "2026-11-03",
+    "census_period": "2016-2021",
+    "primary_accessibility": "accessible_boardable_departures",
+    "population_growth_indicator": "population_growth_pct_calculated",
+    "dwelling_growth_indicator": "total_dwellings_growth_pct",
+    "growth_rule": "Population OR dwelling growth",
+    "population_growth_threshold": 6.783626544140938,
+    "dwelling_growth_threshold": 4.272683629380701,
+    "low_accessibility_threshold": 0.0,
+    "reference_population_only_gaps": 11,
+    "expanded_gap_count": 14,
+    "new_dwelling_driven_gaps": 3,
+    "stable_gap_count": 12,
+    "coverage_diagnostic_threshold_pct": 25,
+    "threshold_scenarios": 9
+}

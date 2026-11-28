@@ -1,0 +1,10 @@
+variable,original_dtype,standardized_dtype,valid_records,missing_records,malformed_values,nonfinite_values,fractional_counts,missingness_preserved,passed
+accessible_stop_count,int64,Int64,150,0,0,0,0,True,True
+accessible_boarding_stops,int64,Int64,150,0,0,0,0,True,True
+accessible_scheduled_arrivals,int64,Int64,150,0,0,0,0,True,True
+accessible_boardable_departures,int64,Int64,150,0,0,0,0,True,True
+accessible_route_count,int64,Int64,150,0,0,0,0,True,True
+accessible_boardable_route_count,int64,Int64,150,0,0,0,0,True,True
+stop_coverage_pct,float64,Float64,150,0,0,0,0,True,True
+service_coverage_pct,float64,Float64,150,0,0,0,0,True,True
+nearest_stop_distance_m,float64,Float64,150,0,0,0,0,True,True

@@ -1,0 +1,7 @@
+indicator_a,indicator_b,zero_tracts_a,zero_tracts_b,shared_zero_tracts,exclusive_to_a,exclusive_to_b,membership_disagreements,overall_agreement_pct,jaccard_similarity,identical_zero_membership
+accessible_scheduled_arrivals,accessible_boardable_departures,54,54,54,0,0,0,100.0,1.0,True
+accessible_scheduled_arrivals,accessible_boardable_route_count,54,54,54,0,0,0,100.0,1.0,True
+accessible_scheduled_arrivals,service_coverage_pct,54,8,8,46,0,46,69.33333333333334,0.14814814814814814,False
+accessible_boardable_departures,accessible_boardable_route_count,54,54,54,0,0,0,100.0,1.0,True
+accessible_boardable_departures,service_coverage_pct,54,8,8,46,0,46,69.33333333333334,0.14814814814814814,False
+accessible_boardable_route_count,service_coverage_pct,54,8,8,46,0,46,69.33333333333334,0.14814814814814814,False

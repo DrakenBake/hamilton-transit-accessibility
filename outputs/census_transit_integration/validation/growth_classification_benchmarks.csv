@@ -1,0 +1,5 @@
+classification,expected_true,expected_false,expected_undefined,expected_total,expected_high_growth_pct
+high_population_growth,38,112,0,150,25.333333333333336
+high_dwelling_growth,38,111,1,150,25.333333333333336
+high_growth_either,51,98,1,150,34.0
+high_growth_both,25,125,0,150,16.666666666666664

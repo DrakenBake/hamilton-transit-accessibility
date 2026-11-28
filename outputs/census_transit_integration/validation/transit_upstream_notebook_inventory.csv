@@ -1,0 +1,6 @@
+notebook_number,methodological_stage,candidate_count,candidate_paths,status
+02,GTFS data validation,1,notebooks\02_gtfs_data_validation.ipynb,Unique candidate
+04,GTFS cleaning and transformation,1,notebooks\04_gtfs_cleaning_transformation.ipynb,Unique candidate
+05,GTFS spatial integration,1,notebooks\05_gtfs_spatial_accessibility.ipynb,Unique candidate
+12,Baseline model development and evaluation,1,notebooks\12_baseline_model_development_evaluation.ipynb,Unique candidate
+13,Machine learning model development and evaluation,1,notebooks\13_machine_learning_model.ipynb,Unique candidate

@@ -1,0 +1,4 @@
+indicator,total_2016,total_2021,net_change,sum_of_tract_changes,expected_upstream_change,difference_from_upstream,aggregate_growth_pct,passed
+Population,536917,569353,32436,32436,32436,0,6.04115719934366,True
+Total dwellings,222918,233564,10646,10646,10646,0,4.775747135718067,True
+Occupied dwellings,211596,222807,11211,11211,11211,0,5.298304315771564,True

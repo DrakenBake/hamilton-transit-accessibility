@@ -1,0 +1,8 @@
+metric,count
+Total scheduled stop events,187764
+Regular pickup permitted,183362
+Non-regular pickup,4402
+Undefined pickup eligibility,0
+Regular pickup with invalid departure seconds,0
+Reconstructed boardable departure candidates,183362
+Boardable candidates at or after 24:00:00,8838

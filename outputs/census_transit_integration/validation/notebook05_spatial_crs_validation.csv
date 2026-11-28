@@ -1,0 +1,13 @@
+validation_check,passed
+All reference stops retained,True
+Stop membership preserved,True
+Stop identifiers unique,True
+All stop coordinates valid,True
+All reference tracts retained,True
+Stop geometries valid,True
+Tract geometries valid,True
+No empty stop geometries,True
+No empty tract geometries,True
+Common projected CRS,True
+Projected CRS confirmed,True
+Metre-based coordinate units,True

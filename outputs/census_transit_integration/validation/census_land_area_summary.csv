@@ -1,0 +1,5 @@
+variable,valid_records,missing_records,nonfinite_records,nonpositive_records,minimum,median,maximum,total
+census_landarea,150,0,0,0,0.316,1.22505,137.7485,1118.3093000000001
+boundary_landarea,150,0,0,0,0.316,1.22505,137.7485,1118.3093000000001
+geosuite_ctarea_numeric,150,0,0,0,0.316,1.22505,137.7485,1118.3093000000001
+polygon_area_km2,150,0,0,0,0.31579010538229,1.2249987540619713,138.60760299200984,1127.7385976900705

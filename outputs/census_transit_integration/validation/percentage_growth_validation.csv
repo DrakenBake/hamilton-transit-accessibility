@@ -1,0 +1,4 @@
+indicator,variable,records_compared,valid_pairs,stored_undefined,recalculated_undefined,matching_records,mismatched_records,maximum_absolute_difference,missingness_agreement,passed
+Population,population_growth_pct,150,150,0,0,150,0,7.105427357601002e-15,True,True
+Total dwellings,total_dwellings_growth_pct,150,149,1,1,150,0,1.4210854715202004e-14,True,True
+Occupied dwellings,occupied_dwellings_growth_pct,150,149,1,1,150,0,7.105427357601002e-15,True,True

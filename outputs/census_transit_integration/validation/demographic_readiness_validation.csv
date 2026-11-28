@@ -1,0 +1,19 @@
+validation_check,passed
+Historical demographic counts validated,True
+Dwelling occupancy consistency validated,True
+Absolute growth calculations verified,True
+All 450 absolute growth comparisons completed,True
+Percentage growth calculations verified,True
+All 450 percentage growth comparisons completed,True
+Original population growth variables reconciled,True
+All undefined growth observations explained,True
+Exactly two undefined growth observations,True
+Exactly one affected census tract,True
+Expected affected census tract identified,True
+Undefined population growth observations absent,True
+Expected dwelling growth missingness preserved,True
+Aggregate demographic changes reconciled,True
+Official census land area validated,True
+Population density indicator validated,True
+All 150 census tracts retained,True
+Expanded growth classification preserved,True

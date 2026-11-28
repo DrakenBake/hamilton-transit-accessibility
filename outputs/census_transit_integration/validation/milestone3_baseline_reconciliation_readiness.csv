@@ -1,0 +1,13 @@
+validation_check,passed
+Historical primary accessibility indicator confirmed,True
+Historical population growth indicator confirmed,True
+Historical and current tract membership agree,True
+Independent accessibility reconstruction passed,True
+Historical threshold reconciliation passed,True
+Demographic reconciliation passed,True
+All expected demographic attributes compared,True
+No demographic discrepancies,True
+All current tracts are core eligible,True
+All reconstructed gap memberships agree,True
+Current benchmark reproduces reference gap count,True
+Current benchmark retains exact reference membership,True

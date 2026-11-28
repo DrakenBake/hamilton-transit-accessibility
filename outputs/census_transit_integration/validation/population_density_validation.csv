@@ -1,0 +1,11 @@
+validation_check,passed
+All 150 census tracts retained,True
+Census tract identifiers remain unique,True
+All standardized land area values available,True
+Original land area values preserved,True
+All land area denominators positive,True
+All population density observations available,True
+All population density observations finite,True
+All population density observations positive,True
+Independent density recalculation agrees,True
+Original population counts reconstructed,True

@@ -1,0 +1,7 @@
+validation_check,passed
+All 150 tracts retained,True
+Exact reference tract membership,True
+Unique tract identifiers,True
+Complete nearest-stop distances,True
+Finite nearest-stop distances,True
+Non-negative nearest-stop distances,True

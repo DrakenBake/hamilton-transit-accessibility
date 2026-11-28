@@ -1,0 +1,3 @@
+variable,records,missing_records,minimum,maximum,below_zero,above_100,precision_artifacts,substantive_range_violations,passed
+stop_coverage_pct,150,0,0.0,100.00000000000009,0,11,11,0,True
+service_coverage_pct,150,0,0.0,100.00000000000009,0,11,11,0,True

@@ -1,0 +1,8 @@
+validation_check,passed
+Complete census tract membership,True
+Census and transit identifiers agree,True
+Census geometry alignment,True
+Demographic validation passed,True
+Spatial accessibility accepted,True
+Historical benchmark reconciled,True
+Primary accessibility accepted,True

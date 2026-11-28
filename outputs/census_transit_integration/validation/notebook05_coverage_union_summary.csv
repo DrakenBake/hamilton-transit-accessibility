@@ -1,0 +1,3 @@
+coverage_type,source_stops,radius_m,geometry_type,union_area_km2,valid_geometry
+Geographic stop coverage,2381,400.0,MultiPolygon,190.64149047321004,True
+Service-filtered coverage,2291,400.0,MultiPolygon,182.42260536722108,True

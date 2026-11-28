@@ -1,3 +1,3 @@
-dataset,reference_tracts,dataset_tracts,matched_tracts,missing_tracts,extra_tracts,status
-Census,150,150,150,0,0,PASS
-Transit,150,150,150,0,0,PASS
+dataset,reference_tracts,dataset_tracts,matched_tracts,missing_tracts,extra_tracts,coverage_pct,status,passed
+Census,150,150,150,0,0,100.0,PASS,True
+Transit,150,150,150,0,0,100.0,PASS,True

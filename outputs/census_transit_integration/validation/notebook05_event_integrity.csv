@@ -1,0 +1,7 @@
+validation_check,passed
+Expected stop-event count,True
+Complete stop-event identifiers,True
+Unique trip and stop sequence,True
+Complete service dates,True
+Correct selected service date,True
+Exact active trip membership,True

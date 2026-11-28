@@ -1,0 +1,2 @@
+reference_stops,total_boardable_departures,stops_with_boarding,stops_without_boarding,stops_with_boarding_pct,minimum,q1,median,mean,q3,maximum,standard_deviation
+2381,183362,2291,90,96.22007559848804,0,40.0,58.0,77.0104997900042,83.0,1155,68.3560646203419

@@ -1,0 +1,10 @@
+validation_check,passed
+Expected historical tract count,True
+Complete historical tract identifiers,True
+Unique historical tract identifiers,True
+Historical and current census membership agree,True
+Historical and current transit membership agree,True
+Historical and boundary membership agree,True
+Unique historical gap identifiers,True
+Historical gap membership is consistent,True
+Expected historical gap count,True

@@ -1,0 +1,3 @@
+evidence_key,expected_service_date,total_records,valid_dates,missing_dates,invalid_dates,unexpected_dates,observed_service_dates,status
+active_tuesday_trips,2026-11-03,4097,4097,0,0,0,2026-11-03,PASS
+dated_stop_times,2026-11-03,187764,187764,0,0,0,2026-11-03,PASS

@@ -1,0 +1,7 @@
+validation_check,passed
+All 150 tract areas compared,True
+No missing census land area values,True
+All census land areas finite,True
+All census land areas positive,True
+Census and boundary land areas agree,True
+Census and GeoSuite land areas agree,True

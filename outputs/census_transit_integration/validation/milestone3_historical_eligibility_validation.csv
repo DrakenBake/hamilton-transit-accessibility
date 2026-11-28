@@ -1,0 +1,6 @@
+validation_check,passed
+Eligible tract count matches configuration,True
+Excluded tract count matches configuration,True
+Core eligibility agrees with validity flags,True
+Excluded and insufficient-evidence membership agree,True
+Historical gap tracts are core eligible,True

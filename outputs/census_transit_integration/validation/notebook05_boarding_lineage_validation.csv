@@ -1,0 +1,7 @@
+validation_check,passed
+No unsupported pickup codes,True
+Expected boardable event count,True
+Exact boarding event membership,True
+Complete trip attribution,True
+Exact route attribution,True
+Exact service attribution,True

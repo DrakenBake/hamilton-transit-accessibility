@@ -1,0 +1,4 @@
+validation_check,passed
+Expected service date is Tuesday,True
+Transit filename matches expected date,True
+Registered transit file exists,True

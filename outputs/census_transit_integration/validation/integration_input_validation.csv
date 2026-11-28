@@ -1,4 +1,8 @@
-dataset,path,exists,status
-Census population growth,E:\CIND_820_Big_Data_Analytics_Project\Hamilton_Trans_Access\outputs\spatial\hamilton_population_growth_2021_ct.gpkg,True,PASS
-Transit accessibility,E:\CIND_820_Big_Data_Analytics_Project\Hamilton_Trans_Access\outputs\accessibility\hamilton_tract_transit_accessibility_2026_11_03.csv,True,PASS
-2021 census tract boundaries,E:\CIND_820_Big_Data_Analytics_Project\Hamilton_Trans_Access\outputs\spatial\hamilton_2021_verified_tracts.gpkg,True,PASS
+dataset,role,path,exists,size_bytes,status
+Census population and dwelling growth,Analytical input,outputs/spatial/hamilton_population_dwelling_growth_2021_ct.gpkg,True,815104,PASS
+Transit accessibility,Analytical input,outputs/accessibility/hamilton_tract_transit_accessibility_2026_11_03.csv,True,12163,PASS
+2021 census tract boundaries,Analytical input,outputs/spatial/hamilton_2021_verified_tracts.gpkg,True,782336,PASS
+Notebook 10 run manifest,Supporting provenance,outputs/census/tables/census_spatial_mapping_run_manifest.json,True,5998,PASS
+Notebook 10 export schema,Supporting provenance,outputs/census/tables/census_spatial_export_schema.csv,True,1249,PASS
+Notebook 10 field rename register,Supporting provenance,outputs/census/tables/geopackage_field_renames.json,True,95,PASS
+Notebook 10 validation summary,Supporting provenance,outputs/census/tables/census_spatial_validation_stage_summary.csv,True,656,PASS

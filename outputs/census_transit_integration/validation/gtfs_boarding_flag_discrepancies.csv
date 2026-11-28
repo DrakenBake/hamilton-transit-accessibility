@@ -1,0 +1,1 @@
+trip_id,stop_id,stop_sequence,pickup_type_raw,pickup_type_clean,pickup_type_classification,independent_regular_boarding,upstream_regular_boarding

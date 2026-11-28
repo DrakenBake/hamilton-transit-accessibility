@@ -1,0 +1,12 @@
+verification_stage,total_checks,passed_checks,failed_checks,status
+Input lineage readiness,10,10,0,PASS
+Coordinate reference system,12,12,0,PASS
+Representative-point validation,10,10,0,PASS
+Catchment construction,9,9,0,PASS
+Accessibility count validation,13,13,0,PASS
+Coverage stop population,6,6,0,PASS
+Coverage union geometry,7,7,0,PASS
+Coverage reconstruction,10,10,0,PASS
+Nearest-stop distance validation,6,6,0,PASS
+Reconstructed dataset structure,5,5,0,PASS
+Final accessibility indicator reconciliation,9,9,0,PASS

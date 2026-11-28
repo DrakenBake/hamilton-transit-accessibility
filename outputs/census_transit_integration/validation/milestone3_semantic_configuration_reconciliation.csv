@@ -1,0 +1,12 @@
+parameter,original_value,revised_value,status
+Growth indicator,population_growth_pct_calculated,population_growth_pct_calculated,Matching
+Primary accessibility indicator,accessible_boardable_departures,accessible_boardable_departures,Matching
+Growth percentile,75,75,Matching
+Accessibility percentile,25,25,Matching
+Expected census tracts,150,150,Matching
+Core eligible tracts,150,139,Different
+Growth threshold,6.783626544140938,6.598630472830527,Different
+Accessibility threshold,0.0,0.0,Matching
+Coverage sensitivity threshold,90.0,90.0,Matching
+Reference gap count,11,11,Matching
+Transit reference year,2026,2026,Matching

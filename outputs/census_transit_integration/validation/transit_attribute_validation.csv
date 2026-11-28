@@ -1,0 +1,10 @@
+variable,records_compared,matching_records,mismatched_records,missingness_preserved,passed
+accessible_stop_count,150,150,0,True,True
+accessible_boarding_stops,150,150,0,True,True
+accessible_scheduled_arrivals,150,150,0,True,True
+accessible_boardable_departures,150,150,0,True,True
+accessible_route_count,150,150,0,True,True
+accessible_boardable_route_count,150,150,0,True,True
+stop_coverage_pct,150,150,0,True,True
+service_coverage_pct,150,150,0,True,True
+nearest_stop_distance_m,150,150,0,True,True

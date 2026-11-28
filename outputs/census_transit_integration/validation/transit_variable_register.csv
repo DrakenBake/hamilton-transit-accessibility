@@ -1,0 +1,10 @@
+variable,analytical_dimension,unit,expected_dtype,available,dtype_as_loaded
+accessible_stop_count,Stop availability,Stops,Int64,True,int64
+accessible_boarding_stops,Stop availability,Stops,Int64,True,int64
+accessible_scheduled_arrivals,Service intensity,Scheduled arrivals,Int64,True,int64
+accessible_boardable_departures,Service intensity,Boardable departures,Int64,True,int64
+accessible_route_count,Route connectivity,Distinct routes,Int64,True,int64
+accessible_boardable_route_count,Route connectivity,Distinct boardable routes,Int64,True,int64
+stop_coverage_pct,Spatial coverage,Percentage,Float64,True,float64
+service_coverage_pct,Spatial coverage,Percentage,Float64,True,float64
+nearest_stop_distance_m,Stop proximity,Metres,Float64,True,float64

@@ -1,0 +1,5 @@
+service_id,expected_active,observed_active,scheduled_trip_records
+14601_merged_2208715,True,True,212
+1601,True,True,43
+1_merged_2208712,True,True,3838
+8701_merged_2208703,True,True,4

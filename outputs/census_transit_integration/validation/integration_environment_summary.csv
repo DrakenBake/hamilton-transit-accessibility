@@ -1,7 +1,16 @@
 item,value
+Execution timestamp UTC,2026-11-27T04:26:59.494372+00:00
 Python version,3.13.17
+Operating system,Windows-11-10.0.26300-SP0
 pandas version,2.3.3
+NumPy version,2.3.5
 GeoPandas version,1.2.0
+Matplotlib version,3.10.0
+Seaborn version,0.13.2
+SciPy version,1.16.3
 Project root,E:\CIND_820_Big_Data_Analytics_Project\Hamilton_Trans_Access
-Directory validation,REVIEW REQUIRED
-Candidate processed files,389
+Expected census tracts,150
+Expected transit service date,2026-11-03
+Directory validation,PASS
+Upstream processed files,120
+Candidate integration datasets,74

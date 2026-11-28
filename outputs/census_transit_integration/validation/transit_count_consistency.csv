@@ -1,0 +1,11 @@
+validation_check,tracts_evaluated,affected_tracts,status,passed
+Boarding stops exceed accessible stops,150,0,PASS,True
+Boardable routes exceed accessible routes,150,0,PASS,True
+Zero accessible stops but positive boarding stops,150,0,PASS,True
+Zero accessible stops but positive scheduled arrivals,150,0,PASS,True
+Zero accessible stops but positive accessible routes,150,0,PASS,True
+Zero boarding stops but positive boardable departures,150,0,PASS,True
+Zero boardable routes but positive boardable departures,150,0,PASS,True
+Zero accessible routes but positive scheduled arrivals,150,0,PASS,True
+Positive boarding stops but zero boardable departures,150,0,PASS,True
+Positive boardable routes but zero boardable departures,150,0,PASS,True

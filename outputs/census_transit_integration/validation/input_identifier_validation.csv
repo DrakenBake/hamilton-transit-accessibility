@@ -1,4 +1,4 @@
-dataset,records,missing_CTUID,unique_CTUID,duplicate_CTUID_rows,invalid_format,status
-Census,150,0,150,0,0,PASS
-Transit,150,0,150,0,0,PASS
-Boundaries,150,0,150,0,0,PASS
+dataset,records,missing_CTUID,unique_CTUID,duplicate_CTUID_rows,invalid_format,status,passed
+Census,150,0,150,0,0,PASS,True
+Transit,150,0,150,0,0,PASS,True
+Boundaries,150,0,150,0,0,PASS,True

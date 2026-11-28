@@ -1,0 +1,2 @@
+population_only_gaps,expanded_gaps,retained_gaps,new_gaps,lost_gaps,reference_gap_prevalence_pct,expanded_gap_prevalence_pct,relative_increase_pct,reference_retention_pct,jaccard_similarity
+11,14,11,3,0,7.333333333333333,9.333333333333334,27.27272727272727,100.0,0.7857142857142857

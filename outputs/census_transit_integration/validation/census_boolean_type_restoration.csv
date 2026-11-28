@@ -1,0 +1,5 @@
+variable,original_dtype,restored_dtype,true_count,false_count,undefined_count,invalid_encodings,missingness_preserved,passed
+high_population_growth,int64,boolean,38,112,0,0,True,True
+high_dwelling_growth,float64,boolean,38,111,1,0,True,True
+high_growth_either,float64,boolean,51,98,1,0,True,True
+high_growth_both,int64,boolean,25,125,0,0,True,True

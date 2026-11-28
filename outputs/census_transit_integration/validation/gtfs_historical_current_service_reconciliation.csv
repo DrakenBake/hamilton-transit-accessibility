@@ -1,0 +1,4 @@
+metric,historical_baseline,independently_reconstructed,current_transformed,current_minus_historical,current_minus_reconstructed,current_matches_raw,historical_matches_raw
+Active services,4,4,4,0,0,True,True
+Scheduled trips,3719,4097,4097,378,0,True,False
+Scheduled stop times,171683,187764,187764,16081,0,True,False

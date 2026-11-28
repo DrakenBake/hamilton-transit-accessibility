@@ -1,0 +1,3 @@
+validation_check,affected_tracts,status,passed
+Zero accessible stops within reference catchment,0,PASS,True
+Positive accessible stops outside reference catchment,0,PASS,True

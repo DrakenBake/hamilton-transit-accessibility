@@ -1,0 +1,3 @@
+dataset,feature_count,crs,geometry_types,valid_geometries,min_x,min_y,max_x,max_y,distance_unit
+GTFS reference stops,2381,EPSG:26917,Point,2381,570718.948817628,4778748.2773278495,610521.2639216532,4798836.994798823,metres
+Verified census tracts,150,EPSG:26917,MultiPolygon,150,560922.339197725,4767177.758132527,611889.554919007,4813579.778561588,metres

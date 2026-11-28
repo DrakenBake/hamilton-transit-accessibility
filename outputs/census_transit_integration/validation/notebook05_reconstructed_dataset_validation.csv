@@ -1,0 +1,6 @@
+validation_check,passed
+Expected dataset dimensions,True
+Exact reference tract membership,True
+Unique tract identifiers,True
+All accessibility indicators complete,True
+Original export schema preserved,True

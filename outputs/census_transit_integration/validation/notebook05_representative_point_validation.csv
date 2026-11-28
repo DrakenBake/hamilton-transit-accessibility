@@ -1,0 +1,11 @@
+validation_check,passed
+All 150 tracts represented,True
+Complete CTUID values,True
+Unique CTUID values,True
+Exact tract membership,True
+All geometries are points,True
+All point geometries valid,True
+No missing point geometries,True
+No empty point geometries,True
+Points inside associated tracts,True
+Projected CRS preserved,True

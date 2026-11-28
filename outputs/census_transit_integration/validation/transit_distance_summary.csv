@@ -1,0 +1,2 @@
+records,valid_records,missing_records,negative_records,zero_distance_records,minimum_m,q1_m,median_m,q3_m,maximum_m,mean_m,standard_deviation_m,within_reference_catchment,outside_reference_catchment,passed
+150,150,0,0,0,2.5968716552526923,108.1718257029087,279.94628226617067,429.8414033345929,12540.986229636812,739.6835812616289,1651.6640951846096,99,51,True

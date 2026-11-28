@@ -1,0 +1,5 @@
+category,tract_count,percentage
+Service identified by both methods,96,64.0
+Tract-wide coverage only,46,30.667
+Representative-point service only,0,0.0
+No service identified by either method,8,5.333

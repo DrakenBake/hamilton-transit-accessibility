@@ -1,0 +1,18 @@
+validation_check,passed,status
+All four boarding evidence files available,True,PASS
+Original stop-event membership preserved,True,PASS
+All pickup classifications defined,True,PASS
+Independent and upstream boarding flags agree,True,PASS
+All regular pickups have valid departure seconds,True,PASS
+Scheduled events fully partitioned,True,PASS
+Boardable departure count reconciled,True,PASS
+Original and retry exports validated,True,PASS
+Original and retry memberships identical,True,PASS
+Original and retry checksums identical,True,PASS
+Reference stop validation passed,True,PASS
+Complete reference stop universe retained,True,PASS
+Independent aggregation total reconciled,True,PASS
+Upstream stop summary validation passed,True,PASS
+Exact stop-level boarding agreement,True,PASS
+No stop-level boarding discrepancies,True,PASS
+Upstream stop-time audit checks passed,True,PASS

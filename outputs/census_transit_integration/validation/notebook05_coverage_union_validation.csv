@@ -1,0 +1,8 @@
+validation_check,passed
+Geographic coverage geometry valid,True
+Service coverage geometry valid,True
+Geographic coverage non-empty,True
+Service coverage non-empty,True
+Coverage areas positive,True
+Service coverage does not exceed geographic coverage,True
+Service coverage spatially contained,True

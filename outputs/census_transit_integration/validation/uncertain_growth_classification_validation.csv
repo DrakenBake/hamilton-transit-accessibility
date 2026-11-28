@@ -1,0 +1,9 @@
+validation_check,passed
+Exactly one uncertain growth tract,True
+Expected uncertain tract identified,True
+Population growth classification is False,True
+Dwelling growth classification remains undefined,True
+Combined OR classification remains undefined,True
+Combined AND classification is False,True
+Uncertain category label preserved,True
+Undefined dwelling growth values preserved,True

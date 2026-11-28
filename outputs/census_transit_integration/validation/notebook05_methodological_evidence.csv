@@ -1,0 +1,158 @@
+evidence_category,cell_index,cell_type,matched_keywords,verification_status
+Input datasets,0,markdown,validated,Pending review
+Temporal provenance,0,markdown,tuesday,Pending review
+Representative point and catchment,0,markdown,400,Pending review
+Temporal provenance,1,markdown,tuesday,Pending review
+Input datasets,5,code,cleaned_gtfs,Pending review
+Input datasets,6,markdown,cleaned_gtfs | validated,Pending review
+Temporal provenance,6,markdown,tuesday,Pending review
+Input datasets,7,markdown,validated,Pending review
+Temporal provenance,7,markdown,tuesday,Pending review
+Input datasets,8,code,read_csv | cleaned_gtfs | validated,Pending review
+Temporal provenance,8,code,tuesday,Pending review
+Input datasets,10,code,read_file,Pending review
+Input datasets,11,markdown,validated,Pending review
+Temporal provenance,11,markdown,tuesday,Pending review
+Coordinate reference system,11,markdown,26917 | 4326,Pending review
+Input datasets,13,code,validated,Pending review
+Temporal provenance,13,code,tuesday,Pending review
+Boarding and route aggregation,13,code,boardable_departures | route_count,Pending review
+Boarding and route aggregation,15,code,route_count,Pending review
+Input datasets,16,markdown,validated,Pending review
+Temporal provenance,16,markdown,tuesday,Pending review
+Coordinate reference system,19,code,4326 | points_from_xy,Pending review
+Coordinate reference system,21,code,to_crs,Pending review
+Representative point and catchment,25,code,intersects,Pending review
+Tract-wide coverage,25,code,union_all,Pending review
+Boarding and route aggregation,26,code,boardable_departures | route_count,Pending review
+Final accessibility export,30,code,to_csv | to_file,Pending review
+Input datasets,31,markdown,validated,Pending review
+Temporal provenance,31,markdown,tuesday,Pending review
+Input datasets,33,markdown,validated,Pending review
+Representative point and catchment,33,markdown,intersects,Pending review
+Tract-wide coverage,36,markdown,intersection,Pending review
+Representative point and catchment,37,code,sjoin | intersects,Pending review
+Boarding and route aggregation,37,code,nunique,Pending review
+Boarding and route aggregation,39,code,nunique | groupby,Pending review
+Final accessibility export,41,code,to_csv,Pending review
+Boarding and route aggregation,43,code,nunique,Pending review
+Boarding and route aggregation,45,code,boardable_departures | nunique | groupby,Pending review
+Input datasets,46,markdown,validated,Pending review
+Representative point and catchment,46,markdown,400,Pending review
+Input datasets,47,markdown,validated,Pending review
+Final accessibility export,48,code,to_csv | to_file,Pending review
+Final accessibility export,50,code,to_csv,Pending review
+Input datasets,51,markdown,validated,Pending review
+Temporal provenance,51,markdown,tuesday,Pending review
+Representative point and catchment,51,markdown,400,Pending review
+Representative point and catchment,52,markdown,centroid,Pending review
+Coordinate reference system,53,code,26917,Pending review
+Representative point and catchment,53,code,representative_point,Pending review
+Representative point and catchment,56,markdown,400,Pending review
+Representative point and catchment,57,code,buffer( | 400,Pending review
+Representative point and catchment,59,code,400 | sjoin | intersects,Pending review
+Boarding and route aggregation,59,code,boardable_departures | nunique,Pending review
+Input datasets,60,markdown,validated,Pending review
+Boarding and route aggregation,61,code,boardable_departures | nunique | groupby,Pending review
+Boarding and route aggregation,63,code,boardable_departures,Pending review
+Input datasets,64,markdown,validated,Pending review
+Temporal provenance,64,markdown,tuesday,Pending review
+Representative point and catchment,67,code,sjoin,Pending review
+Boarding and route aggregation,67,code,nunique,Pending review
+Nearest-stop distance,67,code,nearest_stop_distance_m | sjoin_nearest,Pending review
+Nearest-stop distance,69,code,nearest_stop_distance_m,Pending review
+Representative point and catchment,70,markdown,400,Pending review
+Representative point and catchment,71,code,buffer( | 400 | sjoin | intersects,Pending review
+Boarding and route aggregation,71,code,boardable_departures | nunique | groupby,Pending review
+Nearest-stop distance,73,code,nearest_stop_distance_m,Pending review
+Nearest-stop distance,75,code,nearest_stop_distance_m,Pending review
+Input datasets,76,markdown,validated,Pending review
+Temporal provenance,76,markdown,tuesday,Pending review
+Representative point and catchment,76,markdown,400,Pending review
+Input datasets,77,markdown,validated,Pending review
+Temporal provenance,77,markdown,tuesday,Pending review
+Representative point and catchment,77,markdown,400,Pending review
+Tract-wide coverage,77,markdown,intersection,Pending review
+Coordinate reference system,78,code,26917,Pending review
+Representative point and catchment,78,code,buffer( | 400,Pending review
+Tract-wide coverage,78,code,union_all | intersection | stop_coverage_pct,Pending review
+Input datasets,79,markdown,validated,Pending review
+Temporal provenance,79,markdown,tuesday,Pending review
+Temporal provenance,80,code,tuesday,Pending review
+Representative point and catchment,80,code,buffer( | 400,Pending review
+Boarding and route aggregation,80,code,boardable_departures,Pending review
+Tract-wide coverage,80,code,union_all | intersection | service_coverage_pct,Pending review
+Temporal provenance,81,markdown,tuesday,Pending review
+Representative point and catchment,81,markdown,400,Pending review
+Boarding and route aggregation,82,code,boardable_departures,Pending review
+Tract-wide coverage,82,code,stop_coverage_pct | service_coverage_pct,Pending review
+Boarding and route aggregation,84,code,boardable_departures,Pending review
+Tract-wide coverage,84,code,service_coverage_pct,Pending review
+Tract-wide coverage,86,code,stop_coverage_pct | service_coverage_pct,Pending review
+Temporal provenance,87,markdown,tuesday,Pending review
+Representative point and catchment,87,markdown,400,Pending review
+Representative point and catchment,89,code,400 | sjoin,Pending review
+Boarding and route aggregation,89,code,boardable_departures,Pending review
+Tract-wide coverage,89,code,service_coverage_pct,Pending review
+Nearest-stop distance,89,code,sjoin_nearest,Pending review
+Temporal provenance,90,markdown,tuesday,Pending review
+Representative point and catchment,90,markdown,400,Pending review
+Input datasets,91,markdown,validated,Pending review
+Temporal provenance,91,markdown,tuesday,Pending review
+Representative point and catchment,91,markdown,400,Pending review
+Input datasets,92,markdown,validated,Pending review
+Temporal provenance,92,markdown,tuesday,Pending review
+Input datasets,93,code,validated,Pending review
+Temporal provenance,93,code,tuesday,Pending review
+Boarding and route aggregation,93,code,nunique,Pending review
+Input datasets,95,code,validated,Pending review
+Temporal provenance,95,code,tuesday,Pending review
+Boarding and route aggregation,95,code,nunique,Pending review
+Boarding and route aggregation,97,code,route_count | nunique | groupby,Pending review
+Temporal provenance,99,code,tuesday,Pending review
+Boarding and route aggregation,99,code,route_count | nunique,Pending review
+Input datasets,100,markdown,validated,Pending review
+Temporal provenance,100,markdown,tuesday,Pending review
+Representative point and catchment,100,markdown,400,Pending review
+Boarding and route aggregation,101,code,route_count,Pending review
+Tract-wide coverage,101,code,stop_coverage_pct | service_coverage_pct,Pending review
+Nearest-stop distance,101,code,nearest_stop_distance_m,Pending review
+Final accessibility export,101,code,final_accessibility_df,Pending review
+Boarding and route aggregation,103,code,boardable_departures | route_count,Pending review
+Tract-wide coverage,103,code,stop_coverage_pct | service_coverage_pct,Pending review
+Nearest-stop distance,103,code,nearest_stop_distance_m,Pending review
+Final accessibility export,103,code,final_accessibility_df,Pending review
+Boarding and route aggregation,105,code,boardable_departures | route_count,Pending review
+Tract-wide coverage,105,code,service_coverage_pct,Pending review
+Final accessibility export,105,code,final_accessibility_df,Pending review
+Temporal provenance,106,markdown,tuesday,Pending review
+Representative point and catchment,106,markdown,400,Pending review
+Boarding and route aggregation,106,markdown,pickup_type | route_count,Pending review
+Temporal provenance,108,code,tuesday,Pending review
+Boarding and route aggregation,108,code,pickup_type,Pending review
+Temporal provenance,109,markdown,tuesday,Pending review
+Representative point and catchment,109,markdown,400,Pending review
+Input datasets,110,markdown,validated,Pending review
+Temporal provenance,110,markdown,tuesday,Pending review
+Representative point and catchment,110,markdown,400,Pending review
+Boarding and route aggregation,110,markdown,pickup_type | route_count,Pending review
+Temporal provenance,111,code,tuesday,Pending review
+Boarding and route aggregation,111,code,pickup_type,Pending review
+Temporal provenance,113,code,tuesday,Pending review
+Boarding and route aggregation,113,code,route_count | nunique | groupby,Pending review
+Boarding and route aggregation,115,code,boardable_departures | route_count,Pending review
+Final accessibility export,115,code,final_accessibility_df,Pending review
+Boarding and route aggregation,117,code,route_count,Pending review
+Final accessibility export,117,code,final_accessibility_df,Pending review
+Input datasets,118,markdown,validated,Pending review
+Temporal provenance,118,markdown,tuesday,Pending review
+Representative point and catchment,118,markdown,400,Pending review
+Final accessibility export,120,code,to_csv | final_accessibility_df | hamilton_tract_transit_accessibility,Pending review
+Final accessibility export,122,code,to_file | final_accessibility_df | hamilton_tract_transit_accessibility,Pending review
+Input datasets,124,code,read_csv | read_file,Pending review
+Final accessibility export,124,code,final_accessibility_df,Pending review
+Input datasets,125,markdown,validated,Pending review
+Temporal provenance,125,markdown,tuesday,Pending review
+Coordinate reference system,125,markdown,26917,Pending review
+Representative point and catchment,125,markdown,400,Pending review
+Final accessibility export,125,markdown,hamilton_tract_transit_accessibility,Pending review

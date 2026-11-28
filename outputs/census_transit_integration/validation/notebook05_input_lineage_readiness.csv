@@ -1,0 +1,11 @@
+validation_check,passed,status
+Actual input files available,True,PASS
+Stop-event integrity verified,True,PASS
+Exact scheduled event membership,True,PASS
+Boarding and route lineage verified,True,PASS
+Complete reference stop membership,True,PASS
+Exact stop-level membership,True,PASS
+Stop-level attributes reconciled,True,PASS
+Scheduled arrival total reconciled,True,PASS
+Boardable departure total reconciled,True,PASS
+Registered census boundary available,True,PASS

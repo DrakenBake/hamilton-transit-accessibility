@@ -1,0 +1,4 @@
+scenario,eligible_tracts,reference_gap_count,scenario_gap_count,retained_reference_gaps,new_gap_tracts,lost_gap_tracts,retention_pct,jaccard,identical_gap_membership
+Original M3 reconstruction,150,11,11,11,0,0,100.0,1.0,True
+Revised M3 reconstruction,139,11,11,11,0,0,100.0,1.0,True
+Current population-only benchmark,150,11,11,11,0,0,100.0,1.0,True

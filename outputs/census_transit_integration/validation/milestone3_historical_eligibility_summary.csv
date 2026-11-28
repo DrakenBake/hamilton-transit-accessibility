@@ -1,0 +1,6 @@
+eligibility_condition,total_tracts,passed_tracts,failed_tracts
+growth_valid,150,150,0
+access_valid,150,150,0
+coverage_valid,150,139,11
+core_eligible,150,139,11
+coverage_90_eligible,150,63,87

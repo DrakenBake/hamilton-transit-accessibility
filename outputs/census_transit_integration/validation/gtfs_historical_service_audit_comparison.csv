@@ -1,0 +1,7 @@
+metric,historical_value,reconstructed_value,difference,passed
+regular_services,1,1,0,True
+exception_additions,3,3,0,True
+exception_removals,0,0,0,True
+newly_activated_services,3,3,0,True
+regular_services_removed,0,0,0,True
+final_active_services,4,4,0,True

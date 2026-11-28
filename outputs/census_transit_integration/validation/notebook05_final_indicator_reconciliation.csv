@@ -1,0 +1,10 @@
+indicator_type,indicator,records_compared,matching_records,mismatched_records,maximum_absolute_difference,absolute_tolerance,passed,agreement_pct
+Count,accessible_stop_count,150,150,0,0.0,0.0,True,100.0
+Count,accessible_boarding_stops,150,150,0,0.0,0.0,True,100.0
+Count,accessible_scheduled_arrivals,150,150,0,0.0,0.0,True,100.0
+Count,accessible_boardable_departures,150,150,0,0.0,0.0,True,100.0
+Count,accessible_route_count,150,150,0,0.0,0.0,True,100.0
+Count,accessible_boardable_route_count,150,150,0,0.0,0.0,True,100.0
+Coverage percentage,stop_coverage_pct,150,150,0,1.4210854715202004e-14,1e-08,True,100.0
+Coverage percentage,service_coverage_pct,150,150,0,1.4210854715202004e-14,1e-08,True,100.0
+Distance,nearest_stop_distance_m,150,150,0,9.094947017729282e-13,1e-06,True,100.0

@@ -1,0 +1,6 @@
+assessment,status,decision
+Current Tuesday dataset,VERIFIED,Retain current transformed records
+Historical service totals,UNRESOLVED DISCREPANCY,Preserve historical evidence; use independently reconstructed current totals
+Historical feed metadata checksum,UNAVAILABLE,Record current checksum and document historical verification limitation
+Boarding eligibility,PENDING,Independently verify boarding rules
+Spatial accessibility aggregation,PENDING,Verify Notebook 05 implementation and dataset lineage

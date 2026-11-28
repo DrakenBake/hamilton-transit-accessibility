@@ -1,0 +1,7 @@
+validation_check,passed
+All reference stops retained,True
+Exact reference stop membership,True
+Expected active boarding stops,True
+Expected inactive boarding stops,True
+Active stops belong to reference universe,True
+Projected CRS preserved,True

@@ -1,0 +1,3 @@
+independent_pickup_classification,independent_regular_boarding,record_count,percentage
+Default regular pickup,True,183362,97.65556762744723
+No pickup available,False,4402,2.344432372552779

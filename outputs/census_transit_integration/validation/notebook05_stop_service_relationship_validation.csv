@@ -1,0 +1,7 @@
+validation_check,passed
+All spatial relationships retained,True
+All matched stops have service records,True
+Complete service counts,True
+Non-negative service counts,True
+Boardable departures do not exceed arrivals,True
+Unique tract-stop relationships preserved,True

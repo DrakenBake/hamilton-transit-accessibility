@@ -1,4 +1,4 @@
-dataset,records,columns,CTUID_present,geometry_present
-Census,150,17,True,True
-Transit,150,10,True,False
-Boundaries,150,9,True,True
+dataset,records,expected_records,columns,expected_columns,CTUID_present,DGUID_present,geometry_present,CRS,duplicate_columns,passed
+Census,150,150,39,39,True,True,True,EPSG:3347,0,True
+Transit,150,150,10,10,True,False,False,Not applicable,0,True
+Boundaries,150,150,9,9,True,True,True,EPSG:26917,0,True

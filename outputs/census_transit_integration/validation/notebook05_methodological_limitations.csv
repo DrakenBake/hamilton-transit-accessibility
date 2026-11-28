@@ -1,0 +1,10 @@
+limitation_id,dimension,limitation,analytical_implication,mitigation
+SP01,Spatial representation,One interior representative point is used per census tract.,Within-tract accessibility variation may not be represented.,Compare with tract-wide service coverage.
+SP02,Catchment distance,400-metre straight-line buffers are used.,Actual walking routes and physical barriers are not represented.,Document distance assumptions and evaluate spatial sensitivity.
+SP03,Population distribution,Coverage is based on tract polygon area rather than residential locations.,Area coverage is not equivalent to population coverage.,Avoid interpreting coverage percentages as percentages of residents served.
+SP04,Nearest-stop proximity,Nearest-stop distance includes stops without boardable service.,Geographic proximity does not guarantee a scheduled boarding opportunity.,Interpret alongside boardable departures and service-filtered coverage.
+SP05,Temporal representation,"Accessibility represents Tuesday, November 3, 2026.","Weekend, seasonal and other weekday variations are not represented.",Restrict conclusions to the selected scheduled service day.
+SP06,Scheduled versus observed service,GTFS static schedules do not represent observed operational performance.,"Delays, cancellations, crowding and actual passenger experience are unknown.",Describe indicators as scheduled transit accessibility.
+SP07,Overlapping catchments,Stops and service events may contribute to multiple tract catchments.,Summed tract-level counts are not unique system-wide service totals.,Interpret service counts at tract level.
+SP08,Temporal alignment,2016-2021 demographic growth is compared with a 2026 transit schedule.,Results cannot establish historical service changes or causal relationships.,Interpret identified gaps as planning screening results.
+SP09,Historical provenance,Earlier Tuesday service totals differ from the verified current GTFS dataset.,The origin of the historical discrepancy has not been established.,Retain historical evidence and use the independently reconciled current dataset.

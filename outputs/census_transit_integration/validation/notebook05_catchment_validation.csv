@@ -1,0 +1,10 @@
+validation_check,passed
+All 150 catchments retained,True
+Unique catchment CTUID values,True
+All catchments are polygons,True
+All catchment geometries valid,True
+No empty catchments,True
+All catchment areas positive,True
+Representative points contained,True
+Catchment area within tolerance,True
+Projected CRS preserved,True

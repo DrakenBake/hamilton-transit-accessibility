@@ -1,0 +1,8 @@
+validation_check,passed
+Calendar contains records,True
+Service identifiers complete,True
+Service identifiers unique,True
+Start dates valid,True
+End dates valid,True
+Calendar date ranges valid,True
+Tuesday flags valid,True

@@ -1,0 +1,3 @@
+dataset,DGUID_present,records,missing_DGUID,duplicate_DGUID_rows,invalid_DGUID_format,CTUID_mismatches,status
+Census,True,150,0,0,0,0,PASS
+Boundaries,True,150,0,0,0,0,PASS

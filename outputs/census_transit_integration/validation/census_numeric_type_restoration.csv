@@ -1,0 +1,14 @@
+variable,original_dtype,restored_dtype,valid_records,missing_records,malformed_values,nonfinite_values,missingness_preserved,passed
+population_2016,int64,Int64,150,0,0,0,True,True
+population_2021,int64,Int64,150,0,0,0,True,True
+population_change,int64,Int64,150,0,0,0,True,True
+total_dwellings_2016,int64,Int64,150,0,0,0,True,True
+total_dwellings_2021,int64,Int64,150,0,0,0,True,True
+total_dwellings_change,int64,Int64,150,0,0,0,True,True
+occupied_dwellings_2016,int64,Int64,150,0,0,0,True,True
+occupied_dwellings_2021,int64,Int64,150,0,0,0,True,True
+occupied_dwellings_change,int64,Int64,150,0,0,0,True,True
+population_growth_pct,float64,Float64,150,0,0,0,True,True
+population_growth_pct_calculated,float64,Float64,150,0,0,0,True,True
+total_dwellings_growth_pct,float64,Float64,149,1,0,0,True,True
+occupied_dwellings_growth_pct,float64,Float64,149,1,0,0,True,True

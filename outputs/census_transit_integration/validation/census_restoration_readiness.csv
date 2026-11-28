@@ -1,0 +1,13 @@
+validation_check,passed
+All 20 analytical variables available,True
+All 13 numerical variables restored,True
+All nine integer data types restored,True
+All four floating-point data types restored,True
+All four Boolean classifications restored,True
+All three categorical variables restored,True
+All analytical values preserved,True
+All 3000 attribute comparisons completed,True
+No analytical value mismatches,True
+All analytical missingness patterns preserved,True
+Census tract count preserved,True
+Census geographic identifiers preserved,True

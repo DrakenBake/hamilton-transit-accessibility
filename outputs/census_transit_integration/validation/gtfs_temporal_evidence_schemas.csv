@@ -1,0 +1,12 @@
+evidence_key,file_name,attribute_count,attributes,status,error
+calendar,gtfs_calendar_transformed.csv,10,service_id | start_date | end_date | monday | tuesday | wednesday | thursday | friday | saturday | sunday,READABLE,
+calendar_exceptions,gtfs_calendar_exceptions_transformed.csv,3,service_id | date | exception_type,READABLE,
+active_tuesday_trips,gtfs_active_tuesday_trips.csv,13,trip_headsign | shape_id | wheelchair_accessible | service_id | route_id | block_id | direction_id | trip_id | trip_short_name | wheelchair_boarding | bikes_allowed | potential_service_date | service_date,READABLE,
+dated_stop_times,gtfs_tuesday_stop_times_20261103.csv,22,trip_id | arrival_time | departure_time | stop_id | stop_sequence | stop_headsign | pickup_type | drop_off_type | shape_dist_traveled | timepoint | service_date | arrival_seconds | departure_seconds | dwell_seconds | next_arrival_seconds | next_stop_sequence | pickup_type_clean | pickup_type_classification | drop_off_type_clean | drop_off_type_classification | regular_boarding_allowed | regular_alighting_allowed,READABLE,
+tuesday_service_audit,gtfs_tuesday_service_audit.csv,7,service_date | regular_services | exception_additions | exception_removals | newly_activated_services | regular_services_removed | final_active_services,READABLE,
+calendar_reconciliation,gtfs_calendar_reconciliation_summary.csv,3,measure | count | percentage_of_all_trips,READABLE,
+tuesday_baseline_reconciliation,gtfs_tuesday_baseline_reconciliation.csv,4,metric | observed | expected | passed,READABLE,
+calendar_screening,gtfs_calendar_screening_summary.csv,2,metric | count,READABLE,
+source_manifest,gtfs_source_file_manifest.csv,3,file | sha256 | size_bytes,READABLE,
+stop_time_export_manifest,gtfs_stop_time_export_manifest_20261103.csv,8,filename | analysis_date | expected_rows | saved_rows | file_exists | file_size_bytes | columns_match | passed,READABLE,
+gtfs_audit_manifest,gtfs_audit_manifest.json,7,notebook | analysis_date | reference_stops | validation_checks | passed_checks | failed_checks | files,READABLE,

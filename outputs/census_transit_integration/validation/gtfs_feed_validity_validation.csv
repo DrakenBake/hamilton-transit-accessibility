@@ -1,0 +1,2 @@
+feed_publisher,feed_version,feed_start_date,feed_end_date,selected_service_date,selected_weekday,valid_date_range,selected_date_within_feed,metadata_sha256,historical_metadata_hash_available,passed
+HSR,2026 Summer & 2026 Fall Merged,2026-06-28,2026-12-26,2026-11-03,Tuesday,True,True,759fbe73054b85823daa6cd6ee1c78b4a402ad26f953f6e363e7bef0633d4a37,False,True

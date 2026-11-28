@@ -1,0 +1,9 @@
+indicator,total_tracts,zero_tracts,positive_tracts,negative_tracts,undefined_tracts,zero_percentage,q25,median,q75
+accessible_stop_count,150,51,99,0,0,34.0,0.0,4.0,7.75
+accessible_boarding_stops,150,54,96,0,0,36.0,0.0,4.0,7.0
+accessible_scheduled_arrivals,150,54,96,0,0,36.0,0.0,154.0,711.75
+accessible_boardable_departures,150,54,96,0,0,36.0,0.0,139.0,711.75
+accessible_route_count,150,54,96,0,0,36.0,0.0,1.0,2.0
+accessible_boardable_route_count,150,54,96,0,0,36.0,0.0,1.0,2.0
+stop_coverage_pct,150,6,144,0,0,4.0,69.68313222949207,91.52765119187144,99.44524983706131
+service_coverage_pct,150,8,142,0,0,5.333333333333334,67.30449766561395,89.26668092335488,99.43236666463181

@@ -1,0 +1,10 @@
+validation_check,passed
+Registered raw source files verified,True
+Selected date within declared feed validity,True
+Raw trip integrity verified,True
+Trip membership independently reconciled,True
+Service-level trip counts reconciled,True
+Trip service and route assignments preserved,True
+Stop-time referential integrity verified,True
+Stop-event membership independently reconciled,True
+Current totals match independent reconstruction,True

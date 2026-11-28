@@ -1,0 +1,2 @@
+indicator,records_compared,matching_records,mismatched_records,reconstructed_mean,exported_mean,mean_absolute_difference,maximum_absolute_difference,absolute_tolerance,passed
+nearest_stop_distance_m,150,150,0,739.6835812616289,739.6835812616289,1.7881992183295854e-14,9.094947017729282e-13,1e-06,True

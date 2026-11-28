@@ -1,0 +1,5 @@
+indicator,records_compared,matching_records,mismatched_records,maximum_absolute_difference,absolute_tolerance,passed
+population_2016,150,150,0,0.0,0.0,True
+population_2021,150,150,0,0.0,0.0,True
+population_change,150,150,0,0.0,0.0,True
+population_growth_pct_calculated,150,150,0,4.440892098500626e-16,1e-08,True

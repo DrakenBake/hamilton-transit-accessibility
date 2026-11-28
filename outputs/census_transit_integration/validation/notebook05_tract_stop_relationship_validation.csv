@@ -1,0 +1,9 @@
+validation_check,passed
+Tract-stop relationships available,True
+Complete relationship identifiers,True
+Unique tract-stop relationships,True
+All tracts in reference universe,True
+All stops in reference universe,True
+All matched distances finite,True
+All matched distances non-negative,True
+All matched stops within 400 metres,True

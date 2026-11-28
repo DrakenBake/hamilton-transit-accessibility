@@ -1,0 +1,2 @@
+indicator,service_date,tract_count,missing_values,minimum,q1,median,q3,maximum,mean,standard_deviation,sum_of_tract_counts,zero_departure_tracts,positive_departure_tracts,zero_departure_pct,low_accessibility_percentile,low_accessibility_threshold,low_accessibility_tracts,actual_low_accessibility_pct
+accessible_boardable_departures,2026-11-03,150,0,0,0.0,139.0,711.75,4041,438.93333333333334,659.0751163172115,65840,54,96,36.0,25.0,0.0,54,36.0

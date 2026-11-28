@@ -1,10 +1,10 @@
-variable,role
-population_growth_pct_calculated,Population growth indicator
-accessible_scheduled_arrivals,Primary transit accessibility indicator
-accessible_boardable_route_count,Supporting transit accessibility indicator
-accessible_boardable_departures,Supporting transit accessibility indicator
-accessible_scheduled_arrivals,Supporting transit accessibility indicator
-accessible_boarding_stops,Supporting transit accessibility indicator
-nearest_stop_distance_m,Supporting transit accessibility indicator
-stop_coverage_pct,Supporting transit accessibility indicator
-service_coverage_pct,Supporting transit accessibility indicator
+indicator,measurement,strength,limitation,analytical_role,selection_reason
+accessible_boardable_departures,Scheduled regular boarding opportunities,Captures scheduled service frequency and boarding eligibility,"Does not measure capacity, reliability or actual demand",Primary,Service intensity and historical baseline continuity
+accessible_scheduled_arrivals,Scheduled stop arrival events,Captures scheduled service intensity,May include events where regular boarding is unavailable,Alternative,Indicator sensitivity and boarding-rule comparison
+accessible_stop_count,Unique stops within representative-point catchment,Simple and interpretable spatial availability measure,Does not distinguish frequent and infrequent service,Alternative,Conventional stop-based accessibility comparison
+accessible_boarding_stops,Stops offering regular scheduled boarding,Distinguishes boarding availability from stop presence,Does not quantify departure frequency,Complementary,Boarding availability interpretation
+accessible_boardable_route_count,Distinct routes permitting regular boarding,Measures route diversity,Does not distinguish service frequencies,Complementary,Route availability interpretation
+nearest_stop_distance_m,Straight-line distance to nearest stop,Provides a continuous proximity measure,Nearest stop may not offer regular boarding,Complementary,Spatial proximity interpretation
+stop_coverage_pct,Percentage of tract area within stop buffers,Captures tract-wide geographic stop coverage,Does not measure population coverage or service frequency,Complementary,Spatial representation sensitivity
+service_coverage_pct,Percentage of tract area within active boarding-stop buffers,Captures tract-wide geographic boarding-service coverage,Does not measure population-weighted accessibility,Complementary and sensitivity,Identifies representative-point coverage disagreements
+departures_per_1000_residents,"Boardable departures per 1,000 residents",Normalizes scheduled service supply by population,Can produce extreme ratios in low-population tracts,Derived sensitivity indicator,Population-normalized service comparison

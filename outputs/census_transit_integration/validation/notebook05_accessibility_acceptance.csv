@@ -1,0 +1,14 @@
+validation_check,passed,status
+Expected accessibility dataset dimensions,True,PASS
+Exact reference tract membership,True,PASS
+Unique tract identifiers,True,PASS
+Complete accessibility dataset,True,PASS
+Projected spatial inputs validated,True,PASS
+All nine indicators reconstructed,True,PASS
+Expected attribute comparison count,True,PASS
+All accessibility attributes reconciled,True,PASS
+No substantive indicator discrepancies,True,PASS
+All indicator-specific tolerances satisfied,True,PASS
+Nearest-stop distance validation passed,True,PASS
+Catchment membership classifications agree,True,PASS
+Reconstructed dataset structure validated,True,PASS

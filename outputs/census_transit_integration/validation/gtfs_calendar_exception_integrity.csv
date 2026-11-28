@@ -1,0 +1,5 @@
+validation_check,passed
+Service identifiers complete,True
+Exception dates valid,True
+Exception types valid,True
+Service-date combinations unique,True

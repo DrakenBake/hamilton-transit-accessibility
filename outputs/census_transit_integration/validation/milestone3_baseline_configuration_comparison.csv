@@ -1,0 +1,54 @@
+parameter,original_value,revised_value,comparison_status
+access_column,,"""accessible_boardable_departures""",Revised only
+access_percentile,,25,Revised only
+access_threshold_departures,,0.0,Revised only
+baseline_classification_completed,true,,Original only
+baseline_classification_status,"""internally_validated""",,Original only
+baseline_gap_tract_count,11,,Original only
+census_period,"""2016-2021""","""2016–2021""",Different
+configuration_status,"""pending_data_readiness_validation""",,Original only
+core_eligible_tracts,150,,Original only
+coverage_definition_verified,false,,Original only
+coverage_scale,"""percentage_0_to_100""",,Original only
+coverage_screen_eligible_tracts,74,,Original only
+coverage_screen_pct,,90.0,Revised only
+coverage_screen_role,"""sensitivity_analysis""",,Original only
+coverage_screen_threshold_pct,90.0,,Original only
+data_readiness_status,"""passed_core_internal_validation""",,Original only
+eligible_tract_count,,139,Revised only
+expected_census_tracts,150,,Original only
+expected_tracts,,150,Revised only
+geographic_identifier,"""CTUID""",,Original only
+geographic_unit,"""census_tract""",,Original only
+growth_column,,"""population_growth_pct_calculated""",Revised only
+growth_percentile,,75,Revised only
+growth_reconciliation_tolerance_pct_points,,0.01,Revised only
+growth_threshold_pct,,6.598630472830527,Revised only
+gtfs_reference_year,,2026,Revised only
+high_growth_percentile,75,,Original only
+high_growth_threshold,6.783626544140938,,Original only
+low_accessibility_percentile,25,,Original only
+low_accessibility_threshold,0.0,,Original only
+minimum_service_coverage,90.0,,Original only
+model_type,"""rule_based_classification""","""deterministic_rule_based_screening""",Different
+notebook,"""12_baseline_model_development_evaluation""",,Original only
+observed_tract_count,,150,Revised only
+outlier_policy,"""retain_and_flag""",,Original only
+population_growth_variable,"""population_growth_pct_calculated""",,Original only
+primary_accessibility_variable,"""accessible_boardable_departures""",,Original only
+primary_analysis_scope,"""all_core_eligible_tracts""",,Original only
+project,"""Hamilton Transit Accessibility""",,Original only
+random_seed,42,,Original only
+reference_gap_count,,11,Revised only
+secondary_accessibility_variables,"[""accessible_boardable_route_count"", ""accessible_boarding_stops"", ""nearest_stop_distance_m""]",,Original only
+selected_service_date,null,,Original only
+service_coverage_variable,"""service_coverage_pct""",,Original only
+service_day,,"""Tuesday (verify actual date in upstream GTFS notebook)""",Revised only
+service_day_type,"""Tuesday""",,Original only
+source_csv,,"""outputs\\census_transit_integration\\data\\hamilton_census_transit_integrated.csv""",Revised only
+source_geopackage,,"""outputs\\census_transit_integration\\data\\hamilton_census_transit_integrated.gpkg""",Revised only
+spatial_status,,"""validated_and_exported""",Revised only
+stop_coverage_variable,"""stop_coverage_pct""",,Original only
+transit_reference_year,2026,,Original only
+zero_service_policy,"""retain""",,Original only
+zero_service_tracts,54,,Original only

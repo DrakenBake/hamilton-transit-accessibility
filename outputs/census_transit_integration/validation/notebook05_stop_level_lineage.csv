@@ -1,0 +1,5 @@
+attribute,records_compared,matching_records,mismatched_records,maximum_absolute_difference,absolute_tolerance,passed
+Latitude,2381,2381,0,0.0,1e-08,True
+Longitude,2381,2381,0,0.0,1e-08,True
+Scheduled arrivals,2381,2381,0,0.0,0.0,True
+Boardable departures,2381,2381,0,0.0,0.0,True

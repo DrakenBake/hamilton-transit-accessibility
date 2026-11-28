@@ -1,0 +1,2 @@
+tracts_compared,total_scheduled_arrivals,total_boardable_departures,equal_service_counts,arrivals_exceed_departures,departures_exceed_arrivals,zero_arrival_tracts,zero_departure_tracts,zero_arrivals_positive_departures,positive_arrivals_zero_departures,maximum_absolute_difference
+150,66727,65840,145,5,0,54,54,0,0,697

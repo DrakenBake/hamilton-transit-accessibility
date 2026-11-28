@@ -1,0 +1,2 @@
+primary_field,export_field,records,comparable_records,matching_records,missing_export_identifiers,mismatched_records,passed
+CTUID,ctuid_export_2,150,150,150,0,0,True

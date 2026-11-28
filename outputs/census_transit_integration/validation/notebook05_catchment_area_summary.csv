@@ -1,0 +1,2 @@
+catchment_count,radius_m,theoretical_area_m2,minimum_area_m2,mean_area_m2,maximum_area_m2,maximum_relative_area_difference_pct
+150,400.0,502654.8245743669,501847.7584874025,501847.7584874026,501847.7584874025,0.16056069642777032

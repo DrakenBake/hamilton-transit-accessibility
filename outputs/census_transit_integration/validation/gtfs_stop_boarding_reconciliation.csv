@@ -1,0 +1,2 @@
+reference_stops,upstream_stops,matching_stop_counts,mismatched_stop_counts,reconstructed_total,upstream_total,net_difference,total_absolute_difference,maximum_absolute_difference,agreement_pct,passed
+2381,2381,2381,0,183362,183362,0,0,0,100.0,True

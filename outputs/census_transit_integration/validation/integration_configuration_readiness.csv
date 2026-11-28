@@ -1,0 +1,16 @@
+validation_check,passed
+All required project directories available,True
+Upstream processed files identified,True
+Candidate integration datasets identified,True
+Three primary analytical inputs registered,True
+Updated population and dwelling GeoPackage selected,True
+All registered input files available,True
+All registered input files non-empty,True
+All registered artifacts included in source manifest,True
+All source hashes recorded,True
+Upstream census validation passed,True
+Census export schema available,True
+Census field rename register loaded,True
+Transit service date configuration passed,True
+All candidate schemas accounted for,True
+All registered analytical input schemas readable,True

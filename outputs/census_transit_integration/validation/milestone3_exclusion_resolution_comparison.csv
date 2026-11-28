@@ -1,0 +1,12 @@
+CTUID,historical_exclusion_reason,growth_valid,access_valid,coverage_valid,core_eligible,population_growth_pct_calculated,accessible_boardable_departures,stop_coverage_pct,service_coverage_pct,current_growth_valid,current_access_valid,current_coverage_valid,current_core_eligible,coverage_above_100,coverage_precision_artefact
+5370019.00,Coverage validation,True,True,False,False,3.077314343845371,523,100.00000000000009,100.00000000000009,True,True,True,True,True,True
+5370021.00,Coverage validation,True,True,False,False,1.2384598063499213,423,100.00000000000004,100.00000000000004,True,True,True,True,True,True
+5370023.00,Coverage validation,True,True,False,False,4.6263345195729535,423,100.00000000000004,100.00000000000004,True,True,True,True,True,True
+5370031.00,Coverage validation,True,True,False,False,-1.642512077294686,1315,100.00000000000004,100.00000000000004,True,True,True,True,True,True
+5370035.00,Coverage validation,True,True,False,False,8.799342105263158,1443,100.00000000000004,100.00000000000004,True,True,True,True,True,True
+5370039.00,Coverage validation,True,True,False,False,7.918860932319095,790,100.00000000000004,100.00000000000004,True,True,True,True,True,True
+5370052.00,Coverage validation,True,True,False,False,9.354747816286276,1114,100.00000000000004,100.00000000000004,True,True,True,True,True,True
+5370053.00,Coverage validation,True,True,False,False,-1.6025641025641026,1262,100.00000000000004,100.00000000000004,True,True,True,True,True,True
+5370054.00,Coverage validation,True,True,False,False,4.296875,1375,100.00000000000004,100.00000000000004,True,True,True,True,True,True
+5370061.00,Coverage validation,True,True,False,False,11.420982735723772,1229,100.00000000000004,100.00000000000004,True,True,True,True,True,True
+5370062.00,Coverage validation,True,True,False,False,2.9589371980676327,1075,100.00000000000004,100.00000000000004,True,True,True,True,True,True

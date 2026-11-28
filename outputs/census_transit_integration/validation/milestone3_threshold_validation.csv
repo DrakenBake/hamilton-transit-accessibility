@@ -1,0 +1,7 @@
+validation_check,expected_value,observed_value,absolute_difference,absolute_tolerance,passed
+Original growth threshold,6.783626544140938,6.783626544140938,0.0,1e-08,True
+Original accessibility threshold,0.0,0.0,0.0,1e-08,True
+Revised growth threshold,6.598630472830527,6.598630472830527,0.0,1e-08,True
+Revised accessibility threshold,0.0,0.0,0.0,1e-08,True
+Current versus original growth threshold,6.783626544140938,6.783626544140938,0.0,1e-08,True
+Current versus original accessibility threshold,0.0,0.0,0.0,1e-08,True

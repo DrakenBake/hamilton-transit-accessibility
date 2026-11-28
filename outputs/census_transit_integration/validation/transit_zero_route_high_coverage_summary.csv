@@ -1,0 +1,2 @@
+total_tracts,zero_boardable_route_tracts,high_coverage_tracts,zero_route_high_coverage_tracts,previously_reported_count,previous_count_reproduced,minimum_nearest_stop_distance_m,maximum_nearest_stop_distance_m,minimum_service_coverage_pct,maximum_service_coverage_pct
+150,54,74,11,11,True,403.6402047652445,432.778194186083,90.79229318128176,99.44795054932317

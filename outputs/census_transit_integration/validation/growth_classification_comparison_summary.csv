@@ -1,0 +1,8 @@
+variable,records_compared,matching_records,mismatched_records,passed
+high_population_growth,150,150,0,True
+high_dwelling_growth,150,150,0,True
+high_growth_either,150,150,0,True
+high_growth_both,150,150,0,True
+growth_category,150,150,0,True
+dwelling_growth_category,150,150,0,True
+combined_growth_category,150,150,0,True

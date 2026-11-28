@@ -1,0 +1,6 @@
+validation_check,passed
+Raw trip records available,True
+Raw trip identifiers complete,True
+Raw trip identifiers unique,True
+Raw service identifiers complete,True
+Raw route identifiers complete,True

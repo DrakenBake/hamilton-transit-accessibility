@@ -1,0 +1,2 @@
+records_compared,matching_records,mismatched_records,maximum_absolute_difference,missingness_agreement,passed
+150,150,0,0.0,True,True

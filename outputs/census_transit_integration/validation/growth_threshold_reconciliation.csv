@@ -1,0 +1,3 @@
+indicator,variable,percentile,valid_records,undefined_records,reference_threshold,recalculated_threshold,reference_precision,classification_rule,absolute_difference,passed
+Population growth,population_growth_pct,0.75,150,0,6.784,6.783626544140938,3,>=,0.0003734558590622328,True
+Total dwelling growth,total_dwellings_growth_pct,0.75,149,1,4.272684,4.272683629380701,6,>=,3.7061929880621847e-07,True

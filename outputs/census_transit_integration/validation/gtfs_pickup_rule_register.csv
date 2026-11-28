@@ -1,0 +1,7 @@
+pickup_type,classification,regular_boarding_eligible
+Blank,Default regular pickup,True
+0,Regular scheduled pickup,True
+1,No pickup available,False
+2,Phone agency,False
+3,Coordinate with driver,False
+Other,Invalid or unsupported,
