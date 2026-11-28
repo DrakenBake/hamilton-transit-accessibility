@@ -1,0 +1,12 @@
+metric,value
+Census tracts assessed,150.0
+Population-only gaps,11.0
+Expanded gaps,14.0
+Retained reference gaps,11.0
+New dwelling-driven gaps,3.0
+Lost reference gaps,0.0
+Population-only prevalence (%),7.333333333333333
+Expanded prevalence (%),9.333333333333334
+Relative gap count increase (%),27.27272727272727
+Reference retention (%),100.0
+Jaccard similarity,0.7857142857142857

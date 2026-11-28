@@ -1,0 +1,4 @@
+coverage_threshold_pct,reference_gap_count,stronger_evidence_count,remaining_mixed_evidence_count,reference_gap_retention_pct
+10,14,3,11,21.428571428571427
+25,14,7,7,50.0
+50,14,10,4,71.42857142857143

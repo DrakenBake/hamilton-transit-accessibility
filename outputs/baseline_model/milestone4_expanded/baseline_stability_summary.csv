@@ -1,0 +1,2 @@
+threshold_scenarios,distinct_threshold_combinations,reference_gap_count,minimum_scenario_gaps,maximum_scenario_gaps,stable_reference_gaps,stable_reference_pct,minimum_jaccard,maximum_jaccard,stable_new_dwelling_gaps
+9,3,14,12,16,12,85.71428571428571,0.8571428571428571,1.0,2
