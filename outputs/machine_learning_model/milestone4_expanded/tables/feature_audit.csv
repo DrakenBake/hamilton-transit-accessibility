@@ -1,0 +1,8 @@
+feature,role,missing_count,unique_count
+accessible_boardable_route_count,Strong service proxy,0,11
+accessible_boarding_stops,Strong service proxy,0,18
+nearest_stop_distance_m,Spatial accessibility,0,150
+stop_coverage_pct,Geographic accessibility,0,117
+service_coverage_pct,Geographic service accessibility,0,115
+population_density_2021,Demographic context; indirect population proxy,0,150
+land_area_km2,Geographic context,0,150

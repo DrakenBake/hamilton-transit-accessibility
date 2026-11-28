@@ -1,0 +1,52 @@
+{
+    "project": "Hamilton Transit Accessibility",
+    "milestone": 4,
+    "selected_ml_champion": "Random forest",
+    "authoritative_screening_model": "Model B \u2014 Expanded",
+    "selection_criterion": "Training cross-validation average precision",
+    "secondary_selection_criteria": [
+        "Mean F1-score",
+        "Mean balanced accuracy"
+    ],
+    "reference_target": "reference_gap_target",
+    "target_type": "Rule-derived binary classification",
+    "independent_ground_truth_available": false,
+    "features": [
+        "accessible_boardable_route_count",
+        "accessible_boarding_stops",
+        "nearest_stop_distance_m",
+        "stop_coverage_pct",
+        "service_coverage_pct",
+        "population_density_2021",
+        "land_area_km2"
+    ],
+    "random_seed": 42,
+    "test_size": 0.25,
+    "cross_validation_folds": 5,
+    "training_count": 112,
+    "holdout_count": 38,
+    "training_positives": 10,
+    "holdout_positives": 4,
+    "outperforms_dummy_cv_average_precision": true,
+    "cv_average_precision_mean": 0.865,
+    "cv_average_precision_std": 0.3018691769624716,
+    "holdout_average_precision": 0.251984126984127,
+    "holdout_f1": 0.0,
+    "holdout_recall": 0.0,
+    "holdout_balanced_accuracy": 0.4411764705882353,
+    "spatial_folds_evaluated": 3,
+    "source_dataset": "outputs\\baseline_model\\milestone4_expanded\\baseline_classified_tracts.csv",
+    "source_sha256": "b4bd40e13dd1b614956b4922a85cf8faeee7aad6ba8b5a8492f384b6ec882a92",
+    "champion_model_path": "outputs\\machine_learning_model\\milestone4_expanded\\models\\selected_champion.joblib",
+    "python_version": "3.13.17",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "package_versions": {
+        "numpy": "2.3.5",
+        "pandas": "2.3.3",
+        "scikit-learn": "1.9.1",
+        "geopandas": "1.2.0",
+        "matplotlib": "3.10.0",
+        "joblib": "1.6.0"
+    },
+    "generated_utc": "2026-11-28T19:13:27.617009+00:00"
+}

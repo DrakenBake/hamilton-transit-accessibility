@@ -1,0 +1,5 @@
+configuration,feature_count,features
+Full feature set,7,"accessible_boardable_route_count, accessible_boarding_stops, nearest_stop_distance_m, stop_coverage_pct, service_coverage_pct, population_density_2021, land_area_km2"
+Reduced service-proxy set,5,"nearest_stop_distance_m, stop_coverage_pct, service_coverage_pct, population_density_2021, land_area_km2"
+Census/spatial only,2,"population_density_2021, land_area_km2"
+Transit only,5,"accessible_boardable_route_count, accessible_boarding_stops, nearest_stop_distance_m, stop_coverage_pct, service_coverage_pct"
