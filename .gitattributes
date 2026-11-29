@@ -1,0 +1,7 @@
+# Preserve benchmark documentation byte-level integrity
+docs/analytical_benchmark_register.csv text eol=lf
+docs/analytical_benchmark_notes.md text eol=lf
+docs/benchmark_reference_manifest.json text eol=lf
+
+# Maintain cross-platform Python utility compatibility
+scripts/generate_benchmark_register.py text eol=lf

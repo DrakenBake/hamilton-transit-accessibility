@@ -1,0 +1,16 @@
+{
+  "reference_commit": "b21f7ed06ae302ea902a1b06410494cb70db5feb",
+  "reference_tag": "milestone4-pre-correction-2026-11-29",
+  "reference_date": "2026-11-29",
+  "status": "historical transcription; source reconciliation pending",
+  "row_count": 223,
+  "counts_by_milestone": {
+    "M2_EDA": 22,
+    "M3_TECHNICAL": 57,
+    "M4_PRE_CORRECTION": 144
+  },
+  "sha256": {
+    "analytical_benchmark_register.csv": "8e06b13a592ec702c3a0dc19cd36ab5cf415f6898f921f96fa89c76af8fa0adf",
+    "analytical_benchmark_notes.md": "e0f32d469e3f00d0ad720f7aa74629eaa99afc29b15b68294469da374ae18548"
+  }
+}
