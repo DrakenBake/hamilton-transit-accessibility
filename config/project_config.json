@@ -1,0 +1,136 @@
+{
+    "project": {
+        "name": "Hamilton Transit Accessibility",
+        "configuration_version": "1.0",
+        "configuration_status": "initial_shared_baseline"
+    },
+    "paths": {
+        "data": "data",
+        "census": "data/census",
+        "processed_data": "data/processed",
+        "notebooks": "notebooks",
+        "outputs": "outputs",
+        "documentation": "docs",
+        "scripts": "scripts",
+        "cleaned_gtfs": "outputs/cleaned_gtfs",
+        "accessibility": "outputs/accessibility",
+        "spatial": "outputs/spatial",
+        "census_transit_integration": "outputs/census_transit_integration",
+        "machine_learning": "outputs/machine_learning_model"
+    },
+    "geography": {
+        "municipality": "Hamilton",
+        "province": "Ontario",
+        "csduid": "3525005",
+        "tract_identifier": "CTUID",
+        "boundary_year": 2021,
+        "expected_tract_count": 150
+    },
+    "census": {
+        "historical_year": 2016,
+        "reference_year": 2021,
+        "harmonized_geography_year": 2021
+    },
+    "gtfs": {
+        "primary_service_date": "2026-11-03",
+        "supplementary_service_date": "2026-07-07",
+        "representative_weekday": "Tuesday",
+        "feed_start_date": "2026-06-28",
+        "feed_end_date": "2026-12-26",
+        "required_tables": [
+            "stops.txt",
+            "routes.txt",
+            "trips.txt",
+            "stop_times.txt",
+            "calendar.txt",
+            "calendar_dates.txt",
+            "feed_info.txt"
+        ]
+    },
+    "spatial": {
+        "gtfs_crs": "EPSG:4326",
+        "census_crs": "EPSG:3347",
+        "distance_crs": "EPSG:26917",
+        "primary_distance_m": 400,
+        "sensitivity_distances_m": [
+            400,
+            600,
+            800
+        ],
+        "tract_reference_method": "representative_point",
+        "distance_method": "euclidean"
+    },
+    "accessibility": {
+        "primary_indicator": "accessible_boardable_departures",
+        "secondary_indicators": [
+            "accessible_boardable_route_count",
+            "accessible_boarding_stops",
+            "nearest_stop_distance_m",
+            "stop_coverage_pct",
+            "service_coverage_pct"
+        ],
+        "interpretation": "Scheduled boarding opportunity proxy"
+    },
+    "classification": {
+        "descriptive": {
+            "population_growth_quantile": 0.75,
+            "dwelling_growth_quantile": 0.75,
+            "low_accessibility_quantile": 0.25,
+            "growth_operator": ">=",
+            "accessibility_operator": "<=",
+            "growth_combination": "OR",
+            "gap_combination": "AND",
+            "threshold_scope": "full_study_cohort",
+            "growth_sensitivity_quantiles": [
+                0.7,
+                0.75,
+                0.8
+            ],
+            "accessibility_sensitivity_quantiles": [
+                0.2,
+                0.25,
+                0.3
+            ],
+            "service_coverage_threshold_pct": 25,
+            "service_coverage_operator": "<",
+            "coverage_sensitivity_pct": [
+                10,
+                25,
+                50
+            ]
+        }
+    },
+    "machine_learning": {
+        "test_size": 0.25,
+        "random_state": 42,
+        "cv_folds": 5,
+        "geographic_groups": 5,
+        "target_quantiles": {
+            "population_growth": 0.75,
+            "dwelling_growth": 0.75,
+            "low_accessibility": 0.25
+        },
+        "target_threshold_scope": "training_only",
+        "cv_threshold_scope": "fold_training_only",
+        "preprocessing_scope": "training_only",
+        "candidate_models": [
+            "dummy",
+            "logistic_regression",
+            "random_forest"
+        ],
+        "evaluation_metrics": [
+            "balanced_accuracy",
+            "precision",
+            "recall",
+            "f1",
+            "average_precision"
+        ],
+        "champion_model": null
+    },
+    "limitations": {
+        "notebook_integration_complete": false,
+        "full_pipeline_verified": false,
+        "exhaustive_configuration_audit": "deferred",
+        "configuration_values_subject_to_review": true
+    }
+}
