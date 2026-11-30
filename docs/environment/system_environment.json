@@ -1,0 +1,352 @@
+{
+    "project": "Hamilton Transit Accessibility",
+    "validation_step": "0.6.8.2",
+    "generated_at_utc": "2026-11-30T01:57:59.483996+00:00",
+    "observation_date_local": "2026-11-29",
+    "provenance": {
+        "system_specifications": "Previously recorded terminal inspections during Steps 0.6.1 and 0.6.2",
+        "package_versions": "docs/environment/installed_packages.csv",
+        "historical_terminal_transcription": true,
+        "live_system_recapture_performed": false
+    },
+    "operating_system": {
+        "name": "Windows 11 Home",
+        "reported_version": "10.0.26300",
+        "architecture": "AMD64",
+        "bitness": 64
+    },
+    "python": {
+        "implementation": "CPython",
+        "version": "3.13.17",
+        "compiler": "MSC v.1944",
+        "architecture": "AMD64",
+        "bitness": 64,
+        "virtual_environment": "hamilton-transit",
+        "virtual_environment_verified": true,
+        "terminal_notebook_interpreter_consistency": "PASS"
+    },
+    "development_tools": {
+        "visual_studio_code": "1.148.0",
+        "git": "2.56.0.windows.2",
+        "shell_environment": "Git Bash UCRT64",
+        "bash_version": "5.3.15"
+    },
+    "notebook_software": {
+        "pip": "26.2.1",
+        "ipython": "9.17.1",
+        "ipykernel": "7.4.0",
+        "ipywidgets": "8.1.9",
+        "jupyter_client": "8.10.0",
+        "jupyter_core": "5.9.1",
+        "jupyter_server": "2.21.1",
+        "jupyterlab": "4.6.4",
+        "nbclient": "0.11.0",
+        "nbconvert": "7.17.2",
+        "nbformat": "5.11.1",
+        "notebook": "7.6.3",
+        "traitlets": "5.16.1"
+    },
+    "installed_distribution_count": 146,
+    "geospatial_environment": {
+        "readiness": "APPROVED",
+        "software_versions": {
+            "geopandas": {
+                "expected_version": "1.2.0",
+                "observed_versions": [
+                    "1.2.0"
+                ],
+                "observations": [
+                    {
+                        "source": "geospatial_package_import_validation.csv",
+                        "field": "installed_version",
+                        "version": "1.2.0"
+                    },
+                    {
+                        "source": "geospatial_package_import_validation.csv",
+                        "field": "imported_version",
+                        "version": "1.2.0"
+                    },
+                    {
+                        "source": "geospatial_io_backend_validation.json",
+                        "field": "geopandas_version",
+                        "version": "1.2.0"
+                    },
+                    {
+                        "source": "geospatial_crs_validation.json",
+                        "field": "software_versions.geopandas",
+                        "version": "1.2.0"
+                    },
+                    {
+                        "source": "geospatial_geometry_validation.json",
+                        "field": "software_versions.geopandas",
+                        "version": "1.2.0"
+                    },
+                    {
+                        "source": "geospatial_shapefile_validation.json",
+                        "field": "software_versions.geopandas",
+                        "version": "1.2.0"
+                    },
+                    {
+                        "source": "geospatial_geopackage_validation.json",
+                        "field": "software_versions.geopandas",
+                        "version": "1.2.0"
+                    }
+                ],
+                "status": "PASS"
+            },
+            "shapely": {
+                "expected_version": "2.2.0",
+                "observed_versions": [
+                    "2.2.0"
+                ],
+                "observations": [
+                    {
+                        "source": "geospatial_package_import_validation.csv",
+                        "field": "installed_version",
+                        "version": "2.2.0"
+                    },
+                    {
+                        "source": "geospatial_package_import_validation.csv",
+                        "field": "imported_version",
+                        "version": "2.2.0"
+                    },
+                    {
+                        "source": "geospatial_geometry_validation.json",
+                        "field": "software_versions.shapely",
+                        "version": "2.2.0"
+                    },
+                    {
+                        "source": "geospatial_shapefile_validation.json",
+                        "field": "software_versions.shapely",
+                        "version": "2.2.0"
+                    },
+                    {
+                        "source": "geospatial_geopackage_validation.json",
+                        "field": "software_versions.shapely",
+                        "version": "2.2.0"
+                    }
+                ],
+                "status": "PASS"
+            },
+            "pyproj": {
+                "expected_version": "3.8.0",
+                "observed_versions": [
+                    "3.8.0"
+                ],
+                "observations": [
+                    {
+                        "source": "geospatial_package_import_validation.csv",
+                        "field": "installed_version",
+                        "version": "3.8.0"
+                    },
+                    {
+                        "source": "geospatial_package_import_validation.csv",
+                        "field": "imported_version",
+                        "version": "3.8.0"
+                    },
+                    {
+                        "source": "geospatial_crs_validation.json",
+                        "field": "software_versions.pyproj",
+                        "version": "3.8.0"
+                    }
+                ],
+                "status": "PASS"
+            },
+            "pyogrio": {
+                "expected_version": "0.13.0",
+                "observed_versions": [
+                    "0.13.0"
+                ],
+                "observations": [
+                    {
+                        "source": "geospatial_package_import_validation.csv",
+                        "field": "installed_version",
+                        "version": "0.13.0"
+                    },
+                    {
+                        "source": "geospatial_package_import_validation.csv",
+                        "field": "imported_version",
+                        "version": "0.13.0"
+                    },
+                    {
+                        "source": "geospatial_io_backend_validation.json",
+                        "field": "pyogrio_version",
+                        "version": "0.13.0"
+                    },
+                    {
+                        "source": "geospatial_shapefile_validation.json",
+                        "field": "software_versions.pyogrio",
+                        "version": "0.13.0"
+                    },
+                    {
+                        "source": "geospatial_geopackage_validation.json",
+                        "field": "software_versions.pyogrio",
+                        "version": "0.13.0"
+                    }
+                ],
+                "status": "PASS"
+            },
+            "pandas": {
+                "expected_version": "2.3.3",
+                "observed_versions": [
+                    "2.3.3"
+                ],
+                "observations": [
+                    {
+                        "source": "geospatial_package_import_validation.csv",
+                        "field": "installed_version",
+                        "version": "2.3.3"
+                    },
+                    {
+                        "source": "geospatial_package_import_validation.csv",
+                        "field": "imported_version",
+                        "version": "2.3.3"
+                    },
+                    {
+                        "source": "geospatial_geometry_validation.json",
+                        "field": "software_versions.pandas",
+                        "version": "2.3.3"
+                    },
+                    {
+                        "source": "geospatial_shapefile_validation.json",
+                        "field": "software_versions.pandas",
+                        "version": "2.3.3"
+                    },
+                    {
+                        "source": "geospatial_geopackage_validation.json",
+                        "field": "software_versions.pandas",
+                        "version": "2.3.3"
+                    }
+                ],
+                "status": "PASS"
+            },
+            "numpy": {
+                "expected_version": "2.3.5",
+                "observed_versions": [
+                    "2.3.5"
+                ],
+                "observations": [
+                    {
+                        "source": "geospatial_package_import_validation.csv",
+                        "field": "installed_version",
+                        "version": "2.3.5"
+                    },
+                    {
+                        "source": "geospatial_package_import_validation.csv",
+                        "field": "imported_version",
+                        "version": "2.3.5"
+                    },
+                    {
+                        "source": "geospatial_crs_validation.json",
+                        "field": "software_versions.numpy",
+                        "version": "2.3.5"
+                    },
+                    {
+                        "source": "geospatial_geometry_validation.json",
+                        "field": "software_versions.numpy",
+                        "version": "2.3.5"
+                    },
+                    {
+                        "source": "geospatial_geopackage_validation.json",
+                        "field": "software_versions.numpy",
+                        "version": "2.3.5"
+                    }
+                ],
+                "status": "PASS"
+            },
+            "pyarrow": {
+                "expected_version": "26.0.1",
+                "observed_versions": [
+                    "26.0.1"
+                ],
+                "observations": [
+                    {
+                        "source": "geospatial_package_import_validation.csv",
+                        "field": "installed_version",
+                        "version": "26.0.1"
+                    },
+                    {
+                        "source": "geospatial_package_import_validation.csv",
+                        "field": "imported_version",
+                        "version": "26.0.1"
+                    },
+                    {
+                        "source": "geospatial_geopackage_validation.json",
+                        "field": "software_versions.pyarrow",
+                        "version": "26.0.1"
+                    },
+                    {
+                        "source": "geospatial_geopackage_validation.json",
+                        "field": "pyarrow_version",
+                        "version": "26.0.1"
+                    }
+                ],
+                "status": "PASS"
+            },
+            "gdal": {
+                "expected_version": "3.12.4",
+                "observed_versions": [
+                    "3.12.4"
+                ],
+                "observations": [
+                    {
+                        "source": "geospatial_io_backend_validation.json",
+                        "field": "gdal_version",
+                        "version": "3.12.4"
+                    },
+                    {
+                        "source": "geospatial_shapefile_validation.json",
+                        "field": "software_versions.gdal",
+                        "version": "3.12.4"
+                    },
+                    {
+                        "source": "geospatial_geopackage_validation.json",
+                        "field": "software_versions.gdal",
+                        "version": "3.12.4"
+                    }
+                ],
+                "status": "PASS"
+            },
+            "geos": {
+                "expected_version": "3.14.1",
+                "observed_versions": [
+                    "3.14.1"
+                ],
+                "observations": [
+                    {
+                        "source": "geospatial_geometry_validation.json",
+                        "field": "software_versions.geos",
+                        "version": "3.14.1"
+                    }
+                ],
+                "status": "PASS"
+            },
+            "proj": {
+                "expected_version": "9.8.1",
+                "observed_versions": [
+                    "9.8.1"
+                ],
+                "observations": [
+                    {
+                        "source": "geospatial_crs_validation.json",
+                        "field": "software_versions.proj",
+                        "version": "9.8.1"
+                    }
+                ],
+                "status": "PASS"
+            }
+        }
+    },
+    "privacy": {
+        "usernames_included": false,
+        "hostnames_included": false,
+        "absolute_user_paths_included": false,
+        "hardware_serial_numbers_included": false
+    },
+    "limitations": [
+        "Historical system observations were transcribed from earlier terminal inspections.",
+        "Package versions were retrieved from the preserved installed package inventory.",
+        "The environment was not freshly recaptured during documentation consolidation.",
+        "This baseline does not establish the environment used for every historical analytical experiment."
+    ]
+}

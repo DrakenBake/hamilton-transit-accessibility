@@ -1,0 +1,330 @@
+notebook,cell_number,line_number,module,root_module,import_type,import_context,classification,distribution,installed_version,resolution_status
+01_data_exploration.ipynb,3,1,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+01_data_exploration.ipynb,3,2,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+01_data_exploration.ipynb,3,3,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+01_data_exploration.ipynb,15,22,data_profiling,data_profiling,from import,Conditional block;Exception-handling block,Third-party,fg-data-profiling,4.20.0,RESOLVED
+02_gtfs_data_validation.ipynb,3,1,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+02_gtfs_data_validation.ipynb,3,2,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,3,3,re,re,import,No enclosing conditional or function,Standard library,,,RESOLVED
+02_gtfs_data_validation.ipynb,5,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,5,5,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+02_gtfs_data_validation.ipynb,9,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,9,5,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+02_gtfs_data_validation.ipynb,13,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,13,5,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+02_gtfs_data_validation.ipynb,17,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,17,5,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+02_gtfs_data_validation.ipynb,21,6,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,21,7,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+02_gtfs_data_validation.ipynb,24,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,30,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,30,5,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+02_gtfs_data_validation.ipynb,33,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,33,5,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+02_gtfs_data_validation.ipynb,36,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,36,5,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+02_gtfs_data_validation.ipynb,39,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,39,5,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+02_gtfs_data_validation.ipynb,50,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,50,5,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+02_gtfs_data_validation.ipynb,53,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,53,5,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+02_gtfs_data_validation.ipynb,55,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,55,5,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+02_gtfs_data_validation.ipynb,58,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,58,5,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+02_gtfs_data_validation.ipynb,61,4,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+02_gtfs_data_validation.ipynb,66,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,66,5,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+02_gtfs_data_validation.ipynb,75,4,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+02_gtfs_data_validation.ipynb,91,4,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+02_gtfs_data_validation.ipynb,102,4,re,re,import,No enclosing conditional or function,Standard library,,,RESOLVED
+02_gtfs_data_validation.ipynb,112,4,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+02_gtfs_data_validation.ipynb,115,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,123,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,123,5,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+02_gtfs_data_validation.ipynb,129,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,129,5,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+02_gtfs_data_validation.ipynb,131,4,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+02_gtfs_data_validation.ipynb,131,5,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,131,6,pandas.testing,pandas,from import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,135,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,135,5,numpy,numpy,import,No enclosing conditional or function,Third-party,numpy,2.3.5,RESOLVED
+02_gtfs_data_validation.ipynb,135,6,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+02_gtfs_data_validation.ipynb,154,4,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+02_gtfs_data_validation.ipynb,154,5,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,154,6,pandas.testing,pandas,from import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,166,5,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+02_gtfs_data_validation.ipynb,166,6,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,171,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,174,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,177,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,180,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,184,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,187,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,190,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,193,4,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+02_gtfs_data_validation.ipynb,193,5,datetime,datetime,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+02_gtfs_data_validation.ipynb,193,6,hashlib,hashlib,import,No enclosing conditional or function,Standard library,,,RESOLVED
+02_gtfs_data_validation.ipynb,193,7,shutil,shutil,import,No enclosing conditional or function,Standard library,,,RESOLVED
+02_gtfs_data_validation.ipynb,193,8,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,195,4,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+02_gtfs_data_validation.ipynb,195,5,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,195,6,pandas.testing,pandas,from import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,198,4,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+02_gtfs_data_validation.ipynb,198,5,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,198,6,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+02_gtfs_data_validation.ipynb,201,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,201,5,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+02_gtfs_data_validation.ipynb,204,4,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+02_gtfs_data_validation.ipynb,204,5,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,204,6,pandas.testing,pandas,from import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,208,4,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+02_gtfs_data_validation.ipynb,208,5,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,208,6,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+02_gtfs_data_validation.ipynb,210,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,210,5,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+02_gtfs_data_validation.ipynb,213,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,213,5,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+02_gtfs_data_validation.ipynb,216,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+02_gtfs_data_validation.ipynb,216,5,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,4,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,4,5,numpy,numpy,import,No enclosing conditional or function,Third-party,numpy,2.3.5,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,4,6,matplotlib.pyplot,matplotlib,import,No enclosing conditional or function,Third-party,matplotlib,3.10.0,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,4,7,seaborn,seaborn,import,No enclosing conditional or function,Third-party,seaborn,0.13.2,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,4,9,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,4,10,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,4,12,scipy.stats,scipy,from import,No enclosing conditional or function,Third-party,scipy,1.16.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,4,13,sklearn.neighbors,sklearn,from import,No enclosing conditional or function,Third-party,scikit-learn,1.9.1,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,4,14,pandas.testing,pandas,from import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,4,15,math,math,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,74,6,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,114,160,pandas.testing,pandas,from import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,130,6,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,130,7,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,136,6,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,136,7,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,140,6,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,140,7,io,io,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,140,8,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,140,9,pandas.testing,pandas,from import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,147,6,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,147,7,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,150,6,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,150,7,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,154,6,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,154,7,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,157,6,numpy,numpy,import,No enclosing conditional or function,Third-party,numpy,2.3.5,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,157,7,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,157,8,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,161,6,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,161,7,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,164,6,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,164,7,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,164,8,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,169,6,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,169,7,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,173,6,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,173,7,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,175,6,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,175,7,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,178,6,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,178,7,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,181,6,numpy,numpy,import,No enclosing conditional or function,Third-party,numpy,2.3.5,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,181,7,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,181,8,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,184,6,numpy,numpy,import,No enclosing conditional or function,Third-party,numpy,2.3.5,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,184,7,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,184,8,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,187,6,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,187,7,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,192,6,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,192,7,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,195,6,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,195,7,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,199,3,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,199,4,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,201,6,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,201,7,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,204,6,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,204,7,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,206,5,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,206,6,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,208,6,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,208,7,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,216,6,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,216,7,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,227,4,matplotlib.pyplot,matplotlib,import,No enclosing conditional or function,Third-party,matplotlib,3.10.0,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,237,4,matplotlib.pyplot,matplotlib,import,No enclosing conditional or function,Third-party,matplotlib,3.10.0,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,240,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,240,5,numpy,numpy,import,No enclosing conditional or function,Third-party,numpy,2.3.5,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,242,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,242,5,numpy,numpy,import,No enclosing conditional or function,Third-party,numpy,2.3.5,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,247,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,249,4,numpy,numpy,import,No enclosing conditional or function,Third-party,numpy,2.3.5,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,251,4,matplotlib.pyplot,matplotlib,import,No enclosing conditional or function,Third-party,matplotlib,3.10.0,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,253,4,numpy,numpy,import,No enclosing conditional or function,Third-party,numpy,2.3.5,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,253,5,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,256,4,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,256,5,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,258,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,266,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,269,4,numpy,numpy,import,No enclosing conditional or function,Third-party,numpy,2.3.5,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,269,5,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,269,6,scipy.stats,scipy,from import,No enclosing conditional or function,Third-party,scipy,1.16.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,272,4,matplotlib.pyplot,matplotlib,import,No enclosing conditional or function,Third-party,matplotlib,3.10.0,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,272,5,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,272,6,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,275,4,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,275,5,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,277,4,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,278,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,278,5,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,278,6,pandas.testing,pandas,from import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,281,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,305,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,308,4,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,308,5,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,313,4,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,313,5,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,315,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,317,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,319,4,numpy,numpy,import,No enclosing conditional or function,Third-party,numpy,2.3.5,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,319,5,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,321,4,numpy,numpy,import,No enclosing conditional or function,Third-party,numpy,2.3.5,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,323,4,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,323,5,datetime,datetime,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,323,6,shutil,shutil,import,No enclosing conditional or function,Standard library,,,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,323,7,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,327,4,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,327,5,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,335,4,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,335,5,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,337,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,339,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,339,5,scipy.stats,scipy,from import,No enclosing conditional or function,Third-party,scipy,1.16.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,343,4,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,343,5,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,345,4,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,345,5,PIL,PIL,from import,No enclosing conditional or function,Third-party,pillow,12.3.0,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,346,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,354,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,363,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,375,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,379,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,379,5,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,379,6,PIL,PIL,from import,No enclosing conditional or function,Third-party,pillow,12.3.0,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,379,7,pandas.testing,pandas,from import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+03_gtfs_exploratory_analysis.ipynb,379,240,io,io,dynamic literal import,Exception-handling block;Loop scope,Standard library,,,RESOLVED
+04_gtfs_cleaning_transformation.ipynb,3,2,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+04_gtfs_cleaning_transformation.ipynb,3,4,numpy,numpy,import,No enclosing conditional or function,Third-party,numpy,2.3.5,RESOLVED
+04_gtfs_cleaning_transformation.ipynb,3,5,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+04_gtfs_cleaning_transformation.ipynb,3,7,hashlib,hashlib,import,No enclosing conditional or function,Standard library,,,RESOLVED
+04_gtfs_cleaning_transformation.ipynb,3,8,json,json,import,No enclosing conditional or function,Standard library,,,RESOLVED
+04_gtfs_cleaning_transformation.ipynb,3,9,re,re,import,No enclosing conditional or function,Standard library,,,RESOLVED
+04_gtfs_cleaning_transformation.ipynb,79,4,os,os,import,No enclosing conditional or function,Standard library,,,RESOLVED
+04_gtfs_cleaning_transformation.ipynb,79,5,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+05_gtfs_spatial_accessibility.ipynb,4,2,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+05_gtfs_spatial_accessibility.ipynb,4,3,numpy,numpy,import,No enclosing conditional or function,Third-party,numpy,2.3.5,RESOLVED
+05_gtfs_spatial_accessibility.ipynb,4,4,geopandas,geopandas,import,No enclosing conditional or function,Third-party,geopandas,1.2.0,RESOLVED
+05_gtfs_spatial_accessibility.ipynb,4,5,matplotlib.pyplot,matplotlib,import,No enclosing conditional or function,Third-party,matplotlib,3.10.0,RESOLVED
+05_gtfs_spatial_accessibility.ipynb,4,7,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+05_gtfs_spatial_accessibility.ipynb,4,8,shapely.geometry,shapely,from import,No enclosing conditional or function,Third-party,shapely,2.2.0,RESOLVED
+05_gtfs_spatial_accessibility.ipynb,125,70,pandas.testing,pandas,from import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+06_census_profiling.ipynb,3,1,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+06_census_profiling.ipynb,3,2,datetime,datetime,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+06_census_profiling.ipynb,3,3,hashlib,hashlib,import,No enclosing conditional or function,Standard library,,,RESOLVED
+06_census_profiling.ipynb,3,4,json,json,import,No enclosing conditional or function,Standard library,,,RESOLVED
+06_census_profiling.ipynb,3,5,platform,platform,import,No enclosing conditional or function,Standard library,,,RESOLVED
+06_census_profiling.ipynb,3,6,sys,sys,import,No enclosing conditional or function,Standard library,,,RESOLVED
+06_census_profiling.ipynb,3,8,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+06_census_profiling.ipynb,3,9,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+07_census_geography_validation.ipynb,3,1,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+07_census_geography_validation.ipynb,3,2,sys,sys,import,No enclosing conditional or function,Standard library,,,RESOLVED
+07_census_geography_validation.ipynb,3,3,platform,platform,import,No enclosing conditional or function,Standard library,,,RESOLVED
+07_census_geography_validation.ipynb,3,4,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+07_census_geography_validation.ipynb,3,5,numpy,numpy,import,No enclosing conditional or function,Third-party,numpy,2.3.5,RESOLVED
+07_census_geography_validation.ipynb,3,6,geopandas,geopandas,import,No enclosing conditional or function,Third-party,geopandas,1.2.0,RESOLVED
+07_census_geography_validation.ipynb,3,7,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+08_census_data_exploration.ipynb,3,1,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+08_census_data_exploration.ipynb,3,2,sys,sys,import,No enclosing conditional or function,Standard library,,,RESOLVED
+08_census_data_exploration.ipynb,3,3,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+08_census_data_exploration.ipynb,3,4,numpy,numpy,import,No enclosing conditional or function,Third-party,numpy,2.3.5,RESOLVED
+08_census_data_exploration.ipynb,3,5,matplotlib.pyplot,matplotlib,import,No enclosing conditional or function,Third-party,matplotlib,3.10.0,RESOLVED
+08_census_data_exploration.ipynb,3,6,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+09_population_growth_analysis.ipynb,3,1,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+09_population_growth_analysis.ipynb,3,2,numpy,numpy,import,No enclosing conditional or function,Third-party,numpy,2.3.5,RESOLVED
+09_population_growth_analysis.ipynb,3,3,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+09_population_growth_analysis.ipynb,3,4,matplotlib.pyplot,matplotlib,import,No enclosing conditional or function,Third-party,matplotlib,3.10.0,RESOLVED
+09_population_growth_analysis.ipynb,3,5,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+09_population_growth_analysis.ipynb,3,6,scipy.stats,scipy,from import,No enclosing conditional or function,Third-party,scipy,1.16.3,RESOLVED
+09_population_growth_analysis.ipynb,3,7,itertools,itertools,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+10_census_spatial_mapping.ipynb,3,1,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+10_census_spatial_mapping.ipynb,3,2,json,json,import,No enclosing conditional or function,Standard library,,,RESOLVED
+10_census_spatial_mapping.ipynb,3,3,platform,platform,import,No enclosing conditional or function,Standard library,,,RESOLVED
+10_census_spatial_mapping.ipynb,3,4,datetime,datetime,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+10_census_spatial_mapping.ipynb,3,6,geopandas,geopandas,import,No enclosing conditional or function,Third-party,geopandas,1.2.0,RESOLVED
+10_census_spatial_mapping.ipynb,3,7,matplotlib,matplotlib,import,No enclosing conditional or function,Third-party,matplotlib,3.10.0,RESOLVED
+10_census_spatial_mapping.ipynb,3,8,matplotlib.pyplot,matplotlib,import,No enclosing conditional or function,Third-party,matplotlib,3.10.0,RESOLVED
+10_census_spatial_mapping.ipynb,3,9,numpy,numpy,import,No enclosing conditional or function,Third-party,numpy,2.3.5,RESOLVED
+10_census_spatial_mapping.ipynb,3,10,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+10_census_spatial_mapping.ipynb,3,11,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+10_census_spatial_mapping.ipynb,52,1,matplotlib.patches,matplotlib,from import,No enclosing conditional or function,Third-party,matplotlib,3.10.0,RESOLVED
+10_census_spatial_mapping.ipynb,76,1,uuid,uuid,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+11_census_transit_integration.ipynb,3,1,sys,sys,import,No enclosing conditional or function,Standard library,,,RESOLVED
+11_census_transit_integration.ipynb,3,2,json,json,import,No enclosing conditional or function,Standard library,,,RESOLVED
+11_census_transit_integration.ipynb,3,3,hashlib,hashlib,import,No enclosing conditional or function,Standard library,,,RESOLVED
+11_census_transit_integration.ipynb,3,4,platform,platform,import,No enclosing conditional or function,Standard library,,,RESOLVED
+11_census_transit_integration.ipynb,3,6,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+11_census_transit_integration.ipynb,3,7,datetime,datetime,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+11_census_transit_integration.ipynb,3,9,numpy,numpy,import,No enclosing conditional or function,Third-party,numpy,2.3.5,RESOLVED
+11_census_transit_integration.ipynb,3,10,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+11_census_transit_integration.ipynb,3,11,geopandas,geopandas,import,No enclosing conditional or function,Third-party,geopandas,1.2.0,RESOLVED
+11_census_transit_integration.ipynb,3,13,matplotlib,matplotlib,import,No enclosing conditional or function,Third-party,matplotlib,3.10.0,RESOLVED
+11_census_transit_integration.ipynb,3,14,matplotlib.pyplot,matplotlib,import,No enclosing conditional or function,Third-party,matplotlib,3.10.0,RESOLVED
+11_census_transit_integration.ipynb,3,15,seaborn,seaborn,import,No enclosing conditional or function,Third-party,seaborn,0.13.2,RESOLVED
+11_census_transit_integration.ipynb,3,17,scipy,scipy,import,No enclosing conditional or function,Third-party,scipy,1.16.3,RESOLVED
+11_census_transit_integration.ipynb,3,18,scipy,scipy,from import,No enclosing conditional or function,Third-party,scipy,1.16.3,RESOLVED
+11_census_transit_integration.ipynb,3,19,scipy.stats,scipy,from import,No enclosing conditional or function,Third-party,scipy,1.16.3,RESOLVED
+11_census_transit_integration.ipynb,3,21,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+11_census_transit_integration.ipynb,15,20,pyarrow.parquet,pyarrow,import,Conditional block;Exception-handling block;Loop scope,Third-party,pyarrow,26.0.1,RESOLVED
+11_census_transit_integration.ipynb,136,1,itertools,itertools,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+11_census_transit_integration.ipynb,268,1,pyproj,pyproj,from import,No enclosing conditional or function,Third-party,pyproj,3.8.0,RESOLVED
+11_census_transit_integration.ipynb,412,34,matplotlib.patches,matplotlib,from import,No enclosing conditional or function,Third-party,matplotlib,3.10.0,RESOLVED
+11_census_transit_integration.ipynb,415,1,itertools,itertools,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+12_baseline_model_development_evaluation.ipynb,6,1,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+12_baseline_model_development_evaluation.ipynb,6,2,time,time,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+12_baseline_model_development_evaluation.ipynb,6,3,json,json,import,No enclosing conditional or function,Standard library,,,RESOLVED
+12_baseline_model_development_evaluation.ipynb,6,4,sys,sys,import,No enclosing conditional or function,Standard library,,,RESOLVED
+12_baseline_model_development_evaluation.ipynb,6,5,platform,platform,import,No enclosing conditional or function,Standard library,,,RESOLVED
+12_baseline_model_development_evaluation.ipynb,6,6,importlib.metadata,importlib,import,No enclosing conditional or function,Standard library,,,RESOLVED
+12_baseline_model_development_evaluation.ipynb,6,8,numpy,numpy,import,No enclosing conditional or function,Third-party,numpy,2.3.5,RESOLVED
+12_baseline_model_development_evaluation.ipynb,6,9,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+12_baseline_model_development_evaluation.ipynb,6,10,matplotlib.pyplot,matplotlib,import,No enclosing conditional or function,Third-party,matplotlib,3.10.0,RESOLVED
+12_baseline_model_development_evaluation.ipynb,6,12,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+12_baseline_model_development_evaluation.ipynb,16,1,tracemalloc,tracemalloc,import,No enclosing conditional or function,Standard library,,,RESOLVED
+13_machine_learning_model.ipynb,3,1,hashlib,hashlib,import,No enclosing conditional or function,Standard library,,,RESOLVED
+13_machine_learning_model.ipynb,3,2,importlib.metadata,importlib,import,No enclosing conditional or function,Standard library,,,RESOLVED
+13_machine_learning_model.ipynb,3,3,json,json,import,No enclosing conditional or function,Standard library,,,RESOLVED
+13_machine_learning_model.ipynb,3,4,platform,platform,import,No enclosing conditional or function,Standard library,,,RESOLVED
+13_machine_learning_model.ipynb,3,5,tracemalloc,tracemalloc,import,No enclosing conditional or function,Standard library,,,RESOLVED
+13_machine_learning_model.ipynb,3,7,datetime,datetime,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+13_machine_learning_model.ipynb,3,8,pathlib,pathlib,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+13_machine_learning_model.ipynb,3,9,time,time,from import,No enclosing conditional or function,Standard library,,,RESOLVED
+13_machine_learning_model.ipynb,3,11,joblib,joblib,import,No enclosing conditional or function,Third-party,joblib,1.6.0,RESOLVED
+13_machine_learning_model.ipynb,3,12,matplotlib.pyplot,matplotlib,import,No enclosing conditional or function,Third-party,matplotlib,3.10.0,RESOLVED
+13_machine_learning_model.ipynb,3,13,numpy,numpy,import,No enclosing conditional or function,Third-party,numpy,2.3.5,RESOLVED
+13_machine_learning_model.ipynb,3,14,pandas,pandas,import,No enclosing conditional or function,Third-party,pandas,2.3.3,RESOLVED
+13_machine_learning_model.ipynb,3,15,geopandas,geopandas,import,No enclosing conditional or function,Third-party,geopandas,1.2.0,RESOLVED
+13_machine_learning_model.ipynb,3,17,IPython.display,IPython,from import,No enclosing conditional or function,Third-party,ipython,9.17.1,RESOLVED
+13_machine_learning_model.ipynb,3,19,sklearn.base,sklearn,from import,No enclosing conditional or function,Third-party,scikit-learn,1.9.1,RESOLVED
+13_machine_learning_model.ipynb,3,20,sklearn.cluster,sklearn,from import,No enclosing conditional or function,Third-party,scikit-learn,1.9.1,RESOLVED
+13_machine_learning_model.ipynb,3,21,sklearn.dummy,sklearn,from import,No enclosing conditional or function,Third-party,scikit-learn,1.9.1,RESOLVED
+13_machine_learning_model.ipynb,3,22,sklearn.ensemble,sklearn,from import,No enclosing conditional or function,Third-party,scikit-learn,1.9.1,RESOLVED
+13_machine_learning_model.ipynb,3,23,sklearn.impute,sklearn,from import,No enclosing conditional or function,Third-party,scikit-learn,1.9.1,RESOLVED
+13_machine_learning_model.ipynb,3,24,sklearn.inspection,sklearn,from import,No enclosing conditional or function,Third-party,scikit-learn,1.9.1,RESOLVED
+13_machine_learning_model.ipynb,3,25,sklearn.linear_model,sklearn,from import,No enclosing conditional or function,Third-party,scikit-learn,1.9.1,RESOLVED
+13_machine_learning_model.ipynb,3,27,sklearn.metrics,sklearn,from import,No enclosing conditional or function,Third-party,scikit-learn,1.9.1,RESOLVED
+13_machine_learning_model.ipynb,3,41,sklearn.model_selection,sklearn,from import,No enclosing conditional or function,Third-party,scikit-learn,1.9.1,RESOLVED
+13_machine_learning_model.ipynb,3,48,sklearn.pipeline,sklearn,from import,No enclosing conditional or function,Third-party,scikit-learn,1.9.1,RESOLVED
+13_machine_learning_model.ipynb,3,49,sklearn.preprocessing,sklearn,from import,No enclosing conditional or function,Third-party,scikit-learn,1.9.1,RESOLVED

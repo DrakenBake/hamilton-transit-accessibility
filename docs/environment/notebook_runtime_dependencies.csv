@@ -1,0 +1,37 @@
+notebook,cell_number,line_number,operation,purpose,candidate_distributions,installed_candidates,explicit_engine,status
+01_data_exploration.ipynb,15,45,ProfileReport,Data profiling,fg-data-profiling;ydata-profiling,fg-data-profiling==4.20.0,Not explicitly specified,REVIEW
+01_data_exploration.ipynb,15,52,to_file,Potential geospatial file output,pyogrio;fiona,pyogrio==0.13.0,Not explicitly specified,REVIEW
+05_gtfs_spatial_accessibility.ipynb,11,15,read_file,Potential geospatial file input,pyogrio;fiona,pyogrio==0.13.0,Not explicitly specified,REVIEW
+05_gtfs_spatial_accessibility.ipynb,22,18,to_crs,Coordinate reference system transformation,pyproj,pyproj==3.8.0,Not explicitly specified,REVIEW
+05_gtfs_spatial_accessibility.ipynb,31,9,to_file,Potential geospatial file output,pyogrio;fiona,pyogrio==0.13.0,Not explicitly specified,REVIEW
+05_gtfs_spatial_accessibility.ipynb,38,4,sjoin,Spatial join,geopandas;shapely,geopandas==1.2.0;shapely==2.2.0,Not explicitly specified,REVIEW
+05_gtfs_spatial_accessibility.ipynb,49,16,to_file,Potential geospatial file output,pyogrio;fiona,pyogrio==0.13.0,Not explicitly specified,REVIEW
+05_gtfs_spatial_accessibility.ipynb,60,4,sjoin,Spatial join,geopandas;shapely,geopandas==1.2.0;shapely==2.2.0,Not explicitly specified,REVIEW
+05_gtfs_spatial_accessibility.ipynb,68,4,sjoin_nearest,Nearest spatial join,geopandas;shapely,geopandas==1.2.0;shapely==2.2.0,Not explicitly specified,REVIEW
+05_gtfs_spatial_accessibility.ipynb,72,18,sjoin,Spatial join,geopandas;shapely,geopandas==1.2.0;shapely==2.2.0,Not explicitly specified,REVIEW
+05_gtfs_spatial_accessibility.ipynb,90,21,sjoin_nearest,Nearest spatial join,geopandas;shapely,geopandas==1.2.0;shapely==2.2.0,Not explicitly specified,REVIEW
+05_gtfs_spatial_accessibility.ipynb,123,37,to_file,Potential geospatial file output,pyogrio;fiona,pyogrio==0.13.0,Not explicitly specified,REVIEW
+05_gtfs_spatial_accessibility.ipynb,125,9,read_file,Potential geospatial file input,pyogrio;fiona,pyogrio==0.13.0,Not explicitly specified,REVIEW
+07_census_geography_validation.ipynb,7,1,read_file,Potential geospatial file input,pyogrio;fiona,pyogrio==0.13.0,Not explicitly specified,REVIEW
+07_census_geography_validation.ipynb,7,2,read_file,Potential geospatial file input,pyogrio;fiona,pyogrio==0.13.0,Not explicitly specified,REVIEW
+07_census_geography_validation.ipynb,7,18,to_crs,Coordinate reference system transformation,pyproj,pyproj==3.8.0,Not explicitly specified,REVIEW
+07_census_geography_validation.ipynb,7,19,to_crs,Coordinate reference system transformation,pyproj,pyproj==3.8.0,Not explicitly specified,REVIEW
+10_census_spatial_mapping.ipynb,5,11,read_file,Potential geospatial file input,pyogrio;fiona,pyogrio==0.13.0,Not explicitly specified,REVIEW
+10_census_spatial_mapping.ipynb,52,4,to_crs,Coordinate reference system transformation,pyproj,pyproj==3.8.0,Not explicitly specified,REVIEW
+10_census_spatial_mapping.ipynb,76,16,to_file,Potential geospatial file output,pyogrio;fiona,pyogrio==0.13.0,Not explicitly specified,REVIEW
+10_census_spatial_mapping.ipynb,78,1,read_file,Potential geospatial file input,pyogrio;fiona,pyogrio==0.13.0,Not explicitly specified,REVIEW
+11_census_transit_integration.ipynb,15,26,read_file,Potential geospatial file input,pyogrio;fiona,pyogrio==0.13.0,Not explicitly specified,REVIEW
+11_census_transit_integration.ipynb,15,31,read_file,Potential geospatial file input,pyogrio;fiona,pyogrio==0.13.0,Not explicitly specified,REVIEW
+11_census_transit_integration.ipynb,23,13,read_file,Potential geospatial file input,pyogrio;fiona,pyogrio==0.13.0,Not explicitly specified,REVIEW
+11_census_transit_integration.ipynb,23,19,read_file,Potential geospatial file input,pyogrio;fiona,pyogrio==0.13.0,Not explicitly specified,REVIEW
+11_census_transit_integration.ipynb,34,1,read_file,Potential geospatial file input,pyogrio;fiona,pyogrio==0.13.0,Not explicitly specified,REVIEW
+11_census_transit_integration.ipynb,34,11,read_file,Potential geospatial file input,pyogrio;fiona,pyogrio==0.13.0,Not explicitly specified,REVIEW
+11_census_transit_integration.ipynb,268,47,to_crs,Coordinate reference system transformation,pyproj,pyproj==3.8.0,Not explicitly specified,REVIEW
+11_census_transit_integration.ipynb,268,57,to_crs,Coordinate reference system transformation,pyproj,pyproj==3.8.0,Not explicitly specified,REVIEW
+11_census_transit_integration.ipynb,280,4,sjoin,Spatial join,geopandas;shapely,geopandas==1.2.0;shapely==2.2.0,Not explicitly specified,REVIEW
+11_census_transit_integration.ipynb,383,5,to_crs,Coordinate reference system transformation,pyproj,pyproj==3.8.0,Not explicitly specified,REVIEW
+11_census_transit_integration.ipynb,397,32,to_file,Potential geospatial file output,pyogrio;fiona,pyogrio==0.13.0,Not explicitly specified,REVIEW
+11_census_transit_integration.ipynb,412,1,to_crs,Coordinate reference system transformation,pyproj,pyproj==3.8.0,Not explicitly specified,REVIEW
+11_census_transit_integration.ipynb,421,57,to_file,Potential geospatial file output,pyogrio;fiona,pyogrio==0.13.0,Not explicitly specified,REVIEW
+13_machine_learning_model.ipynb,26,1,read_file,Potential geospatial file input,pyogrio;fiona,pyogrio==0.13.0,Not explicitly specified,REVIEW
+13_machine_learning_model.ipynb,26,13,to_crs,Coordinate reference system transformation,pyproj,pyproj==3.8.0,Not explicitly specified,REVIEW

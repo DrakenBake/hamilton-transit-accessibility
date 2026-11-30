@@ -1,0 +1,1041 @@
+{
+    "project": "Hamilton Transit Accessibility",
+    "validation_step": "0.6.6.8",
+    "captured_at_utc": "2026-11-30T00:51:40.688119+00:00",
+    "software_versions": {
+        "geopandas": "1.2.0",
+        "pyogrio": "0.13.0",
+        "gdal": "3.12.4",
+        "shapely": "2.2.0",
+        "pandas": "2.3.3",
+        "numpy": "2.3.5",
+        "pyarrow": "26.0.1",
+        "sqlite": "3.50.4"
+    },
+    "validation_configuration": {
+        "test_data_type": "Controlled synthetic datasets",
+        "driver": "GPKG",
+        "explicit_engine": "pyogrio",
+        "configured_automatic_engine": null,
+        "point_crs": "EPSG:26917",
+        "polygon_crs": "EPSG:3347",
+        "numeric_tolerance": 1e-09,
+        "area_tolerance_m2": 0.01,
+        "geometry_comparison": "Exact WKB equality",
+        "arrow_enabled_tests": true,
+        "existing_project_outputs_modified": false
+    },
+    "driver_capabilities": "raw",
+    "dataset_results": {
+        "point_dataset": {
+            "layer_name": "synthetic_transit_stops",
+            "source_features": 3,
+            "recovered_features": 3,
+            "crs": "EPSG:26917",
+            "geometry_type": "Point",
+            "attribute_count": 6
+        },
+        "polygon_dataset": {
+            "layer_name": "synthetic_census_tracts",
+            "source_features": 3,
+            "recovered_features": 3,
+            "crs": "EPSG:3347",
+            "geometry_type": "Polygon",
+            "attribute_count": 7,
+            "maximum_area_difference_m2": 0.0
+        },
+        "standard_geopackage": {
+            "file_size_bytes": 122880,
+            "layers": [
+                {
+                    "layer_name": "synthetic_transit_stops",
+                    "geometry_type": "Point"
+                },
+                {
+                    "layer_name": "synthetic_census_tracts",
+                    "geometry_type": "Polygon"
+                }
+            ]
+        },
+        "arrow_geopackage": {
+            "file_size_bytes": 122880,
+            "layers": [
+                "synthetic_census_tracts",
+                "synthetic_transit_stops"
+            ]
+        }
+    },
+    "validation_checks": [
+        {
+            "check_id": "GEO-25-A",
+            "description": "GeoPackage driver availability",
+            "observed": {
+                "driver": "GPKG",
+                "available": true
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-25-B",
+            "description": "GeoPackage driver read and write support",
+            "observed": {
+                "capabilities": "raw",
+                "read_supported": true,
+                "write_supported": true
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-26-A",
+            "description": "Conventional GeoPackage point layer writing",
+            "observed": {
+                "file_created": true,
+                "layer": "synthetic_transit_stops",
+                "feature_count": 3
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-26-B",
+            "description": "Conventional GeoPackage polygon layer writing",
+            "observed": {
+                "layer": "synthetic_census_tracts",
+                "feature_count": 3
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-26-C",
+            "description": "Multiple spatial layers preserved",
+            "observed": [
+                {
+                    "layer_name": "synthetic_transit_stops",
+                    "geometry_type": "Point"
+                },
+                {
+                    "layer_name": "synthetic_census_tracts",
+                    "geometry_type": "Polygon"
+                }
+            ],
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-27-A",
+            "description": "Explicit point layer reading",
+            "observed": {
+                "layer": "synthetic_transit_stops",
+                "loaded_features": 3
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-27-B",
+            "description": "Explicit polygon layer reading",
+            "observed": {
+                "layer": "synthetic_census_tracts",
+                "loaded_features": 3
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-27-C",
+            "description": "Automatic and explicit reading consistency",
+            "observed": {
+                "configured_engine": null,
+                "point_comparison": {
+                    "feature_count_equal": true,
+                    "attributes_equal": true,
+                    "attribute_error": null,
+                    "geometry_equal": true,
+                    "geometry_details": {
+                        "geometry_types_equal": true,
+                        "exact_wkb_equal": true,
+                        "source_geometry_types": [
+                            "Point",
+                            "Point",
+                            "Point"
+                        ],
+                        "recovered_geometry_types": [
+                            "Point",
+                            "Point",
+                            "Point"
+                        ]
+                    },
+                    "crs_equal": true,
+                    "missing_values_equal": true
+                },
+                "polygon_comparison": {
+                    "feature_count_equal": true,
+                    "attributes_equal": true,
+                    "attribute_error": null,
+                    "geometry_equal": true,
+                    "geometry_details": {
+                        "geometry_types_equal": true,
+                        "exact_wkb_equal": true,
+                        "source_geometry_types": [
+                            "Polygon",
+                            "Polygon",
+                            "Polygon"
+                        ],
+                        "recovered_geometry_types": [
+                            "Polygon",
+                            "Polygon",
+                            "Polygon"
+                        ]
+                    },
+                    "crs_equal": true,
+                    "missing_values_equal": true
+                }
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-28-A",
+            "description": "Point feature count preservation",
+            "observed": {
+                "source_count": 3,
+                "recovered_count": 3
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-28-B",
+            "description": "Polygon feature count preservation",
+            "observed": {
+                "source_count": 3,
+                "recovered_count": 3
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-29-A",
+            "description": "Point attribute schema and value preservation",
+            "observed": {
+                "source_columns": [
+                    "stop_id",
+                    "stop_name",
+                    "scheduled_arrivals",
+                    "service_span_hours",
+                    "service_available",
+                    "notes",
+                    "geometry"
+                ],
+                "recovered_columns": [
+                    "stop_id",
+                    "stop_name",
+                    "scheduled_arrivals",
+                    "service_span_hours",
+                    "service_available",
+                    "notes",
+                    "geometry"
+                ],
+                "comparison_error": null
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-29-B",
+            "description": "Polygon attribute schema and value preservation",
+            "observed": {
+                "source_columns": [
+                    "CTUID",
+                    "population_2021",
+                    "population_growth_pct",
+                    "accessible_boardable_departures",
+                    "service_coverage_pct",
+                    "gap_flag",
+                    "classification",
+                    "geometry"
+                ],
+                "recovered_columns": [
+                    "CTUID",
+                    "population_2021",
+                    "population_growth_pct",
+                    "accessible_boardable_departures",
+                    "service_coverage_pct",
+                    "gap_flag",
+                    "classification",
+                    "geometry"
+                ],
+                "comparison_error": null
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-29-C",
+            "description": "Geographic identifier formatting preservation",
+            "observed": {
+                "point_identifiers": [
+                    "0001",
+                    "0002",
+                    "0003"
+                ],
+                "polygon_identifiers": [
+                    "0000001.00",
+                    "0000002.01",
+                    "0000003.02"
+                ],
+                "identifiers_are_strings": true
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-29-D",
+            "description": "Missing attribute value preservation",
+            "observed": {
+                "source_point_missing_values": {
+                    "stop_id": 0,
+                    "stop_name": 0,
+                    "scheduled_arrivals": 0,
+                    "service_span_hours": 1,
+                    "service_available": 0,
+                    "notes": 1,
+                    "geometry": 0
+                },
+                "recovered_point_missing_values": {
+                    "stop_id": 0,
+                    "stop_name": 0,
+                    "scheduled_arrivals": 0,
+                    "service_span_hours": 1,
+                    "service_available": 0,
+                    "notes": 1,
+                    "geometry": 0
+                },
+                "source_polygon_missing_values": {
+                    "CTUID": 0,
+                    "population_2021": 0,
+                    "population_growth_pct": 1,
+                    "accessible_boardable_departures": 0,
+                    "service_coverage_pct": 0,
+                    "gap_flag": 0,
+                    "classification": 1,
+                    "geometry": 0
+                },
+                "recovered_polygon_missing_values": {
+                    "CTUID": 0,
+                    "population_2021": 0,
+                    "population_growth_pct": 1,
+                    "accessible_boardable_departures": 0,
+                    "service_coverage_pct": 0,
+                    "gap_flag": 0,
+                    "classification": 1,
+                    "geometry": 0
+                },
+                "point_null_locations_equal": true,
+                "polygon_null_locations_equal": true
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-29-E",
+            "description": "Attribute storage type preservation",
+            "observed": {
+                "point_attribute_types": {
+                    "stop_id": {
+                        "expected_category": "string",
+                        "source_dtype": "object",
+                        "recovered_dtype": "object",
+                        "status": "PASS"
+                    },
+                    "stop_name": {
+                        "expected_category": "string",
+                        "source_dtype": "object",
+                        "recovered_dtype": "object",
+                        "status": "PASS"
+                    },
+                    "scheduled_arrivals": {
+                        "expected_category": "integer",
+                        "source_dtype": "int64",
+                        "recovered_dtype": "int64",
+                        "status": "PASS"
+                    },
+                    "service_span_hours": {
+                        "expected_category": "floating_point",
+                        "source_dtype": "float64",
+                        "recovered_dtype": "float64",
+                        "status": "PASS"
+                    },
+                    "service_available": {
+                        "expected_category": "boolean",
+                        "source_dtype": "bool",
+                        "recovered_dtype": "bool",
+                        "status": "PASS"
+                    },
+                    "notes": {
+                        "expected_category": "string",
+                        "source_dtype": "object",
+                        "recovered_dtype": "object",
+                        "status": "PASS"
+                    }
+                },
+                "polygon_attribute_types": {
+                    "CTUID": {
+                        "expected_category": "string",
+                        "source_dtype": "object",
+                        "recovered_dtype": "object",
+                        "status": "PASS"
+                    },
+                    "population_2021": {
+                        "expected_category": "integer",
+                        "source_dtype": "int64",
+                        "recovered_dtype": "int64",
+                        "status": "PASS"
+                    },
+                    "population_growth_pct": {
+                        "expected_category": "floating_point",
+                        "source_dtype": "float64",
+                        "recovered_dtype": "float64",
+                        "status": "PASS"
+                    },
+                    "accessible_boardable_departures": {
+                        "expected_category": "integer",
+                        "source_dtype": "int64",
+                        "recovered_dtype": "int64",
+                        "status": "PASS"
+                    },
+                    "service_coverage_pct": {
+                        "expected_category": "floating_point",
+                        "source_dtype": "float64",
+                        "recovered_dtype": "float64",
+                        "status": "PASS"
+                    },
+                    "gap_flag": {
+                        "expected_category": "boolean",
+                        "source_dtype": "bool",
+                        "recovered_dtype": "bool",
+                        "status": "PASS"
+                    },
+                    "classification": {
+                        "expected_category": "string",
+                        "source_dtype": "object",
+                        "recovered_dtype": "object",
+                        "status": "PASS"
+                    }
+                }
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-30-A",
+            "description": "Source CRS preservation",
+            "observed": {
+                "source_crs": "EPSG:26917",
+                "recovered_crs": "EPSG:26917",
+                "source_epsg": 26917,
+                "recovered_epsg": 26917
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-30-B",
+            "description": "Source CRS preservation",
+            "observed": {
+                "source_crs": "EPSG:3347",
+                "recovered_crs": "EPSG:3347",
+                "source_epsg": 3347,
+                "recovered_epsg": 3347
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-31-A",
+            "description": "Exact point geometry preservation",
+            "observed": {
+                "geometry_types_equal": true,
+                "exact_wkb_equal": true,
+                "source_geometry_types": [
+                    "Point",
+                    "Point",
+                    "Point"
+                ],
+                "recovered_geometry_types": [
+                    "Point",
+                    "Point",
+                    "Point"
+                ]
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-31-B",
+            "description": "Exact polygon geometry preservation",
+            "observed": {
+                "geometry_types_equal": true,
+                "exact_wkb_equal": true,
+                "source_geometry_types": [
+                    "Polygon",
+                    "Polygon",
+                    "Polygon"
+                ],
+                "recovered_geometry_types": [
+                    "Polygon",
+                    "Polygon",
+                    "Polygon"
+                ]
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-31-C",
+            "description": "Polygon area preservation",
+            "observed": {
+                "source_areas_m2": [
+                    1000000.0,
+                    1000000.0,
+                    1000000.0
+                ],
+                "recovered_areas_m2": [
+                    1000000.0,
+                    1000000.0,
+                    1000000.0
+                ],
+                "maximum_difference_m2": 0.0,
+                "tolerance_m2": 0.01
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-32-A",
+            "description": "PyArrow availability",
+            "observed": {
+                "pyarrow_version": "26.0.1"
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-32-B",
+            "description": "Arrow-enabled GeoPackage writing",
+            "observed": {
+                "file_created": true,
+                "layers": [
+                    "synthetic_census_tracts",
+                    "synthetic_transit_stops"
+                ],
+                "use_arrow": true
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-32-C",
+            "description": "Arrow-enabled GeoPackage reading",
+            "observed": {
+                "conventional_write_arrow_read_points": 3,
+                "conventional_write_arrow_read_polygons": 3,
+                "arrow_roundtrip_points": 3,
+                "arrow_roundtrip_polygons": 3
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-32-D",
+            "description": "Arrow and conventional data preservation",
+            "observed": {
+                "conventional_write_arrow_read_points": {
+                    "status": "PASS",
+                    "comparison": {
+                        "feature_count_equal": true,
+                        "attributes_equal": true,
+                        "attribute_error": null,
+                        "geometry_equal": true,
+                        "geometry_details": {
+                            "geometry_types_equal": true,
+                            "exact_wkb_equal": true,
+                            "source_geometry_types": [
+                                "Point",
+                                "Point",
+                                "Point"
+                            ],
+                            "recovered_geometry_types": [
+                                "Point",
+                                "Point",
+                                "Point"
+                            ]
+                        },
+                        "crs_equal": true,
+                        "missing_values_equal": true
+                    },
+                    "attribute_types": {
+                        "stop_id": {
+                            "expected_category": "string",
+                            "source_dtype": "object",
+                            "recovered_dtype": "object",
+                            "status": "PASS"
+                        },
+                        "stop_name": {
+                            "expected_category": "string",
+                            "source_dtype": "object",
+                            "recovered_dtype": "object",
+                            "status": "PASS"
+                        },
+                        "scheduled_arrivals": {
+                            "expected_category": "integer",
+                            "source_dtype": "int64",
+                            "recovered_dtype": "int64",
+                            "status": "PASS"
+                        },
+                        "service_span_hours": {
+                            "expected_category": "floating_point",
+                            "source_dtype": "float64",
+                            "recovered_dtype": "float64",
+                            "status": "PASS"
+                        },
+                        "service_available": {
+                            "expected_category": "boolean",
+                            "source_dtype": "bool",
+                            "recovered_dtype": "bool",
+                            "status": "PASS"
+                        },
+                        "notes": {
+                            "expected_category": "string",
+                            "source_dtype": "object",
+                            "recovered_dtype": "object",
+                            "status": "PASS"
+                        }
+                    }
+                },
+                "conventional_write_arrow_read_polygons": {
+                    "status": "PASS",
+                    "comparison": {
+                        "feature_count_equal": true,
+                        "attributes_equal": true,
+                        "attribute_error": null,
+                        "geometry_equal": true,
+                        "geometry_details": {
+                            "geometry_types_equal": true,
+                            "exact_wkb_equal": true,
+                            "source_geometry_types": [
+                                "Polygon",
+                                "Polygon",
+                                "Polygon"
+                            ],
+                            "recovered_geometry_types": [
+                                "Polygon",
+                                "Polygon",
+                                "Polygon"
+                            ]
+                        },
+                        "crs_equal": true,
+                        "missing_values_equal": true
+                    },
+                    "attribute_types": {
+                        "CTUID": {
+                            "expected_category": "string",
+                            "source_dtype": "object",
+                            "recovered_dtype": "object",
+                            "status": "PASS"
+                        },
+                        "population_2021": {
+                            "expected_category": "integer",
+                            "source_dtype": "int64",
+                            "recovered_dtype": "int64",
+                            "status": "PASS"
+                        },
+                        "population_growth_pct": {
+                            "expected_category": "floating_point",
+                            "source_dtype": "float64",
+                            "recovered_dtype": "float64",
+                            "status": "PASS"
+                        },
+                        "accessible_boardable_departures": {
+                            "expected_category": "integer",
+                            "source_dtype": "int64",
+                            "recovered_dtype": "int64",
+                            "status": "PASS"
+                        },
+                        "service_coverage_pct": {
+                            "expected_category": "floating_point",
+                            "source_dtype": "float64",
+                            "recovered_dtype": "float64",
+                            "status": "PASS"
+                        },
+                        "gap_flag": {
+                            "expected_category": "boolean",
+                            "source_dtype": "bool",
+                            "recovered_dtype": "bool",
+                            "status": "PASS"
+                        },
+                        "classification": {
+                            "expected_category": "string",
+                            "source_dtype": "object",
+                            "recovered_dtype": "object",
+                            "status": "PASS"
+                        }
+                    }
+                },
+                "arrow_write_conventional_read_points": {
+                    "status": "PASS",
+                    "comparison": {
+                        "feature_count_equal": true,
+                        "attributes_equal": true,
+                        "attribute_error": null,
+                        "geometry_equal": true,
+                        "geometry_details": {
+                            "geometry_types_equal": true,
+                            "exact_wkb_equal": true,
+                            "source_geometry_types": [
+                                "Point",
+                                "Point",
+                                "Point"
+                            ],
+                            "recovered_geometry_types": [
+                                "Point",
+                                "Point",
+                                "Point"
+                            ]
+                        },
+                        "crs_equal": true,
+                        "missing_values_equal": true
+                    },
+                    "attribute_types": {
+                        "stop_id": {
+                            "expected_category": "string",
+                            "source_dtype": "object",
+                            "recovered_dtype": "object",
+                            "status": "PASS"
+                        },
+                        "stop_name": {
+                            "expected_category": "string",
+                            "source_dtype": "object",
+                            "recovered_dtype": "object",
+                            "status": "PASS"
+                        },
+                        "scheduled_arrivals": {
+                            "expected_category": "integer",
+                            "source_dtype": "int64",
+                            "recovered_dtype": "int64",
+                            "status": "PASS"
+                        },
+                        "service_span_hours": {
+                            "expected_category": "floating_point",
+                            "source_dtype": "float64",
+                            "recovered_dtype": "float64",
+                            "status": "PASS"
+                        },
+                        "service_available": {
+                            "expected_category": "boolean",
+                            "source_dtype": "bool",
+                            "recovered_dtype": "bool",
+                            "status": "PASS"
+                        },
+                        "notes": {
+                            "expected_category": "string",
+                            "source_dtype": "object",
+                            "recovered_dtype": "object",
+                            "status": "PASS"
+                        }
+                    }
+                },
+                "arrow_write_conventional_read_polygons": {
+                    "status": "PASS",
+                    "comparison": {
+                        "feature_count_equal": true,
+                        "attributes_equal": true,
+                        "attribute_error": null,
+                        "geometry_equal": true,
+                        "geometry_details": {
+                            "geometry_types_equal": true,
+                            "exact_wkb_equal": true,
+                            "source_geometry_types": [
+                                "Polygon",
+                                "Polygon",
+                                "Polygon"
+                            ],
+                            "recovered_geometry_types": [
+                                "Polygon",
+                                "Polygon",
+                                "Polygon"
+                            ]
+                        },
+                        "crs_equal": true,
+                        "missing_values_equal": true
+                    },
+                    "attribute_types": {
+                        "CTUID": {
+                            "expected_category": "string",
+                            "source_dtype": "object",
+                            "recovered_dtype": "object",
+                            "status": "PASS"
+                        },
+                        "population_2021": {
+                            "expected_category": "integer",
+                            "source_dtype": "int64",
+                            "recovered_dtype": "int64",
+                            "status": "PASS"
+                        },
+                        "population_growth_pct": {
+                            "expected_category": "floating_point",
+                            "source_dtype": "float64",
+                            "recovered_dtype": "float64",
+                            "status": "PASS"
+                        },
+                        "accessible_boardable_departures": {
+                            "expected_category": "integer",
+                            "source_dtype": "int64",
+                            "recovered_dtype": "int64",
+                            "status": "PASS"
+                        },
+                        "service_coverage_pct": {
+                            "expected_category": "floating_point",
+                            "source_dtype": "float64",
+                            "recovered_dtype": "float64",
+                            "status": "PASS"
+                        },
+                        "gap_flag": {
+                            "expected_category": "boolean",
+                            "source_dtype": "bool",
+                            "recovered_dtype": "bool",
+                            "status": "PASS"
+                        },
+                        "classification": {
+                            "expected_category": "string",
+                            "source_dtype": "object",
+                            "recovered_dtype": "object",
+                            "status": "PASS"
+                        }
+                    }
+                },
+                "arrow_roundtrip_points": {
+                    "status": "PASS",
+                    "comparison": {
+                        "feature_count_equal": true,
+                        "attributes_equal": true,
+                        "attribute_error": null,
+                        "geometry_equal": true,
+                        "geometry_details": {
+                            "geometry_types_equal": true,
+                            "exact_wkb_equal": true,
+                            "source_geometry_types": [
+                                "Point",
+                                "Point",
+                                "Point"
+                            ],
+                            "recovered_geometry_types": [
+                                "Point",
+                                "Point",
+                                "Point"
+                            ]
+                        },
+                        "crs_equal": true,
+                        "missing_values_equal": true
+                    },
+                    "attribute_types": {
+                        "stop_id": {
+                            "expected_category": "string",
+                            "source_dtype": "object",
+                            "recovered_dtype": "object",
+                            "status": "PASS"
+                        },
+                        "stop_name": {
+                            "expected_category": "string",
+                            "source_dtype": "object",
+                            "recovered_dtype": "object",
+                            "status": "PASS"
+                        },
+                        "scheduled_arrivals": {
+                            "expected_category": "integer",
+                            "source_dtype": "int64",
+                            "recovered_dtype": "int64",
+                            "status": "PASS"
+                        },
+                        "service_span_hours": {
+                            "expected_category": "floating_point",
+                            "source_dtype": "float64",
+                            "recovered_dtype": "float64",
+                            "status": "PASS"
+                        },
+                        "service_available": {
+                            "expected_category": "boolean",
+                            "source_dtype": "bool",
+                            "recovered_dtype": "bool",
+                            "status": "PASS"
+                        },
+                        "notes": {
+                            "expected_category": "string",
+                            "source_dtype": "object",
+                            "recovered_dtype": "object",
+                            "status": "PASS"
+                        }
+                    }
+                },
+                "arrow_roundtrip_polygons": {
+                    "status": "PASS",
+                    "comparison": {
+                        "feature_count_equal": true,
+                        "attributes_equal": true,
+                        "attribute_error": null,
+                        "geometry_equal": true,
+                        "geometry_details": {
+                            "geometry_types_equal": true,
+                            "exact_wkb_equal": true,
+                            "source_geometry_types": [
+                                "Polygon",
+                                "Polygon",
+                                "Polygon"
+                            ],
+                            "recovered_geometry_types": [
+                                "Polygon",
+                                "Polygon",
+                                "Polygon"
+                            ]
+                        },
+                        "crs_equal": true,
+                        "missing_values_equal": true
+                    },
+                    "attribute_types": {
+                        "CTUID": {
+                            "expected_category": "string",
+                            "source_dtype": "object",
+                            "recovered_dtype": "object",
+                            "status": "PASS"
+                        },
+                        "population_2021": {
+                            "expected_category": "integer",
+                            "source_dtype": "int64",
+                            "recovered_dtype": "int64",
+                            "status": "PASS"
+                        },
+                        "population_growth_pct": {
+                            "expected_category": "floating_point",
+                            "source_dtype": "float64",
+                            "recovered_dtype": "float64",
+                            "status": "PASS"
+                        },
+                        "accessible_boardable_departures": {
+                            "expected_category": "integer",
+                            "source_dtype": "int64",
+                            "recovered_dtype": "int64",
+                            "status": "PASS"
+                        },
+                        "service_coverage_pct": {
+                            "expected_category": "floating_point",
+                            "source_dtype": "float64",
+                            "recovered_dtype": "float64",
+                            "status": "PASS"
+                        },
+                        "gap_flag": {
+                            "expected_category": "boolean",
+                            "source_dtype": "bool",
+                            "recovered_dtype": "bool",
+                            "status": "PASS"
+                        },
+                        "classification": {
+                            "expected_category": "string",
+                            "source_dtype": "object",
+                            "recovered_dtype": "object",
+                            "status": "PASS"
+                        }
+                    }
+                }
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "SUP-GPKG-01",
+            "description": "GeoPackage SQLite database integrity",
+            "observed": {
+                "standard": {
+                    "integrity_check": [
+                        "ok"
+                    ],
+                    "registered_feature_layers": [
+                        "synthetic_census_tracts",
+                        "synthetic_transit_stops"
+                    ],
+                    "application_id": 1196444487,
+                    "application_id_hex": "0x47504b47",
+                    "file_size_bytes": 122880,
+                    "status": "PASS"
+                },
+                "arrow": {
+                    "integrity_check": [
+                        "ok"
+                    ],
+                    "registered_feature_layers": [
+                        "synthetic_census_tracts",
+                        "synthetic_transit_stops"
+                    ],
+                    "application_id": 1196444487,
+                    "application_id_hex": "0x47504b47",
+                    "file_size_bytes": 122880,
+                    "status": "PASS"
+                }
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "SUP-GPKG-02",
+            "description": "Original synthetic datasets preserved",
+            "observed": {
+                "point_features": 3,
+                "polygon_features": 3,
+                "comparison_error": null
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "SUP-GPKG-03",
+            "description": "Temporary GeoPackage files removed",
+            "observed": {
+                "temporary_directory_created": true,
+                "temporary_directory_removed": true
+            },
+            "status": "PASS"
+        }
+    ],
+    "formal_validation_checks": {
+        "GEO-25": {
+            "expected_subchecks": 2,
+            "executed_subchecks": 2,
+            "status": "PASS"
+        },
+        "GEO-26": {
+            "expected_subchecks": 3,
+            "executed_subchecks": 3,
+            "status": "PASS"
+        },
+        "GEO-27": {
+            "expected_subchecks": 3,
+            "executed_subchecks": 3,
+            "status": "PASS"
+        },
+        "GEO-28": {
+            "expected_subchecks": 2,
+            "executed_subchecks": 2,
+            "status": "PASS"
+        },
+        "GEO-29": {
+            "expected_subchecks": 5,
+            "executed_subchecks": 5,
+            "status": "PASS"
+        },
+        "GEO-30": {
+            "expected_subchecks": 2,
+            "executed_subchecks": 2,
+            "status": "PASS"
+        },
+        "GEO-31": {
+            "expected_subchecks": 3,
+            "executed_subchecks": 3,
+            "status": "PASS"
+        },
+        "GEO-32": {
+            "expected_subchecks": 4,
+            "executed_subchecks": 4,
+            "status": "PASS"
+        }
+    },
+    "validation_summary": {
+        "formal_checks": 8,
+        "formal_checks_passed": 8,
+        "expected_subchecks": 27,
+        "executed_subchecks": 27,
+        "passed": 27,
+        "failed": 0,
+        "missing_checks": [],
+        "unexpected_checks": [],
+        "duplicate_check_count": 0,
+        "execution_errors": [],
+        "temporary_files_removed": true,
+        "overall_status": "PASS"
+    }
+}

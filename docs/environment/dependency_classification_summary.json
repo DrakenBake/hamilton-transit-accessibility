@@ -1,0 +1,115 @@
+{
+    "project": "Hamilton Transit Accessibility",
+    "validation_step": "0.6.7",
+    "captured_at_utc": "2026-11-30T01:45:06.076189+00:00",
+    "source_document_checksums": {
+        "installed_packages.csv": "cd31dda3c2489671d43f4e36e07005b08b9437380eb81aacf03a2e51656f7add",
+        "notebook_dependency_summary.csv": "eab419351ea8ea953d7084c1403e9be371e4d8b8f432e5f0fdd02d568f671011",
+        "notebook_dependency_inventory.csv": "442ee086cc94e24d901d8d8f83c6370632a8551a01b37e048f684c2997a2909c",
+        "notebook_runtime_dependencies.csv": "47f5562ce868e09ab3494fb8ee1ec42dea164d855a0750360cd7eedadefd9b0b",
+        "notebook_dependency_validation.csv": "6e84a01ed26418f3481eb108f90a87467e9b7598f5538aecddab72af5562e33e",
+        "geospatial_environment_summary.json": "fa7c2aa1872572d05a532da75f5e5ce1f28ffeab355cc062d3b8a57266f7c123",
+        "geospatial_readiness_approval.json": "4c1ab30498359d73ee1d57b12e8481229a13bb48b7a1a80e810482e372520627"
+    },
+    "installed_distributions": 146,
+    "audited_direct_distributions": 14,
+    "runtime_dependency_candidates": 36,
+    "classification_records": 155,
+    "classification_counts": {
+        "INSTALLED_NOT_DIRECTLY_IDENTIFIED": 121,
+        "NATIVE_REQUIRED": 3,
+        "NOT_REQUIRED": 6,
+        "OPTIONAL_PROFILING": 1,
+        "REQUIRED_DIRECT": 12,
+        "REQUIRED_IMPLICIT": 1,
+        "SUPPORTING_CANDIDATE": 3,
+        "SUPPORTING_NOTEBOOK": 8
+    },
+    "core_requirements_candidates": [
+        "geopandas==1.2.0",
+        "joblib==1.6.0",
+        "matplotlib==3.10.0",
+        "numpy==2.3.5",
+        "pandas==2.3.3",
+        "pillow==12.3.0",
+        "pyarrow==26.0.1",
+        "pyproj==3.8.0",
+        "scikit-learn==1.9.1",
+        "scipy==1.16.3",
+        "seaborn==0.13.2",
+        "shapely==2.2.0",
+        "pyogrio==0.13.0"
+    ],
+    "notebook_requirements_candidates": [
+        "ipykernel==7.4.0",
+        "ipython==9.17.1",
+        "ipywidgets==8.1.9",
+        "jupyterlab==4.6.4",
+        "nbclient==0.11.0",
+        "nbconvert==7.17.2",
+        "nbformat==5.11.1",
+        "notebook==7.6.3"
+    ],
+    "profiling_requirements_candidates": [
+        "fg-data-profiling==4.20.0"
+    ],
+    "runtime_operations": [
+        "ProfileReport",
+        "read_file",
+        "sjoin",
+        "sjoin_nearest",
+        "to_crs",
+        "to_file"
+    ],
+    "inventory_distributions_observed": [
+        "fg-data-profiling",
+        "geopandas",
+        "ipython",
+        "joblib",
+        "matplotlib",
+        "numpy",
+        "pandas",
+        "pillow",
+        "pyarrow",
+        "pyproj",
+        "scikit-learn",
+        "scipy",
+        "seaborn",
+        "shapely"
+    ],
+    "missing_audited_dependencies": [],
+    "unexpected_direct_dependencies": [],
+    "missing_planned_direct_dependencies": [],
+    "version_mismatches": [],
+    "classification_file": "dependency_classification.csv",
+    "classification_sha256": "bf1cdab0644cbf5f35403c2c14f37e94eb7ebd4b7816df6fd258f5a8fc55b41e",
+    "validation_checks": {
+        "DEP-01_source_documents_complete": "PASS",
+        "DEP-02_installed_inventory_complete": "PASS",
+        "DEP-03_direct_dependencies_complete": "PASS",
+        "DEP-04_audited_dependencies_installed": "PASS",
+        "DEP-05_required_dependencies_installed": "PASS",
+        "DEP-06_audited_versions_consistent": "PASS",
+        "DEP-07_notebook_audit_passed": "PASS",
+        "DEP-08_runtime_candidates_preserved": "PASS",
+        "DEP-09_geospatial_approval": "PASS",
+        "DEP-10_no_duplicate_classification_records": "PASS",
+        "DEP-11_no_unclassified_direct_dependencies": "PASS",
+        "DEP-12_source_documents_unchanged": "PASS",
+        "DEP-13_classification_readback": "PASS"
+    },
+    "validation_summary": {
+        "checks_total": 13,
+        "checks_passed": 13,
+        "overall_status": "PASS"
+    },
+    "limitations": [
+        "Classification reflects the pre-correction environment.",
+        "Static imports do not establish that every import is used.",
+        "Runtime candidates may include alternative backends.",
+        "Installed packages are not automatically required.",
+        "Transitive dependency relationships are not fully resolved.",
+        "Minimal environment reproducibility has not been tested.",
+        "Final requirements must be reassessed after notebook corrections."
+    ]
+}

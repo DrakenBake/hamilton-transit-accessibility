@@ -1,0 +1,15 @@
+distribution,installed_version,import_modules,notebook_count,import_occurrences,notebooks,classification
+fg-data-profiling,4.20.0,data_profiling,1,1,01_data_exploration.ipynb,Direct import candidate
+geopandas,1.2.0,geopandas,5,5,05_gtfs_spatial_accessibility.ipynb;07_census_geography_validation.ipynb;10_census_spatial_mapping.ipynb;11_census_transit_integration.ipynb;13_machine_learning_model.ipynb,Direct import candidate
+ipython,9.17.1,IPython,11,56,01_data_exploration.ipynb;02_gtfs_data_validation.ipynb;03_gtfs_exploratory_analysis.ipynb;06_census_profiling.ipynb;07_census_geography_validation.ipynb;08_census_data_exploration.ipynb;09_population_growth_analysis.ipynb;10_census_spatial_mapping.ipynb;11_census_transit_integration.ipynb;12_baseline_model_development_evaluation.ipynb;13_machine_learning_model.ipynb,Direct import candidate
+joblib,1.6.0,joblib,1,1,13_machine_learning_model.ipynb,Direct import candidate
+matplotlib,3.10.0,matplotlib,8,16,03_gtfs_exploratory_analysis.ipynb;05_gtfs_spatial_accessibility.ipynb;08_census_data_exploration.ipynb;09_population_growth_analysis.ipynb;10_census_spatial_mapping.ipynb;11_census_transit_integration.ipynb;12_baseline_model_development_evaluation.ipynb;13_machine_learning_model.ipynb,Direct import candidate
+numpy,2.3.5,numpy,11,21,02_gtfs_data_validation.ipynb;03_gtfs_exploratory_analysis.ipynb;04_gtfs_cleaning_transformation.ipynb;05_gtfs_spatial_accessibility.ipynb;07_census_geography_validation.ipynb;08_census_data_exploration.ipynb;09_population_growth_analysis.ipynb;10_census_spatial_mapping.ipynb;11_census_transit_integration.ipynb;12_baseline_model_development_evaluation.ipynb;13_machine_learning_model.ipynb,Direct import candidate
+pandas,2.3.3,pandas,13,115,01_data_exploration.ipynb;02_gtfs_data_validation.ipynb;03_gtfs_exploratory_analysis.ipynb;04_gtfs_cleaning_transformation.ipynb;05_gtfs_spatial_accessibility.ipynb;06_census_profiling.ipynb;07_census_geography_validation.ipynb;08_census_data_exploration.ipynb;09_population_growth_analysis.ipynb;10_census_spatial_mapping.ipynb;11_census_transit_integration.ipynb;12_baseline_model_development_evaluation.ipynb;13_machine_learning_model.ipynb,Direct import candidate
+pillow,12.3.0,PIL,1,2,03_gtfs_exploratory_analysis.ipynb,Direct import candidate
+pyarrow,26.0.1,pyarrow,1,1,11_census_transit_integration.ipynb,Direct import candidate
+pyproj,3.8.0,pyproj,1,1,11_census_transit_integration.ipynb,Direct import candidate
+scikit-learn,1.9.1,sklearn,2,12,03_gtfs_exploratory_analysis.ipynb;13_machine_learning_model.ipynb,Direct import candidate
+scipy,1.16.3,scipy,3,7,03_gtfs_exploratory_analysis.ipynb;09_population_growth_analysis.ipynb;11_census_transit_integration.ipynb,Direct import candidate
+seaborn,0.13.2,seaborn,2,2,03_gtfs_exploratory_analysis.ipynb;11_census_transit_integration.ipynb,Direct import candidate
+shapely,2.2.0,shapely,1,1,05_gtfs_spatial_accessibility.ipynb,Direct import candidate

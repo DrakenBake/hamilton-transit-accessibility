@@ -1,0 +1,275 @@
+{
+    "project": "Hamilton Transit Accessibility",
+    "validation_step": "0.6.9",
+    "validated_at_utc": "2026-11-30T02:16:17.205128+00:00",
+    "validation_method": "Independent inspection of saved evidence; original generation script not executed",
+    "baseline_document_count": 28,
+    "baseline_manifest": {
+        "path": "docs/environment/environment_manifest.json",
+        "sha256": "2af15b931137394c4a90835e06cbb4068f0eb6261b670f2d1513b942e093cda7"
+    },
+    "validation_register": {
+        "path": "docs/environment/environment_documentation_validation.csv",
+        "sha256": "e89b29e4ce1dc5c752aa0d41a857790a967ef1da9666a57a31c696e1dc484c00",
+        "record_count": 38
+    },
+    "validation_script": {
+        "path": "scripts/validate_environment_documentation.py",
+        "sha256": "edd1cc0bc2ab5a2f0bd3697117c4263415eae20d47b3b02e04650b792f6ae000"
+    },
+    "validation_summary": {
+        "checks_total": 38,
+        "checks_passed": 38,
+        "checks_requiring_review": 0,
+        "failed_check_ids": [],
+        "overall_status": "PASS"
+    },
+    "privacy_screening_findings": [],
+    "portability_findings": [],
+    "line_ending_inventory": [
+        {
+            "file": "docs/environment/dependency_classification.csv",
+            "crlf_count": 0,
+            "lf_only_count": 156,
+            "bare_cr_count": 0
+        },
+        {
+            "file": "docs/environment/dependency_classification_summary.json",
+            "crlf_count": 0,
+            "lf_only_count": 115,
+            "bare_cr_count": 0
+        },
+        {
+            "file": "docs/environment/environment_manifest.json",
+            "crlf_count": 0,
+            "lf_only_count": 195,
+            "bare_cr_count": 0
+        },
+        {
+            "file": "docs/environment/environment_notes.md",
+            "crlf_count": 0,
+            "lf_only_count": 153,
+            "bare_cr_count": 0
+        },
+        {
+            "file": "docs/environment/environment_snapshot.txt",
+            "crlf_count": 146,
+            "lf_only_count": 0,
+            "bare_cr_count": 0
+        },
+        {
+            "file": "docs/environment/environment_validation_summary.csv",
+            "crlf_count": 0,
+            "lf_only_count": 24,
+            "bare_cr_count": 0
+        },
+        {
+            "file": "docs/environment/geospatial_crs_validation.json",
+            "crlf_count": 0,
+            "lf_only_count": 469,
+            "bare_cr_count": 0
+        },
+        {
+            "file": "docs/environment/geospatial_dependency_validation.csv",
+            "crlf_count": 0,
+            "lf_only_count": 33,
+            "bare_cr_count": 0
+        },
+        {
+            "file": "docs/environment/geospatial_environment_summary.json",
+            "crlf_count": 0,
+            "lf_only_count": 736,
+            "bare_cr_count": 0
+        },
+        {
+            "file": "docs/environment/geospatial_geometry_validation.json",
+            "crlf_count": 0,
+            "lf_only_count": 470,
+            "bare_cr_count": 0
+        },
+        {
+            "file": "docs/environment/geospatial_geopackage_validation.json",
+            "crlf_count": 0,
+            "lf_only_count": 1041,
+            "bare_cr_count": 0
+        },
+        {
+            "file": "docs/environment/geospatial_io_backend_validation.json",
+            "crlf_count": 0,
+            "lf_only_count": 145,
+            "bare_cr_count": 0
+        },
+        {
+            "file": "docs/environment/geospatial_library_versions.json",
+            "crlf_count": 0,
+            "lf_only_count": 94,
+            "bare_cr_count": 0
+        },
+        {
+            "file": "docs/environment/geospatial_package_import_validation.csv",
+            "crlf_count": 0,
+            "lf_only_count": 8,
+            "bare_cr_count": 0
+        },
+        {
+            "file": "docs/environment/geospatial_readiness_approval.json",
+            "crlf_count": 0,
+            "lf_only_count": 66,
+            "bare_cr_count": 0
+        },
+        {
+            "file": "docs/environment/geospatial_shapefile_validation.json",
+            "crlf_count": 0,
+            "lf_only_count": 599,
+            "bare_cr_count": 0
+        },
+        {
+            "file": "docs/environment/hardware_specifications.json",
+            "crlf_count": 0,
+            "lf_only_count": 66,
+            "bare_cr_count": 0
+        },
+        {
+            "file": "docs/environment/installed_packages.csv",
+            "crlf_count": 0,
+            "lf_only_count": 147,
+            "bare_cr_count": 0
+        },
+        {
+            "file": "docs/environment/installed_packages_raw.txt",
+            "crlf_count": 146,
+            "lf_only_count": 0,
+            "bare_cr_count": 0
+        },
+        {
+            "file": "docs/environment/notebook_dependency_audit_issues.csv",
+            "crlf_count": 0,
+            "lf_only_count": 1,
+            "bare_cr_count": 0
+        },
+        {
+            "file": "docs/environment/notebook_dependency_inventory.csv",
+            "crlf_count": 0,
+            "lf_only_count": 330,
+            "bare_cr_count": 0
+        },
+        {
+            "file": "docs/environment/notebook_dependency_summary.csv",
+            "crlf_count": 0,
+            "lf_only_count": 15,
+            "bare_cr_count": 0
+        },
+        {
+            "file": "docs/environment/notebook_dependency_validation.csv",
+            "crlf_count": 0,
+            "lf_only_count": 14,
+            "bare_cr_count": 0
+        },
+        {
+            "file": "docs/environment/notebook_inventory.csv",
+            "crlf_count": 0,
+            "lf_only_count": 15,
+            "bare_cr_count": 0
+        },
+        {
+            "file": "docs/environment/notebook_inventory_validation.csv",
+            "crlf_count": 0,
+            "lf_only_count": 6,
+            "bare_cr_count": 0
+        },
+        {
+            "file": "docs/environment/notebook_runtime_dependencies.csv",
+            "crlf_count": 0,
+            "lf_only_count": 37,
+            "bare_cr_count": 0
+        },
+        {
+            "file": "docs/environment/pip_check_report.txt",
+            "crlf_count": 1,
+            "lf_only_count": 0,
+            "bare_cr_count": 0
+        },
+        {
+            "file": "docs/environment/system_environment.json",
+            "crlf_count": 0,
+            "lf_only_count": 352,
+            "bare_cr_count": 0
+        },
+        {
+            "file": "scripts/capture_environment.py",
+            "crlf_count": 1480,
+            "lf_only_count": 0,
+            "bare_cr_count": 0
+        },
+        {
+            "file": "scripts/validate_environment_documentation.py",
+            "crlf_count": 1704,
+            "lf_only_count": 0,
+            "bare_cr_count": 0
+        }
+    ],
+    "git_preflight": {
+        "ignored_paths": [],
+        "ignore_errors": [],
+        "byte_conversion_findings": [],
+        "conversion_errors": []
+    },
+    "original_documentation_unchanged": true,
+    "geospatial_readiness": "APPROVED",
+    "source_data_quality_status": "REVIEW_REQUIRED",
+    "deferred_assessments": [
+        {
+            "validation_id": "ENV-20",
+            "environment_component": "Source data quality",
+            "validation_activity": "Outstanding source geometry findings",
+            "expected_result": "Retain two findings for investigation",
+            "observed_result": "2 findings",
+            "status": "REVIEW_REQUIRED",
+            "evidence_file": "geospatial_readiness_approval.json",
+            "limitation": "Source quality is separate from software readiness",
+            "disposition": "DEFERRED_WORK_PACKAGE_1"
+        },
+        {
+            "validation_id": "ENV-21",
+            "environment_component": "Reproducibility",
+            "validation_activity": "Minimum environment installation",
+            "expected_result": "Successful clean installation",
+            "observed_result": "Not tested",
+            "status": "NOT_TESTED",
+            "evidence_file": "environment_notes.md",
+            "limitation": "Explicit dependency candidates are provisional",
+            "disposition": "DEFERRED_FINAL_VERIFICATION"
+        },
+        {
+            "validation_id": "ENV-22",
+            "environment_component": "Reproducibility",
+            "validation_activity": "Complete analytical pipeline execution",
+            "expected_result": "Successful end-to-end execution",
+            "observed_result": "Not yet verified",
+            "status": "NOT_TESTED",
+            "evidence_file": "environment_notes.md",
+            "limitation": "Static and functional tests are insufficient",
+            "disposition": "DEFERRED_FINAL_VERIFICATION"
+        },
+        {
+            "validation_id": "ENV-23",
+            "environment_component": "Computational efficiency",
+            "validation_activity": "Final model efficiency reassessment",
+            "expected_result": "Controlled timing and resource measurements",
+            "observed_result": "Pending reassessment",
+            "status": "NOT_TESTED",
+            "evidence_file": "hardware_specifications.json",
+            "limitation": "Hardware documentation is not performance evidence",
+            "disposition": "DEFERRED_WORK_PACKAGE_5"
+        }
+    ],
+    "full_pipeline_reproducibility_verified": false,
+    "limitations": [
+        "Historical system and hardware values were reconciled but not freshly measured.",
+        "Privacy screening is heuristic and cannot guarantee detection of all sensitive content.",
+        "Git preflight does not establish actual staged or committed blob integrity.",
+        "The original manifest remains unchanged.",
+        "Clean-environment installation and full pipeline execution remain outstanding.",
+        "Source geometry findings remain open."
+    ]
+}

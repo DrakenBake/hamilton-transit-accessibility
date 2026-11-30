@@ -1,0 +1,145 @@
+{
+    "project": "Hamilton Transit Accessibility",
+    "validation_step": "0.6.6.4",
+    "captured_at_utc": "2026-11-29T23:45:58.446007+00:00",
+    "geopandas_version": "1.2.0",
+    "pyogrio_version": "0.13.0",
+    "gdal_version": "3.12.4",
+    "configured_engine": null,
+    "engine_selection_mode": "Automatic",
+    "effective_backend": "pyogrio",
+    "backend_function_calls": {
+        "pyogrio_write_dataframe": 1,
+        "pyogrio_read_dataframe": 1
+    },
+    "available_vector_driver_count": 64,
+    "driver_inventory": {
+        "ESRI Shapefile": {
+            "available": true,
+            "capabilities": "raw",
+            "required_capabilities": "r",
+            "requirements_met": true
+        },
+        "GPKG": {
+            "available": true,
+            "capabilities": "raw",
+            "required_capabilities": "rw",
+            "requirements_met": true
+        },
+        "GeoJSON": {
+            "available": true,
+            "capabilities": "raw",
+            "required_capabilities": "rw",
+            "requirements_met": true
+        }
+    },
+    "synthetic_test": {
+        "format": "GeoJSON",
+        "feature_count": 3,
+        "crs": "EPSG:4326",
+        "temporary_files_removed": true
+    },
+    "validation_checks": [
+        {
+            "check_id": "GEO-09-A",
+            "description": "GeoPandas engine configuration permits Pyogrio",
+            "observed": null,
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-09-B",
+            "description": "Required spatial format drivers available",
+            "observed": {
+                "ESRI Shapefile": {
+                    "available": true,
+                    "capabilities": "raw",
+                    "required_capabilities": "r",
+                    "requirements_met": true
+                },
+                "GPKG": {
+                    "available": true,
+                    "capabilities": "raw",
+                    "required_capabilities": "rw",
+                    "requirements_met": true
+                },
+                "GeoJSON": {
+                    "available": true,
+                    "capabilities": "raw",
+                    "required_capabilities": "rw",
+                    "requirements_met": true
+                }
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-09-C",
+            "description": "Default GeoPandas writing invokes Pyogrio",
+            "observed": 1,
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-09-D",
+            "description": "Synthetic spatial file successfully created",
+            "observed": 607,
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-09-E",
+            "description": "Default GeoPandas reading invokes Pyogrio",
+            "observed": 1,
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-09-F",
+            "description": "Feature count preservation",
+            "observed": {
+                "expected": 3,
+                "automatic": 3,
+                "explicit": 3
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-09-G",
+            "description": "Attribute value preservation",
+            "observed": true,
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-09-H",
+            "description": "Coordinate reference system preservation",
+            "observed": {
+                "expected": "EPSG:4326",
+                "observed": "EPSG:4326"
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-09-I",
+            "description": "Geometry coordinate preservation",
+            "observed": true,
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-09-J",
+            "description": "Automatic and explicit backend equivalence",
+            "observed": "Equivalent GeoDataFrames",
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-09-K",
+            "description": "Temporary spatial test files removed",
+            "observed": true,
+            "status": "PASS"
+        }
+    ],
+    "validation_summary": {
+        "formal_check_id": "GEO-09",
+        "expected_subchecks": 11,
+        "executed_checks": 11,
+        "passed": 11,
+        "failed": 0,
+        "missing_checks": [],
+        "overall_status": "PASS"
+    }
+}

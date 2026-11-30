@@ -1,0 +1,599 @@
+{
+    "project": "Hamilton Transit Accessibility",
+    "validation_step": "0.6.6.7",
+    "captured_at_utc": "2026-11-30T00:32:55.254553+00:00",
+    "software_versions": {
+        "geopandas": "1.2.0",
+        "pyogrio": "0.13.0",
+        "gdal": "3.12.4",
+        "shapely": "2.2.0",
+        "pandas": "2.3.3"
+    },
+    "validation_configuration": {
+        "test_data_type": "Actual project source datasets",
+        "driver": "ESRI Shapefile",
+        "required_extensions": [
+            ".shp",
+            ".shx",
+            ".dbf",
+            ".prj"
+        ],
+        "explicit_engine": "pyogrio",
+        "configured_automatic_engine": null,
+        "source_access_mode": "Read-only",
+        "hamilton_csd_uid": "3525005"
+    },
+    "driver_capabilities": "raw",
+    "dataset_results": {
+        "CT": {
+            "dataset_name": "2021 Census tract boundaries",
+            "source_path": "data/census/CT_2021/lct_000b21a_e.shp",
+            "required_identifier": "CTUID",
+            "execution_status": "COMPLETED",
+            "source_components_before": {
+                "lct_000b21a_e.dbf": {
+                    "size_bytes": 331285,
+                    "sha256": "f76a54a24aaf8bce548787eee0a4370bdb678ea264b1165a8b5e27b8edd286f9"
+                },
+                "lct_000b21a_e.prj": {
+                    "size_bytes": 524,
+                    "sha256": "ab73d71a919003b760582daea9d1653b857b98c0a66efecb65d7d3c30911908b"
+                },
+                "lct_000b21a_e.shp": {
+                    "size_bytes": 28369348,
+                    "sha256": "deff2e0205d85757527948b51a72588e807f32d541f7b3f0234e77937b997819"
+                },
+                "lct_000b21a_e.shx": {
+                    "size_bytes": 50076,
+                    "sha256": "783311db9e85c7699c0920db62121de00614f1aa282b069ca0cb97a5fb2d1692"
+                },
+                "lct_000b21a_e.xml": {
+                    "size_bytes": 48969,
+                    "sha256": "6804b37269d7cc442984f48326bec9ab5a52789d9688748f059e5d880183c132"
+                }
+            },
+            "metadata": {
+                "driver": "ESRI Shapefile",
+                "layer_name": "lct_000b21a_e",
+                "feature_count": 6247,
+                "geometry_type": "Polygon",
+                "crs": "EPSG:3347",
+                "encoding": "UTF-8",
+                "fields": [
+                    "CTUID",
+                    "DGUID",
+                    "CTNAME",
+                    "LANDAREA",
+                    "PRUID"
+                ],
+                "dtypes": [
+                    "object",
+                    "object",
+                    "object",
+                    "float64",
+                    "object"
+                ],
+                "total_bounds": [
+                    3912489.2057143226,
+                    687427.7428571768,
+                    8996148.402857184,
+                    2810991.7114286087
+                ]
+            },
+            "loaded_attributes": [
+                "CTUID",
+                "DGUID",
+                "CTNAME",
+                "LANDAREA",
+                "PRUID"
+            ],
+            "crs": {
+                "metadata_crs": "EPSG:3347",
+                "loaded_crs": "EPSG:3347",
+                "epsg": 3347,
+                "projected": true
+            },
+            "geometry_quality": {
+                "feature_count": 6247,
+                "missing_geometry_count": 0,
+                "empty_geometry_count": 0,
+                "valid_nonempty_geometry_count": 6242,
+                "invalid_nonempty_geometry_count": 5,
+                "geometry_types": {
+                    "Polygon": 5930,
+                    "MultiPolygon": 317
+                }
+            },
+            "identifier_summary": {
+                "identifier": "CTUID",
+                "dtype": "object",
+                "null_count": 0,
+                "duplicate_count": 0,
+                "unique_nonnull_count": 6247,
+                "all_nonnull_values_are_strings": true,
+                "sample_identifiers": [
+                    "5370001.08",
+                    "0010002.00",
+                    "5370001.09",
+                    "5370120.02",
+                    "0010006.00"
+                ],
+                "identifiers_preserved": true
+            },
+            "source_components_after": {
+                "lct_000b21a_e.dbf": {
+                    "size_bytes": 331285,
+                    "sha256": "f76a54a24aaf8bce548787eee0a4370bdb678ea264b1165a8b5e27b8edd286f9"
+                },
+                "lct_000b21a_e.prj": {
+                    "size_bytes": 524,
+                    "sha256": "ab73d71a919003b760582daea9d1653b857b98c0a66efecb65d7d3c30911908b"
+                },
+                "lct_000b21a_e.shp": {
+                    "size_bytes": 28369348,
+                    "sha256": "deff2e0205d85757527948b51a72588e807f32d541f7b3f0234e77937b997819"
+                },
+                "lct_000b21a_e.shx": {
+                    "size_bytes": 50076,
+                    "sha256": "783311db9e85c7699c0920db62121de00614f1aa282b069ca0cb97a5fb2d1692"
+                },
+                "lct_000b21a_e.xml": {
+                    "size_bytes": 48969,
+                    "sha256": "6804b37269d7cc442984f48326bec9ab5a52789d9688748f059e5d880183c132"
+                }
+            }
+        },
+        "CSD": {
+            "dataset_name": "2021 Census subdivision boundaries",
+            "source_path": "data/census/CSD_2021/lcsd000b21a_e.shp",
+            "required_identifier": "CSDUID",
+            "execution_status": "COMPLETED",
+            "source_components_before": {
+                "lcsd000b21a_e.dbf": {
+                    "size_bytes": 753732,
+                    "sha256": "ac5aa71cecd4a5f5667b999d169d68e5294a6e84d063ed73f54ff1eb9fa37eac"
+                },
+                "lcsd000b21a_e.prj": {
+                    "size_bytes": 524,
+                    "sha256": "ab73d71a919003b760582daea9d1653b857b98c0a66efecb65d7d3c30911908b"
+                },
+                "lcsd000b21a_e.shp": {
+                    "size_bytes": 314292720,
+                    "sha256": "2db57bb476535683b1738c359a3aa43136e66a62068144dd0c46043baaa10fd9"
+                },
+                "lcsd000b21a_e.shx": {
+                    "size_bytes": 41388,
+                    "sha256": "bbb615333466bc498d8553de76fed04a144890c57d8c8e4bd69a21ed4ae2c6c1"
+                },
+                "lcsd000b21a_e.xml": {
+                    "size_bytes": 48339,
+                    "sha256": "349cd8abc696458a0e88acadded70630e9e609813244a82987167a1f35e524c0"
+                }
+            },
+            "metadata": {
+                "driver": "ESRI Shapefile",
+                "layer_name": "lcsd000b21a_e",
+                "feature_count": 5161,
+                "geometry_type": "Polygon",
+                "crs": "EPSG:3347",
+                "encoding": "UTF-8",
+                "fields": [
+                    "CSDUID",
+                    "DGUID",
+                    "CSDNAME",
+                    "CSDTYPE",
+                    "LANDAREA",
+                    "PRUID"
+                ],
+                "dtypes": [
+                    "object",
+                    "object",
+                    "object",
+                    "object",
+                    "float64",
+                    "object"
+                ],
+                "total_bounds": [
+                    3689321.4628571793,
+                    659305.0028571747,
+                    9015750.722857185,
+                    5242009.105714321
+                ]
+            },
+            "loaded_attributes": [
+                "CSDUID",
+                "DGUID",
+                "CSDNAME",
+                "CSDTYPE",
+                "LANDAREA",
+                "PRUID"
+            ],
+            "crs": {
+                "metadata_crs": "EPSG:3347",
+                "loaded_crs": "EPSG:3347",
+                "epsg": 3347,
+                "projected": true
+            },
+            "geometry_quality": {
+                "feature_count": 5161,
+                "missing_geometry_count": 0,
+                "empty_geometry_count": 0,
+                "valid_nonempty_geometry_count": 5107,
+                "invalid_nonempty_geometry_count": 54,
+                "geometry_types": {
+                    "Polygon": 4078,
+                    "MultiPolygon": 1083
+                }
+            },
+            "identifier_summary": {
+                "identifier": "CSDUID",
+                "dtype": "object",
+                "null_count": 0,
+                "duplicate_count": 0,
+                "unique_nonnull_count": 5161,
+                "all_nonnull_values_are_strings": true,
+                "sample_identifiers": [
+                    "1001101",
+                    "1001105",
+                    "1001113",
+                    "1001120",
+                    "1001124"
+                ],
+                "identifiers_preserved": true
+            },
+            "source_components_after": {
+                "lcsd000b21a_e.dbf": {
+                    "size_bytes": 753732,
+                    "sha256": "ac5aa71cecd4a5f5667b999d169d68e5294a6e84d063ed73f54ff1eb9fa37eac"
+                },
+                "lcsd000b21a_e.prj": {
+                    "size_bytes": 524,
+                    "sha256": "ab73d71a919003b760582daea9d1653b857b98c0a66efecb65d7d3c30911908b"
+                },
+                "lcsd000b21a_e.shp": {
+                    "size_bytes": 314292720,
+                    "sha256": "2db57bb476535683b1738c359a3aa43136e66a62068144dd0c46043baaa10fd9"
+                },
+                "lcsd000b21a_e.shx": {
+                    "size_bytes": 41388,
+                    "sha256": "bbb615333466bc498d8553de76fed04a144890c57d8c8e4bd69a21ed4ae2c6c1"
+                },
+                "lcsd000b21a_e.xml": {
+                    "size_bytes": 48339,
+                    "sha256": "349cd8abc696458a0e88acadded70630e9e609813244a82987167a1f35e524c0"
+                }
+            }
+        }
+    },
+    "data_quality_findings": [
+        {
+            "dataset": "CT",
+            "finding": "invalid_nonempty_geometry_count",
+            "observed_count": 5,
+            "classification": "DATA_QUALITY_REVIEW",
+            "recommended_action": "Review during Census geography validation."
+        },
+        {
+            "dataset": "CSD",
+            "finding": "invalid_nonempty_geometry_count",
+            "observed_count": 54,
+            "classification": "DATA_QUALITY_REVIEW",
+            "recommended_action": "Review during Census geography validation."
+        }
+    ],
+    "validation_checks": [
+        {
+            "check_id": "GEO-23-A",
+            "description": "ESRI Shapefile driver availability",
+            "observed": {
+                "driver": "ESRI Shapefile",
+                "available": true
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-23-B",
+            "description": "ESRI Shapefile reading capability",
+            "observed": {
+                "capabilities": "raw",
+                "read_supported": true,
+                "write_supported": true
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-24-CT-A",
+            "description": "Required Shapefile components available",
+            "observed": {
+                ".shp": true,
+                ".shx": true,
+                ".dbf": true,
+                ".prj": true
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-24-CT-B",
+            "description": "Shapefile metadata inspection",
+            "observed": {
+                "driver": "ESRI Shapefile",
+                "feature_count": 6247,
+                "attribute_count": 5
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-24-CT-C",
+            "description": "Required attributes and source schema preserved",
+            "observed": {
+                "required_identifier": "CTUID",
+                "identifier_available": true,
+                "metadata_attributes": [
+                    "CTUID",
+                    "DGUID",
+                    "CTNAME",
+                    "LANDAREA",
+                    "PRUID"
+                ],
+                "loaded_attributes": [
+                    "CTUID",
+                    "DGUID",
+                    "CTNAME",
+                    "LANDAREA",
+                    "PRUID"
+                ]
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-24-CT-D",
+            "description": "Source CRS identified and preserved",
+            "observed": {
+                "metadata_crs": "EPSG:3347",
+                "loaded_crs": "EPSG:3347",
+                "epsg": 3347,
+                "projected": true
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-24-CT-E",
+            "description": "Polygon geometry reading capability",
+            "observed": {
+                "feature_count": 6247,
+                "missing_geometry_count": 0,
+                "empty_geometry_count": 0,
+                "valid_nonempty_geometry_count": 6242,
+                "invalid_nonempty_geometry_count": 5,
+                "geometry_types": {
+                    "Polygon": 5930,
+                    "MultiPolygon": 317
+                }
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-24-CT-F",
+            "description": "Metadata and loaded feature counts reconcile",
+            "observed": {
+                "metadata_feature_count": 6247,
+                "loaded_feature_count": 6247
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-24-CT-G",
+            "description": "Explicit and automatic backend consistency",
+            "observed": {
+                "explicit_engine": "pyogrio",
+                "configured_automatic_engine": null,
+                "explicit_feature_count": 6247,
+                "automatic_feature_count": 6247,
+                "comparison_error": null
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-24-CT-H",
+            "description": "Geographic identifier values preserved",
+            "observed": {
+                "identifier": "CTUID",
+                "dtype": "object",
+                "null_count": 0,
+                "duplicate_count": 0,
+                "unique_nonnull_count": 6247,
+                "all_nonnull_values_are_strings": true,
+                "sample_identifiers": [
+                    "5370001.08",
+                    "0010002.00",
+                    "5370001.09",
+                    "5370120.02",
+                    "0010006.00"
+                ],
+                "identifiers_preserved": true
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-24-CT-I",
+            "description": "Source component checksum preservation",
+            "observed": {
+                "components_before": 5,
+                "components_after": 5,
+                "checksums_unchanged": true
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-24-CSD-A",
+            "description": "Required Shapefile components available",
+            "observed": {
+                ".shp": true,
+                ".shx": true,
+                ".dbf": true,
+                ".prj": true
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-24-CSD-B",
+            "description": "Shapefile metadata inspection",
+            "observed": {
+                "driver": "ESRI Shapefile",
+                "feature_count": 5161,
+                "attribute_count": 6
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-24-CSD-C",
+            "description": "Required attributes and source schema preserved",
+            "observed": {
+                "required_identifier": "CSDUID",
+                "identifier_available": true,
+                "metadata_attributes": [
+                    "CSDUID",
+                    "DGUID",
+                    "CSDNAME",
+                    "CSDTYPE",
+                    "LANDAREA",
+                    "PRUID"
+                ],
+                "loaded_attributes": [
+                    "CSDUID",
+                    "DGUID",
+                    "CSDNAME",
+                    "CSDTYPE",
+                    "LANDAREA",
+                    "PRUID"
+                ]
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-24-CSD-D",
+            "description": "Source CRS identified and preserved",
+            "observed": {
+                "metadata_crs": "EPSG:3347",
+                "loaded_crs": "EPSG:3347",
+                "epsg": 3347,
+                "projected": true
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-24-CSD-E",
+            "description": "Polygon geometry reading capability",
+            "observed": {
+                "feature_count": 5161,
+                "missing_geometry_count": 0,
+                "empty_geometry_count": 0,
+                "valid_nonempty_geometry_count": 5107,
+                "invalid_nonempty_geometry_count": 54,
+                "geometry_types": {
+                    "Polygon": 4078,
+                    "MultiPolygon": 1083
+                }
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-24-CSD-F",
+            "description": "Metadata and loaded feature counts reconcile",
+            "observed": {
+                "metadata_feature_count": 5161,
+                "loaded_feature_count": 5161
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-24-CSD-G",
+            "description": "Explicit and automatic backend consistency",
+            "observed": {
+                "explicit_engine": "pyogrio",
+                "configured_automatic_engine": null,
+                "explicit_feature_count": 5161,
+                "automatic_feature_count": 5161,
+                "comparison_error": null
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-24-CSD-H",
+            "description": "Geographic identifier values preserved",
+            "observed": {
+                "identifier": "CSDUID",
+                "dtype": "object",
+                "null_count": 0,
+                "duplicate_count": 0,
+                "unique_nonnull_count": 5161,
+                "all_nonnull_values_are_strings": true,
+                "sample_identifiers": [
+                    "1001101",
+                    "1001105",
+                    "1001113",
+                    "1001120",
+                    "1001124"
+                ],
+                "identifiers_preserved": true
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-24-CSD-I",
+            "description": "Source component checksum preservation",
+            "observed": {
+                "components_before": 5,
+                "components_after": 5,
+                "checksums_unchanged": true
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "SUP-SHP-01",
+            "description": "Hamilton Census subdivision identifier availability",
+            "observed": {
+                "expected_csd_uid": "3525005",
+                "expected_matches": 1,
+                "observed_matches": 1
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "SUP-SHP-02",
+            "description": "Geographic identifiers retain string representations",
+            "observed": {
+                "CT": true,
+                "CSD": true
+            },
+            "status": "PASS"
+        }
+    ],
+    "formal_validation_checks": {
+        "GEO-23": {
+            "expected_subchecks": 2,
+            "executed_subchecks": 2,
+            "status": "PASS"
+        },
+        "GEO-24": {
+            "expected_subchecks": 18,
+            "executed_subchecks": 18,
+            "status": "PASS"
+        }
+    },
+    "validation_summary": {
+        "formal_checks": 2,
+        "formal_checks_passed": 2,
+        "expected_subchecks": 22,
+        "executed_subchecks": 22,
+        "passed": 22,
+        "failed": 0,
+        "missing_checks": [],
+        "unexpected_checks": [],
+        "duplicate_check_count": 0,
+        "execution_errors": [],
+        "overall_status": "PASS",
+        "data_quality_finding_count": 2,
+        "data_quality_status": "REVIEW_REQUIRED"
+    }
+}

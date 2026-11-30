@@ -1,0 +1,469 @@
+{
+    "project": "Hamilton Transit Accessibility",
+    "validation_step": "0.6.6.5",
+    "captured_at_utc": "2026-11-29T23:56:44.830938+00:00",
+    "software_versions": {
+        "geopandas": "1.2.0",
+        "numpy": "2.3.5",
+        "pyproj": "3.8.0",
+        "proj": "9.8.1"
+    },
+    "validation_configuration": {
+        "required_epsg": [
+            4326,
+            26917,
+            3347
+        ],
+        "geographic_tolerance_degrees": 1e-06,
+        "projected_tolerance_metres": 0.001,
+        "always_xy": true,
+        "proj_network_enabled": false,
+        "test_data_type": "Synthetic"
+    },
+    "crs_inventory": {
+        "4326": {
+            "name": "WGS 84",
+            "authority": [
+                "EPSG",
+                "4326"
+            ],
+            "is_geographic": true,
+            "is_projected": false,
+            "datum": "World Geodetic System 1984 ensemble",
+            "axes": [
+                {
+                    "name": "Geodetic latitude",
+                    "direction": "north",
+                    "unit": "degree",
+                    "unit_conversion_factor": 0.017453292519943295
+                },
+                {
+                    "name": "Geodetic longitude",
+                    "direction": "east",
+                    "unit": "degree",
+                    "unit_conversion_factor": 0.017453292519943295
+                }
+            ]
+        },
+        "26917": {
+            "name": "NAD83 / UTM zone 17N",
+            "authority": [
+                "EPSG",
+                "26917"
+            ],
+            "is_geographic": false,
+            "is_projected": true,
+            "datum": "North American Datum 1983",
+            "axes": [
+                {
+                    "name": "Easting",
+                    "direction": "east",
+                    "unit": "metre",
+                    "unit_conversion_factor": 1.0
+                },
+                {
+                    "name": "Northing",
+                    "direction": "north",
+                    "unit": "metre",
+                    "unit_conversion_factor": 1.0
+                }
+            ]
+        },
+        "3347": {
+            "name": "NAD83 / Statistics Canada Lambert",
+            "authority": [
+                "EPSG",
+                "3347"
+            ],
+            "is_geographic": false,
+            "is_projected": true,
+            "datum": "North American Datum 1983",
+            "axes": [
+                {
+                    "name": "Easting",
+                    "direction": "east",
+                    "unit": "metre",
+                    "unit_conversion_factor": 1.0
+                },
+                {
+                    "name": "Northing",
+                    "direction": "north",
+                    "unit": "metre",
+                    "unit_conversion_factor": 1.0
+                }
+            ]
+        }
+    },
+    "test_points": [
+        {
+            "test_id": "HAMILTON-01",
+            "longitude": -79.8711,
+            "latitude": 43.2557
+        },
+        {
+            "test_id": "HAMILTON-02",
+            "longitude": -79.95,
+            "latitude": 43.25
+        },
+        {
+            "test_id": "HAMILTON-03",
+            "longitude": -79.8,
+            "latitude": 43.2
+        }
+    ],
+    "transformation_results": [
+        {
+            "scenario": "A",
+            "source_epsg": 4326,
+            "target_epsg": 26917,
+            "operation_description": "Inverse of NAD83 to WGS 84 (1) + UTM zone 17N (with axis order normalized for visualization)",
+            "reported_operation_accuracy_m": 4.0,
+            "original_coordinates": [
+                [
+                    -79.8711,
+                    43.2557
+                ],
+                [
+                    -79.95,
+                    43.25
+                ],
+                [
+                    -79.8,
+                    43.2
+                ]
+            ],
+            "transformed_coordinates": [
+                [
+                    591632.672737855,
+                    4789829.118369298
+                ],
+                [
+                    585236.2727345589,
+                    4789112.650899871
+                ],
+                [
+                    597492.6465974327,
+                    4783723.780348697
+                ]
+            ],
+            "recovered_coordinates": [
+                [
+                    -79.8711,
+                    43.25569999999999
+                ],
+                [
+                    -79.95,
+                    43.24999999999999
+                ],
+                [
+                    -79.8,
+                    43.199999999999996
+                ]
+            ],
+            "max_api_difference_m": 0.0,
+            "max_roundtrip_x_error": 0.0,
+            "max_roundtrip_y_error": 7.105427357601002e-15,
+            "roundtrip_error_unit": "degree",
+            "roundtrip_tolerance": 1e-06,
+            "forward_status": "PASS",
+            "inverse_status": "PASS"
+        },
+        {
+            "scenario": "B",
+            "source_epsg": 4326,
+            "target_epsg": 3347,
+            "operation_description": "Inverse of NAD83 to WGS 84 (1) + Statistics Canada Lambert (with axis order normalized for visualization)",
+            "reported_operation_accuracy_m": 4.0,
+            "original_coordinates": [
+                [
+                    -79.8711,
+                    43.2557
+                ],
+                [
+                    -79.95,
+                    43.25
+                ],
+                [
+                    -79.8,
+                    43.2
+                ]
+            ],
+            "transformed_coordinates": [
+                [
+                    7193737.997403644,
+                    876515.5707837185
+                ],
+                [
+                    7187399.716276881,
+                    874648.3688025582
+                ],
+                [
+                    7200755.192257686,
+                    871392.0065596988
+                ]
+            ],
+            "recovered_coordinates": [
+                [
+                    -79.8711,
+                    43.255700000000004
+                ],
+                [
+                    -79.95,
+                    43.25000000000001
+                ],
+                [
+                    -79.8,
+                    43.200000000000024
+                ]
+            ],
+            "max_api_difference_m": 0.0,
+            "max_roundtrip_x_error": 0.0,
+            "max_roundtrip_y_error": 2.1316282072803006e-14,
+            "roundtrip_error_unit": "degree",
+            "roundtrip_tolerance": 1e-06,
+            "forward_status": "PASS",
+            "inverse_status": "PASS"
+        },
+        {
+            "scenario": "C",
+            "source_epsg": 26917,
+            "target_epsg": 3347,
+            "operation_description": "Inverse of UTM zone 17N + Statistics Canada Lambert",
+            "reported_operation_accuracy_m": 0.0,
+            "original_coordinates": [
+                [
+                    591632.672737855,
+                    4789829.118369298
+                ],
+                [
+                    585236.2727345589,
+                    4789112.650899871
+                ],
+                [
+                    597492.6465974327,
+                    4783723.780348697
+                ]
+            ],
+            "transformed_coordinates": [
+                [
+                    7193737.997403645,
+                    876515.5707837171
+                ],
+                [
+                    7187399.716276882,
+                    874648.3688025568
+                ],
+                [
+                    7200755.192257686,
+                    871392.0065596988
+                ]
+            ],
+            "recovered_coordinates": [
+                [
+                    591632.672737855,
+                    4789829.118369297
+                ],
+                [
+                    585236.2727345589,
+                    4789112.650899869
+                ],
+                [
+                    597492.6465974326,
+                    4783723.7803487
+                ]
+            ],
+            "max_api_difference_m": 0.0,
+            "max_roundtrip_x_error": 1.1641532182693481e-10,
+            "max_roundtrip_y_error": 2.7939677238464355e-09,
+            "roundtrip_error_unit": "metre",
+            "roundtrip_tolerance": 0.001,
+            "forward_status": "PASS",
+            "inverse_status": "PASS"
+        }
+    ],
+    "validation_checks": [
+        {
+            "check_id": "GEO-10-A",
+            "description": "All required EPSG definitions identified",
+            "observed": {
+                "4326": 4326,
+                "26917": 26917,
+                "3347": 3347
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-10-B",
+            "description": "Geographic and projected CRS types correct",
+            "observed": {
+                "4326": {
+                    "geographic": true,
+                    "projected": false
+                },
+                "26917": {
+                    "geographic": false,
+                    "projected": true
+                },
+                "3347": {
+                    "geographic": false,
+                    "projected": true
+                }
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-11-A",
+            "description": "EPSG:26917 projected units are metres",
+            "observed": {
+                "axis_units": [
+                    "metre",
+                    "metre"
+                ],
+                "conversion_factors": [
+                    1.0,
+                    1.0
+                ]
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-11-B",
+            "description": "EPSG:3347 projected units are metres",
+            "observed": {
+                "axis_units": [
+                    "metre",
+                    "metre"
+                ],
+                "conversion_factors": [
+                    1.0,
+                    1.0
+                ]
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-12-A",
+            "description": "Forward transformation EPSG:4326 to EPSG:26917",
+            "observed": {
+                "feature_count": 3,
+                "target_crs": "EPSG:26917",
+                "finite_coordinates": true,
+                "max_geopandas_pyproj_difference_m": 0.0,
+                "identifiers_preserved": true
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-13-A",
+            "description": "Round-trip transformation EPSG:4326 via EPSG:26917",
+            "observed": {
+                "max_x_error": 0.0,
+                "max_y_error": 7.105427357601002e-15,
+                "tolerance": 1e-06,
+                "error_unit": "degree"
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-12-B",
+            "description": "Forward transformation EPSG:4326 to EPSG:3347",
+            "observed": {
+                "feature_count": 3,
+                "target_crs": "EPSG:3347",
+                "finite_coordinates": true,
+                "max_geopandas_pyproj_difference_m": 0.0,
+                "identifiers_preserved": true
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-13-B",
+            "description": "Round-trip transformation EPSG:4326 via EPSG:3347",
+            "observed": {
+                "max_x_error": 0.0,
+                "max_y_error": 2.1316282072803006e-14,
+                "tolerance": 1e-06,
+                "error_unit": "degree"
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-12-C",
+            "description": "Forward transformation EPSG:26917 to EPSG:3347",
+            "observed": {
+                "feature_count": 3,
+                "target_crs": "EPSG:3347",
+                "finite_coordinates": true,
+                "max_geopandas_pyproj_difference_m": 0.0,
+                "identifiers_preserved": true
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "GEO-13-C",
+            "description": "Round-trip transformation EPSG:26917 via EPSG:3347",
+            "observed": {
+                "max_x_error": 1.1641532182693481e-10,
+                "max_y_error": 2.7939677238464355e-09,
+                "tolerance": 0.001,
+                "error_unit": "metre"
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "SUP-CRS-01",
+            "description": "Hamilton UTM coordinates within plausible bounds",
+            "observed": {
+                "minimum_easting": 585236.2727345589,
+                "maximum_easting": 597492.6465974327,
+                "minimum_northing": 4783723.780348697,
+                "maximum_northing": 4789829.118369298
+            },
+            "status": "PASS"
+        },
+        {
+            "check_id": "SUP-CRS-02",
+            "description": "Original geographical coordinates preserved",
+            "observed": true,
+            "status": "PASS"
+        },
+        {
+            "check_id": "SUP-CRS-03",
+            "description": "PROJ network configuration unchanged",
+            "observed": {
+                "before": false,
+                "after": false
+            },
+            "status": "PASS"
+        }
+    ],
+    "formal_validation_checks": {
+        "GEO-10": {
+            "subcheck_count": 2,
+            "status": "PASS"
+        },
+        "GEO-11": {
+            "subcheck_count": 2,
+            "status": "PASS"
+        },
+        "GEO-12": {
+            "subcheck_count": 3,
+            "status": "PASS"
+        },
+        "GEO-13": {
+            "subcheck_count": 3,
+            "status": "PASS"
+        }
+    },
+    "validation_summary": {
+        "formal_checks": 4,
+        "formal_checks_passed": 4,
+        "expected_subchecks": 13,
+        "executed_subchecks": 13,
+        "passed": 13,
+        "failed": 0,
+        "missing_checks": [],
+        "unexpected_checks": [],
+        "overall_status": "PASS"
+    }
+}

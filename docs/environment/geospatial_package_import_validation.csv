@@ -1,0 +1,8 @@
+distribution,import_name,category,expected_version,installed_version,imported_version,import_status,version_status,overall_status,error_message
+geopandas,geopandas,Primary geospatial,1.2.0,1.2.0,1.2.0,PASS,PASS,PASS,
+shapely,shapely,Primary geospatial,2.2.0,2.2.0,2.2.0,PASS,PASS,PASS,
+pyproj,pyproj,Primary geospatial,3.8.0,3.8.0,3.8.0,PASS,PASS,PASS,
+pyogrio,pyogrio,Primary geospatial,0.13.0,0.13.0,0.13.0,PASS,PASS,PASS,
+pandas,pandas,Supporting dependency,2.3.3,2.3.3,2.3.3,PASS,PASS,PASS,
+numpy,numpy,Supporting dependency,2.3.5,2.3.5,2.3.5,PASS,PASS,PASS,
+pyarrow,pyarrow,Supporting dependency,26.0.1,26.0.1,26.0.1,PASS,PASS,PASS,

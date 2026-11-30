@@ -1,0 +1,6 @@
+validation_check,observed,expected,status
+Active notebook count,13,13,PASS
+Missing notebook numbers,0,0,PASS
+Unexpected notebook numbers,0,0,PASS
+Duplicate notebook numbers,0,0,PASS
+Unclassified notebooks,0,0,PASS

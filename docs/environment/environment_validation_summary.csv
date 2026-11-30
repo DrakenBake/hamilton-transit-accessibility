@@ -1,0 +1,24 @@
+validation_id,environment_component,validation_activity,expected_result,observed_result,status,evidence_file,limitation,disposition
+ENV-01,Python environment,Terminal and notebook interpreter consistency,Same virtual environment,Previously verified,PASS,system_environment.json,Historical terminal observation,COMPLETED
+ENV-02,System specifications,Software environment documentation,Recorded specifications,Consolidated,PASS,system_environment.json,Historical transcription; not a live recapture,COMPLETED
+ENV-03,Hardware specifications,Computational environment documentation,Recorded specifications,Consolidated,PASS,hardware_specifications.json,Not independently verified for historical experiments,COMPLETED
+ENV-04,Package inventory,Installed distribution count,146,146,PASS,installed_packages.csv,,COMPLETED
+ENV-05,Package consistency,pip dependency consistency,No broken requirements,No broken requirements found.,PASS,pip_check_report.txt,Previously recorded pip check,COMPLETED
+ENV-06,Notebook inventory,Active notebook scope and audit reconciliation,14 inventoried; 13 active; 1 excluded; 13 audited; 12/12 scope checks passed,14 inventoried; 13 active; 1 excluded; 13 audited; 12/12 scope checks passed,PASS,notebook_inventory.csv; notebook_dependency_validation.csv,Historical supplementary notebook retained in inventory but excluded from analytical scope,COMPLETED
+ENV-07,Notebook inventory,Notebook inventory validation,5/5,5/5,PASS,notebook_inventory_validation.csv,,COMPLETED
+ENV-08,Notebook dependency audit,Code cell parsing,687/687,687/687,PASS,notebook_dependency_validation.csv,Static parsing is not notebook execution,COMPLETED
+ENV-09,Notebook dependency audit,Import occurrence accounting,329,329,PASS,notebook_dependency_validation.csv,,COMPLETED
+ENV-10,Notebook dependency audit,Direct third-party distributions,14,14,PASS,notebook_dependency_summary.csv,,COMPLETED
+ENV-11,Notebook dependency audit,Recorded dependency audit issues,0,0,PASS,notebook_dependency_audit_issues.csv,,COMPLETED
+ENV-12,Runtime dependency review,Runtime candidates retained,36,36,PASS,notebook_runtime_dependencies.csv,Candidates are not necessarily required packages,COMPLETED
+ENV-13,Geospatial validation,Formal geospatial requirements,32/32,32/32,PASS,geospatial_environment_summary.json,,COMPLETED
+ENV-14,Geospatial validation,Documentation reconciliation,10/10,10/10,PASS,geospatial_environment_summary.json,,COMPLETED
+ENV-15,Geospatial readiness,Readiness verification,15/15,15/15,PASS,geospatial_readiness_approval.json,,COMPLETED
+ENV-16,Geospatial readiness,Environment approval,APPROVED,APPROVED,PASS,geospatial_readiness_approval.json,Approval does not certify analytical correctness,COMPLETED
+ENV-17,Dependency classification,Classification validation,13/13,13/13,PASS,dependency_classification_summary.json,,COMPLETED
+ENV-18,Dependency classification,Classification register completeness,155,155,PASS,dependency_classification.csv,,COMPLETED
+ENV-19,Dependency classification,Independent classification readback,8/8,8/8,PASS,environment_notes.md,Historical terminal result from Step 0.6.7.6,COMPLETED
+ENV-20,Source data quality,Outstanding source geometry findings,Retain two findings for investigation,2 findings,REVIEW_REQUIRED,geospatial_readiness_approval.json,Source quality is separate from software readiness,DEFERRED_WORK_PACKAGE_1
+ENV-21,Reproducibility,Minimum environment installation,Successful clean installation,Not tested,NOT_TESTED,environment_notes.md,Explicit dependency candidates are provisional,DEFERRED_FINAL_VERIFICATION
+ENV-22,Reproducibility,Complete analytical pipeline execution,Successful end-to-end execution,Not yet verified,NOT_TESTED,environment_notes.md,Static and functional tests are insufficient,DEFERRED_FINAL_VERIFICATION
+ENV-23,Computational efficiency,Final model efficiency reassessment,Controlled timing and resource measurements,Pending reassessment,NOT_TESTED,hardware_specifications.json,Hardware documentation is not performance evidence,DEFERRED_WORK_PACKAGE_5

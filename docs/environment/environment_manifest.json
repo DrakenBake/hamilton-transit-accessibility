@@ -1,0 +1,195 @@
+{
+    "project": "Hamilton Transit Accessibility",
+    "validation_step": "0.6.8.6",
+    "generated_at_utc": "2026-11-30T01:57:59.483996+00:00",
+    "environment_baseline_date_local": "2026-11-29",
+    "source_document_count": 23,
+    "consolidated_document_count": 4,
+    "manifest_file_count": 27,
+    "manifest_self_checksum_included": false,
+    "checksum_algorithm": "SHA-256",
+    "files": [
+        {
+            "path": "docs/environment/dependency_classification.csv",
+            "category": "dependency_classification",
+            "size_bytes": 26461,
+            "sha256": "bf1cdab0644cbf5f35403c2c14f37e94eb7ebd4b7816df6fd258f5a8fc55b41e"
+        },
+        {
+            "path": "docs/environment/dependency_classification_summary.json",
+            "category": "dependency_classification",
+            "size_bytes": 4348,
+            "sha256": "aaf2bf23019166fbad08a3f38cfd4c1af154d4c570778942a3f1b22d689952e7"
+        },
+        {
+            "path": "docs/environment/environment_notes.md",
+            "category": "consolidated_documentation",
+            "size_bytes": 4674,
+            "sha256": "804aec3c3de4f4e77c9aab0c47cda9a1a683562981c20334e3be7f36ccc0bc99"
+        },
+        {
+            "path": "docs/environment/environment_snapshot.txt",
+            "category": "package_inventory",
+            "size_bytes": 2809,
+            "sha256": "fe4b0f3ef017c8e70caee6cf20c61c31bdc3937fb48105c8aebe0070eedc44ee"
+        },
+        {
+            "path": "docs/environment/environment_validation_summary.csv",
+            "category": "consolidated_documentation",
+            "size_bytes": 4021,
+            "sha256": "795c54059bd176d5d938bb42b42e206af5bbad47409e40962067705f76b629f7"
+        },
+        {
+            "path": "docs/environment/geospatial_crs_validation.json",
+            "category": "geospatial_validation",
+            "size_bytes": 14230,
+            "sha256": "95998d3ad4451cecd5b3e358c0b441a94aab8216c66b4ffd8080f836bfb757d7"
+        },
+        {
+            "path": "docs/environment/geospatial_dependency_validation.csv",
+            "category": "geospatial_validation",
+            "size_bytes": 3699,
+            "sha256": "c7751d35159c520981092fba18ab014de467f7371f5b2592910768a9f5bf7910"
+        },
+        {
+            "path": "docs/environment/geospatial_environment_summary.json",
+            "category": "geospatial_validation",
+            "size_bytes": 27563,
+            "sha256": "fa7c2aa1872572d05a532da75f5e5ce1f28ffeab355cc062d3b8a57266f7c123"
+        },
+        {
+            "path": "docs/environment/geospatial_geometry_validation.json",
+            "category": "geospatial_validation",
+            "size_bytes": 13657,
+            "sha256": "3ac34dcda59101ab8898806b0d53b6d2976cfa5b2b24338f14f0420144106901"
+        },
+        {
+            "path": "docs/environment/geospatial_geopackage_validation.json",
+            "category": "geospatial_validation",
+            "size_bytes": 39922,
+            "sha256": "fb97c8942c204f2a60ca8b69dfa6ec2930b0637c3189ace1e0ef39ee001a51d6"
+        },
+        {
+            "path": "docs/environment/geospatial_io_backend_validation.json",
+            "category": "geospatial_validation",
+            "size_bytes": 4441,
+            "sha256": "72c84f2028bb4e1cfa58c5a4eb26176efd40e4216fe287689efa01d9b34a505d"
+        },
+        {
+            "path": "docs/environment/geospatial_library_versions.json",
+            "category": "geospatial_validation",
+            "size_bytes": 2598,
+            "sha256": "4bc3bfbc6ed59da3c01a5a29131b5f45e845f89fa6983fe2e46f0b4ad6463353"
+        },
+        {
+            "path": "docs/environment/geospatial_package_import_validation.csv",
+            "category": "geospatial_validation",
+            "size_bytes": 638,
+            "sha256": "7864eb4732a34b34cc5ded561a93c608e655c7ecce3610fb76b0a019b153cc46"
+        },
+        {
+            "path": "docs/environment/geospatial_readiness_approval.json",
+            "category": "geospatial_validation",
+            "size_bytes": 2953,
+            "sha256": "4c1ab30498359d73ee1d57b12e8481229a13bb48b7a1a80e810482e372520627"
+        },
+        {
+            "path": "docs/environment/geospatial_shapefile_validation.json",
+            "category": "geospatial_validation",
+            "size_bytes": 20728,
+            "sha256": "2a0dd35bdb6b9a691ab601da1a7bd4acc94e80db10f5c656f8222557ed2d25cc"
+        },
+        {
+            "path": "docs/environment/hardware_specifications.json",
+            "category": "consolidated_documentation",
+            "size_bytes": 2389,
+            "sha256": "ac2aa84c7ebfe0b315fa71da294160d6013b6fd956c1b05f99fc87690f339004"
+        },
+        {
+            "path": "docs/environment/installed_packages.csv",
+            "category": "package_inventory",
+            "size_bytes": 2530,
+            "sha256": "cd31dda3c2489671d43f4e36e07005b08b9437380eb81aacf03a2e51656f7add"
+        },
+        {
+            "path": "docs/environment/installed_packages_raw.txt",
+            "category": "package_inventory",
+            "size_bytes": 2809,
+            "sha256": "fe8dc92713d88528a20ee158400b72b1b84290037954c03b8e7bde6db0c1bc52"
+        },
+        {
+            "path": "docs/environment/notebook_dependency_audit_issues.csv",
+            "category": "notebook_dependency_audit",
+            "size_bytes": 58,
+            "sha256": "d43afbd01174ae1f39489f53e486b82fff7ba5956d5706e44e4a192d00e56fd3"
+        },
+        {
+            "path": "docs/environment/notebook_dependency_inventory.csv",
+            "category": "notebook_dependency_audit",
+            "size_bytes": 44864,
+            "sha256": "442ee086cc94e24d901d8d8f83c6370632a8551a01b37e048f684c2997a2909c"
+        },
+        {
+            "path": "docs/environment/notebook_dependency_summary.csv",
+            "category": "notebook_dependency_audit",
+            "size_bytes": 2946,
+            "sha256": "eab419351ea8ea953d7084c1403e9be371e4d8b8f432e5f0fdd02d568f671011"
+        },
+        {
+            "path": "docs/environment/notebook_dependency_validation.csv",
+            "category": "notebook_dependency_audit",
+            "size_bytes": 924,
+            "sha256": "6e84a01ed26418f3481eb108f90a87467e9b7598f5538aecddab72af5562e33e"
+        },
+        {
+            "path": "docs/environment/notebook_inventory.csv",
+            "category": "notebook_inventory",
+            "size_bytes": 3270,
+            "sha256": "337681730bc9af13f580c07ee37ac6109542c3ae39730470a507f20c2e0d2363"
+        },
+        {
+            "path": "docs/environment/notebook_inventory_validation.csv",
+            "category": "notebook_inventory",
+            "size_bytes": 214,
+            "sha256": "df0501b4870607e4a0ee8804734686daae6bd3dcf0b9e49f5f84a910ea9a36c5"
+        },
+        {
+            "path": "docs/environment/notebook_runtime_dependencies.csv",
+            "category": "notebook_dependency_audit",
+            "size_bytes": 5340,
+            "sha256": "47f5562ce868e09ab3494fb8ee1ec42dea164d855a0750360cd7eedadefd9b0b"
+        },
+        {
+            "path": "docs/environment/pip_check_report.txt",
+            "category": "package_inventory",
+            "size_bytes": 31,
+            "sha256": "672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf"
+        },
+        {
+            "path": "docs/environment/system_environment.json",
+            "category": "consolidated_documentation",
+            "size_bytes": 13551,
+            "sha256": "49120bc27e5b21334cfabf127ace81b7dfaee0116ba6fe603ca4203717c50ae7"
+        }
+    ],
+    "generation_script": {
+        "path": "scripts/capture_environment.py",
+        "size_bytes": 40469,
+        "sha256": "ae3037d42852dfd3554f2c18d9fce06b19786f2337d0a5427ab4495500d7a86c"
+    },
+    "validation_register": {
+        "record_count": 23,
+        "status_counts": {
+            "PASS": 19,
+            "REVIEW_REQUIRED": 1,
+            "NOT_TESTED": 3
+        },
+        "unexpected_failures": []
+    },
+    "source_documents_unchanged": true,
+    "geospatial_readiness": "APPROVED",
+    "source_data_quality_status": "REVIEW_REQUIRED",
+    "full_pipeline_reproducibility_verified": false,
+    "documentation_generation_status": "COMPLETED",
+    "independent_documentation_validation_status": "PENDING_STEP_0.6.9"
+}

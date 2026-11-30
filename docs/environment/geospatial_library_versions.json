@@ -1,0 +1,94 @@
+{
+    "project": "Hamilton Transit Accessibility",
+    "validation_step": "0.6.6.3",
+    "captured_at_utc": "2026-11-29T23:40:11.292377+00:00",
+    "python_version": "3.13.17",
+    "python_interfaces": {
+        "geopandas": "1.2.0",
+        "pyogrio": "0.13.0",
+        "shapely": "2.2.0",
+        "pyproj": "3.8.0"
+    },
+    "native_libraries": {
+        "GDAL": {
+            "interface": "pyogrio",
+            "version": "3.12.4",
+            "version_tuple": [
+                3,
+                12,
+                4
+            ],
+            "linked_geos_version": [
+                3,
+                14,
+                1
+            ]
+        },
+        "GEOS": {
+            "interface": "shapely",
+            "version": "3.14.1",
+            "version_tuple": [
+                3,
+                14,
+                1
+            ],
+            "capi_version": "3.14.1-CAPI-1.20.5"
+        },
+        "PROJ": {
+            "interface": "pyproj",
+            "runtime_version": "9.8.1",
+            "compiled_version": "9.8.1"
+        }
+    },
+    "proj_configuration": {
+        "data_directory_exists": true,
+        "database_exists": true,
+        "database_metadata": {
+            "DATABASE.LAYOUT.VERSION.MAJOR": "1",
+            "DATABASE.LAYOUT.VERSION.MINOR": "6",
+            "EPSG.VERSION": "v12.029",
+            "EPSG.DATE": "2025-10-02",
+            "PROJ.VERSION": "9.8.1",
+            "PROJ_DATA.VERSION": "1.24"
+        },
+        "network_enabled": false
+    },
+    "validation_checks": {
+        "GEO-06": {
+            "description": "GDAL version identification",
+            "observed": "3.12.4",
+            "status": "PASS"
+        },
+        "GEO-07": {
+            "description": "GEOS version identification",
+            "observed": "3.14.1",
+            "status": "PASS"
+        },
+        "GEO-08": {
+            "description": "PROJ version identification",
+            "observed": "9.8.1",
+            "status": "PASS"
+        },
+        "SUP-PROJ-01": {
+            "description": "PROJ data directory availability",
+            "observed": true,
+            "status": "PASS"
+        },
+        "SUP-PROJ-02": {
+            "description": "PROJ database availability",
+            "observed": true,
+            "status": "PASS"
+        },
+        "SUP-PROJ-03": {
+            "description": "EPSG database metadata availability",
+            "observed": "v12.029",
+            "status": "PASS"
+        }
+    },
+    "validation_summary": {
+        "total_checks": 6,
+        "passed": 6,
+        "failed": 0,
+        "overall_status": "PASS"
+    }
+}

@@ -1,3 +1,4 @@
+
 # Preserve benchmark documentation byte-level integrity
 docs/analytical_benchmark_register.csv text eol=lf
 docs/analytical_benchmark_notes.md text eol=lf
@@ -5,3 +6,22 @@ docs/benchmark_reference_manifest.json text eol=lf
 
 # Maintain cross-platform Python utility compatibility
 scripts/generate_benchmark_register.py text eol=lf
+
+# Preserve environment documentation and recorded SHA-256 fingerprints
+docs/environment/** -text -filter -ident !working-tree-encoding
+
+# Preserve fingerprinted environment documentation scripts
+scripts/capture_environment.py -text -filter -ident !working-tree-encoding
+scripts/validate_environment_documentation.py -text -filter -ident !working-tree-encoding
+
+# Preserve supporting environment assessment scripts
+scripts/audit_notebook_dependencies.py -text -filter -ident !working-tree-encoding
+scripts/classify_environment_dependencies.py -text -filter -ident !working-tree-encoding
+scripts/validate_geospatial_environment.py -text -filter -ident !working-tree-encoding
+scripts/validate_notebook_inventory.py -text -filter -ident !working-tree-encoding
+
+# Maintain consistent analytical notebook line endings
+notebooks/*.ipynb text eol=lf
+
+# Maintain consistent Git configuration line endings
+.gitattributes text eol=lf

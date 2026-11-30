@@ -1,0 +1,39 @@
+check_id,category,description,expected,observed,status,evidence,notes
+DOC-01,Completeness,Baseline documentation inventory,28 expected files; no missing or unexpected files,28 files; missing=[]; unexpected=[],PASS,docs/environment/,
+DOC-02,Manifest,Manifest entry count and metadata,23 source; 4 consolidated; 27 fingerprinted,23 source; 4 consolidated; 27 entries,PASS,environment_manifest.json,
+DOC-03,Manifest,Unique manifest paths,27 unique paths,27,PASS,environment_manifest.json,
+DOC-04,Manifest,Manifest coverage,Exact expected documentation paths,Missing: 0; unexpected: 0,PASS,environment_manifest.json,
+DOC-05,Manifest,Manifest self-reference exclusion,Manifest excluded from its own fingerprints,False,PASS,environment_manifest.json,
+DOC-06,Integrity,Manifest path availability and safety,27 valid project-relative paths,27/27 valid; failures=[],PASS,environment_manifest.json,
+DOC-07,Integrity,Independent file size reconciliation,27/27,Failures: [],PASS,environment_manifest.json,
+DOC-08,Integrity,Independent SHA-256 verification,27/27,Failures: [],PASS,environment_manifest.json,
+DOC-09,Integrity,Generation script fingerprint,Exact size and SHA-256 match,True,PASS,scripts/capture_environment.py,
+DOC-10,Document structure,Strict JSON parsing,12/12 valid JSON documents,Failures: [],PASS,Environment JSON documentation,
+DOC-11,Package inventory,Installed package inventory reconciliation,146 unique installed distributions,146 records; 146 unique,PASS,installed_packages.csv; system_environment.json,
+DOC-12,Software specifications,Notebook software version reconciliation,13 recorded package versions agree,13 entries; mismatches=[],PASS,system_environment.json; installed_packages.csv,
+DOC-13,System specifications,Recorded system baseline reconciliation,8/8 historical baseline values,8/8,PASS,system_environment.json,Consistency with recorded historical values; not a new system measurement
+DOC-14,Hardware specifications,Recorded hardware baseline reconciliation,10/10 historical baseline values,10/10,PASS,hardware_specifications.json,Historical transcription; not independent hardware recapture
+DOC-15,Notebook evidence,Active and audited notebook reconciliation,14 inventoried; 13 active; 1 excluded; 13 audited,14 inventoried; 13 active; 1 excluded; 13 audited,PASS,notebook_inventory.csv; notebook_dependency_validation.csv,
+DOC-16,Notebook evidence,Notebook code and import accounting,687 parsed cells; 329 imports,687/687 cells; 329 imports,PASS,notebook_dependency_validation.csv,Static code accounting does not certify execution
+DOC-17,Notebook evidence,Dependency audit completeness,14 direct; 36 runtime candidates; 0 audit issues,14 direct; 36 runtime; 0 issues,PASS,Notebook dependency audit evidence,
+DOC-18,Dependency classification,Classification count and category reconciliation,155 records; eight expected categories,"{'INSTALLED_NOT_DIRECTLY_IDENTIFIED': 121, 'NATIVE_REQUIRED': 3, 'NOT_REQUIRED': 6, 'OPTIONAL_PROFILING': 1, 'REQUIRED_DIRECT': 12, 'REQUIRED_IMPLICIT': 1, 'SUPPORTING_CANDIDATE': 3, 'SUPPORTING_NOTEBOOK': 8}",PASS,dependency_classification.csv; dependency_classification_summary.json,
+DOC-19,Dependency classification,Explicit requirements candidates,13 core; 8 notebook; 1 profiling,"(13, 8, 1)",PASS,dependency_classification_summary.json,Candidates remain provisional until final execution
+DOC-20,Dependency classification,Original classification validation results,13/13 PASS,13/13,PASS,dependency_classification_summary.json,
+DOC-21,Geospatial validation,Formal geospatial validation requirements,GEO-01 through GEO-32; all PASS,32/32,PASS,geospatial_dependency_validation.csv,
+DOC-22,Geospatial validation,Geospatial software version reconciliation,Consolidated versions equal source evidence,10 software entries,PASS,system_environment.json; geospatial_environment_summary.json,
+DOC-23,Geospatial readiness,Readiness approval reconciliation,APPROVED; 15/15 readiness checks,APPROVED; 15/15,PASS,geospatial_readiness_approval.json,
+DOC-24,Consolidated register,Validation register identifiers,23 unique ENV identifiers,23 records; 23 unique,PASS,environment_validation_summary.csv,
+DOC-25,Consolidated register,Validation status reconciliation,"{'PASS': 19, 'REVIEW_REQUIRED': 1, 'NOT_TESTED': 3}","{'PASS': 19, 'REVIEW_REQUIRED': 1, 'NOT_TESTED': 3}",PASS,environment_validation_summary.csv; environment_manifest.json,
+DOC-26,Deferred assessments,Deferred assessment preservation,Exact four expected unresolved assessments,"{'ENV-20': ('REVIEW_REQUIRED', 'DEFERRED_WORK_PACKAGE_1'), 'ENV-21': ('NOT_TESTED', 'DEFERRED_FINAL_VERIFICATION'), 'ENV-22': ('NOT_TESTED', 'DEFERRED_FINAL_VERIFICATION'), 'ENV-23': ('NOT_TESTED', 'DEFERRED_WORK_PACKAGE_5')}",PASS,environment_validation_summary.csv,
+DOC-27,Consolidated register,Corrected ENV-06 record preserved,PASS; 12/12 scope checks,14 inventoried; 13 active; 1 excluded; 13 audited; 12/12 scope checks passed,PASS,environment_validation_summary.csv,
+DOC-28,Data quality,Outstanding source geometry findings retained,Two findings; REVIEW_REQUIRED,2 findings; REVIEW_REQUIRED,PASS,geospatial_readiness_approval.json,
+DOC-29,Provenance,Historical system and hardware provenance,Historical observations; no live recapture,System: 2026-11-29; hardware: 2026-11-29,PASS,system_environment.json; hardware_specifications.json,
+DOC-30,Provenance,Reproducibility limitations preserved,Full pipeline and historical benchmark not certified,Pipeline verified: False; historical hardware verified: False,PASS,environment_manifest.json; hardware_specifications.json,
+DOC-31,Provenance,Consolidated register evidence references,All referenced evidence files available,Failures: [],PASS,environment_validation_summary.csv,
+DOC-32,Privacy,Potential sensitive information screening,No flagged patterns,0 flagged file-pattern pairs,PASS,28 baseline documents and generation script,Pattern screening cannot guarantee absence of all personal or sensitive information
+DOC-33,Portability,Consolidated documentation absolute path screening,No machine-specific absolute paths,0 flagged documents,PASS,Four consolidated documentation files,
+DOC-34,Git readiness,Project Git repository availability,Inside Git working tree,true,PASS,Git repository,
+DOC-35,Git readiness,Environment documentation ignore rules,No intended files ignored,Ignored: []; errors: [],PASS,.gitignore and Git exclusion rules,
+DOC-36,Git readiness,Mixed or malformed line endings,No mixed or bare-CR line endings,Flagged: [],PASS,Environment documents and validation scripts,
+DOC-37,Git readiness,Git staging byte preservation,No clean-filter byte conversions,Conversions: []; errors: [],PASS,Git attributes and clean-filter behavior,Read-only preflight; actual staged blobs must be verified during Step 0.6.10
+DOC-38,Integrity,Original documentation preserved during validation,28/28 unchanged,Changed files: [],PASS,Original environment documentation,
