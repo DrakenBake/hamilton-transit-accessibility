@@ -1,202 +1,558 @@
 # Hamilton Transit Accessibility
 
-## CIND820 — Big Data Analytics Capstone | Milestone 3
+## CIND820 — Big Data Analytics Project
 
-## Study area: City of Hamilton, Ontario, Canada
+Toronto Metropolitan University
 
-**Analysis unit:** 150 census tracts (2021 geography)
+Milestone 4 — Final Results and Report
 
-### Project overview
+**Project status:** Analytical refinement and final reporting.
 
-This project examines where 2016–2021 population growth in Hamilton coincides with relatively limited scheduled public-transit accessibility. It integrates Statistics Canada census information, 2021 census tract geography, and Hamilton Street Railway (HSR) General Transit Feed Specification (GTFS) static schedule data.
+## 1. Project overview
 
-The analysis is an exploratory planning-screening exercise, not a causal study or a measurement of observed transit reliability, ridership, or individual travel needs.
+This project examines the relationship between historical
+population and dwelling growth and scheduled public transit
+accessibility across the City of Hamilton, Ontario, Canada.
 
-### Research objectives
+The study combines harmonized 2016 and 2021 census information
+with 2026 Hamilton Street Railway (HSR) static transit schedules
+and census geographic boundaries.
 
-1. Describe population growth and related housing indicators across Hamilton census tracts between 2016 and 2021.
-2. Measure the geographic distribution of scheduled transit service using validated HSR GTFS records.
-3. Identify tracts where high historical population growth overlaps with low scheduled accessibility.
-4. Test the sensitivity of those classifications to alternative thresholds and spatial assumptions.
-5. Compare a transparent rule-based screening baseline with machine-learning classifiers, while documenting target construction and leakage limitations.
+The analytical study cohort consists of 150 census tracts
+represented using 2021 census geography.
 
-### Data and reference period
+The project identifies areas where relatively high demographic
+growth coincides with comparatively limited scheduled transit
+accessibility.
 
-| Input | Role |
-| --- | --- |
-| Statistics Canada 2021 Census Profile, including 2016 comparison fields | Population, dwellings, density, and population growth |
-| GeoSuite / adjusted historical population and dwelling information | Historical comparison and reconciliation, where applicable |
-| 2021 census tract boundary files | Tract geometry and spatial integration |
-| HSR GTFS static feed | Stops, routes, trips, stop times, service calendars, and exceptions |
+## 2. Stakeholder problem and business value
 
+The intended beneficiaries are municipal urban planners,
+transportation planners and HSR service-planning stakeholders.
 
-The primary scheduled-service reference date is Tuesday, November 3, 2026. The November 2–8, 2026 week is used for temporal checks and comparisons where specified. The analyzed feed's documented coverage is June 28–December 26, 2026; actual date-specific eligibility must also be determined from calendar.txt and calendar_dates.txt.
+The stakeholder problem is identifying geographic areas that
+may warrant further assessment when prioritizing transit
+service planning and infrastructure investment.
 
-The 2016–2021 census comparison and 2026 schedule are from different periods. Their combination does not measure a historical change in transit accessibility.
+The analytical outputs provide a structured screening mechanism
+for identifying potential growth-transit accessibility gaps.
 
-### Methodology
+The project does not establish actual passenger demand,
+optimal route changes or the financial return of transit
+investment.
 
-The workflow validates and prepares GTFS and census data, reconciles geographic identifiers, spatially integrates scheduled stop service with Hamilton's 150 census tracts, and computes tract-level indicators. The primary accessibility measure is scheduled boardable departures under the project's spatial-access assumptions. Nearest-stop distance and route availability are supporting indicators, not interchangeable substitutes for boardable service.
+Technical model performance is evaluated separately from
+stakeholder decision-making value.
 
-The spatial analysis uses a 400 m Euclidean representative-point catchment as the principal specification, with 600 m and 800 m and alternative tract-wide assumptions examined in sensitivity analysis. These distances are not pedestrian-network travel distances.
+## 3. Research questions
 
-The reference Growth–Transit Gap category is defined by the intersection of high population growth (at or above the 75th percentile) and low scheduled accessibility (at or below the 25th percentile). Thresholds are relative to the Hamilton study sample and are not external service standards.
+1. Which census tracts within the City of Hamilton experienced
+   the greatest population and dwelling growth between 2016
+   and 2021?
 
-The machine-learning evaluation compares a majority-class dummy classifier, logistic regression, and random forest on a held-out set, supplemented by cross-validation and geographic robustness checks. The prediction target is derived from the screening rule; high model accuracy indicates replication of that rule, not independently validated prediction of transit need.
+2. How does scheduled HSR transit accessibility vary across
+   Hamilton census tracts in relation to population density
+   and historical population and dwelling growth?
 
-### Selected Milestone 3 findings
+3. Which Hamilton census tracts have relatively high
+   population or dwelling growth but comparatively low
+   scheduled HSR accessibility, and how robust are these
+   classifications to alternative analytical assumptions?
 
-- 150 census tracts are included in the validated integrated analysis.
-- 11 tracts (7.33%) meet the reference Growth–Transit Gap definition.
-- 10 of the 11 reference gap tracts remain classified as gaps across all examined threshold-sensitivity scenarios.
-- The held-out evaluation covers 38 tracts. Logistic regression achieves approximately 0.971 balanced accuracy and 0.750 F1-score on the rule-derived target; this is not a claim of predictive validity for real-world unmet demand.
-- The technical analysis includes 14 numbered figures, with explanatory notes and saved notebook outputs.
-See the technical notebook and Milestone 3 report for full tables, checks, assumptions, caveats, and model comparisons.
+Each research question will be addressed using quantitative
+results, supporting tables, figures and interpretation.
 
-### Project stages and notebook execution order
+## 4. Data sources
 
-The analysis is organized into 13 numbered notebooks followed by a consolidated Milestone 3 technical analysis. The filenames below are descriptive, stable stems; local working copies may have version suffixes such as (2) or (7).
-
-| Order | Notebook | Purpose / principal deliverable |
+| Dataset | Provider | Analytical role |
 | --- | --- | --- |
-| 01 | `01_data_exploration` | Inspect and profile the raw GTFS static tables and source structure. |
-| 02 | `02_gtfs_data_validation` | Audit identifiers, relationships, geographic coordinates, and service-date eligibility. |
-| 03 | `03_gtfs_exploratory_analysis` | Describe route, stop, trip, and service patterns; compare selected summer/fall schedules. |
-| 04 | `04_gtfs_cleaning_transformation` | Record cleaning decisions, reconcile service calendars and exceptions, and export validated GTFS tables. |
-| 05 | `05_gtfs_spatial_accessibility` | Produce Tuesday stop-level service statistics and tract-level spatial accessibility indicators. |
-| 06 | `06_census_profiling` | Profile the census sources, data types, missingness, and quality limitations. |
-| 07 | `07_census_geography_validation` | Validate Hamilton census tract selection and geographic identifiers. |
-| 08 | `08_census_data_exploration` | Summarize census population, dwelling, density, and related variables. |
-| 09 | `09_population_growth_analysis` | Reconcile 2016/2021 population comparisons and analyze growth. |
-| 10 | `10_census_spatial_mapping` | Join census measures to 2021 tract boundaries and map growth patterns. |
-| 11 | `11_census_transit_integration` | Integrate census and transit accessibility evidence into a 150-tract analytical dataset. |
-| 12 | `12_baseline_model_development_evaluation` | Apply Growth–Transit Gap rules and evaluate threshold and spatial sensitivity. |
-| 13 | `13_machine_learning_model` | Train and evaluate dummy, logistic regression, and random forest classifiers; audit model features and geographic robustness. |
-| Final | `Milestone_3_Technical_Analysis.ipynb` (or final committed name) | Consolidate validated evidence, evaluation results, and 14 captioned figures for Milestone 3. |
+| 2021 Census Profile | Statistics Canada | Census characteristics |
+| GeoSuite adjusted historical counts | Statistics Canada | Harmonized growth calculations |
+| 2021 census tract boundaries | Statistics Canada | Spatial analysis |
+| 2021 census subdivision boundaries | Statistics Canada | Geographic validation |
+| HSR GTFS static feed | City of Hamilton / HSR | Scheduled transit accessibility |
+| Combined census dataset | Provenance under review | Supporting historical analysis |
+| Supplementary municipal datasets | City of Hamilton | Supporting context |
 
+The complete dataset inventory, local paths, provenance,
+licensing considerations and outstanding documentation
+requirements are provided in:
 
-**Execution dependency:** Some GTFS and census stages are parallel source-preparation branches. For a straightforward full reproduction, run the numbered notebooks in the order above. The final technical notebook reads previously exported evidence; it does not replace raw-source processing.
+[Dataset source registry](docs/dataset_sources.md)
 
-### Repository and folder structure
+The archived GTFS feed covers June 28 to December 26, 2026.
 
+The primary service date is Tuesday, November 3, 2026.
+Tuesday, July 7, 2026 is retained as a supplementary
+temporal sensitivity date.
+
+Source data should remain unchanged. Derived data are
+generated through the analytical notebooks.
+
+The archived GTFS feed should not be redistributed until
+the applicable feed-specific licensing terms are confirmed.
+
+## 5. Analytical methodology
+
+### 5.1 Census processing
+
+Census records are profiled, geographically validated and
+harmonized to the 2021 census tract geography.
+
+GeoSuite adjusted historical population and dwelling counts
+support comparable 2016-2021 growth calculations.
+
+The census workflow examines population growth, dwelling
+growth, population density, geographic consistency and
+consequential data-quality issues.
+
+### 5.2 GTFS processing
+
+The GTFS workflow includes:
+
+- Source profiling and referential integrity validation.
+- Service calendar and calendar exception reconciliation.
+- Date-specific active trip selection.
+- Scheduled stop-event processing.
+- Identification of boardable scheduled departures.
+- Stop-level and tract-level accessibility aggregation.
+
+Unresolved service dates are not assigned without evidence.
+
+### 5.3 Spatial accessibility
+
+The primary accessibility indicator is:
+
+`accessible_boardable_departures`
+
+This indicator represents scheduled boarding opportunities
+associated with eligible transit stops within 400 metres
+of a census tract representative point.
+
+The primary distance method is Euclidean proximity rather
+than pedestrian-network distance.
+
+Additional indicators include:
+
+- Accessible boardable route count.
+- Accessible boarding stop count.
+- Nearest stop distance.
+- Stop coverage percentage.
+- Service coverage percentage.
+
+The workflow uses Python geospatial libraries, including
+GeoPandas, Shapely, PyProj and Pyogrio.
+
+The primary distance-analysis coordinate reference system
+is EPSG:26917.
+
+The accessibility indicator is a scheduled-service
+opportunity proxy. It is not a direct measure of access
+to destinations, observed travel times or passenger demand.
+
+### 5.4 Growth-transit gap classification
+
+The descriptive screening methodology identifies census
+tracts satisfying both conditions:
+
+- Relatively high population OR dwelling growth.
+- Comparatively low scheduled transit accessibility.
+
+The initial descriptive configuration uses the 75th
+percentile for high growth and the 25th percentile for
+low accessibility.
+
+Sensitivity analysis considers alternative growth
+thresholds, accessibility thresholds, spatial distances
+and service coverage assumptions.
+
+Tied accessibility values may cause different percentile
+settings to produce identical numerical cutoffs. Such
+scenarios must not be interpreted as independent evidence
+of robustness.
+
+### 5.5 Machine learning
+
+Candidate models include:
+
+- Dummy classifier.
+- Logistic regression.
+- Random forest.
+
+The machine learning task evaluates the ability of
+selected features to reproduce an analytical screening
+classification.
+
+It is not a forecast of future transit demand.
+
+Descriptive full-cohort thresholds are distinguished from
+machine learning target thresholds.
+
+The corrected evaluation design requires target thresholds
+to be derived from training data, with fold-specific
+thresholds derived from each cross-validation training
+partition.
+
+Preprocessing, model fitting and decision-threshold
+selection must not use held-out evaluation observations.
+
+Final implementation and evaluation remain subject to
+the analytical verification work packages.
+
+## 6. Repository structure
+
+```text
 Hamilton_Trans_Access/
-├── README.md                          # Project master guide
-├── requirements.txt                   # Environment dependencies (create/verify before release)
-├── notebooks/                         # Numbered Jupyter notebooks 01–13
-│   ├── 01_data_exploration.ipynb
-│   ├── ...
-│   ├── 13_machine_learning_model.ipynb
-│   └── Milestone_3_Technical_Analysis_Figures_Captioned.ipynb
-├── outputs/                           # Generated analytical evidence
-│   ├── cleaned_gtfs/                  # Cleaned GTFS records, where exported
-│   ├── accessibility/                 # Transit accessibility outputs
-│   ├── census/                        # Census tables and maps
-│   ├── census_transit_integration/    # Integrated tract-level datasets
-│   ├── baseline_model/                # Rule classifications and sensitivity plots
-│   ├── machine_learning_model/        # Model metrics, predictions, and audits
-│   ├── validation_reports/            # GTFS and other validation evidence
-│   └── tables/                        # EDA and comparison tables
-└── [local source-data directories]    # Raw GTFS, census and boundary inputs
-The tree is a logical guide, not a claim that every listed directory or file is already tracked in Git. The actual folder paths and notebook filenames must match the committed repository. Preserve the subfolder layout of validated exports because the consolidated notebook registers some files by explicit project-relative paths. Do not commit .venv/, notebook checkpoints, backups, or redundant large exports.
+|-- config/
+|   `-- project_config.json
+|-- data/
+|   |-- census/
+|   |-- gtfs_static/
+|   `-- processed/
+|-- docs/
+|   |-- dataset_sources.md
+|   |-- environment/
+|   |-- analytical_benchmark_register.csv
+|   |-- analytical_benchmark_notes.md
+|   `-- benchmark_reference_manifest.json
+|-- notebooks/
+|-- outputs/
+|-- scripts/
+|-- src/
+|   |-- __init__.py
+|   `-- project_config.py
+|-- README.md
+`-- requirements.txt
+```
 
-### Important evidence paths
+The structure identifies the principal analytical and
+documentation directories. Some local source files and
+generated outputs may not be distributed through GitHub.
 
-These project-relative examples are based on the executed technical-analysis evidence and should be verified against the committed repository:
+Historical supplementary notebooks are not part of the
+active numbered execution pipeline.
 
-outputs/census_transit_integration/data/hamilton_census_transit_integrated.csv
-outputs/machine_learning_model/tables/heldout_model_metrics.csv
-outputs/machine_learning_model/tables/reference_target_audit.csv
-outputs/machine_learning_model/final_model_selection/final_model_comparison.csv
-outputs/machine_learning_model/final_model_selection/logistic_regression_robustness_summary.csv
-outputs/census/tables/spatial_join_validation.csv
-outputs/tables/bivariate_analysis/gtfs_spearman_correlation_results.csv
-outputs/tables/bivariate_analysis/gtfs_correlation_sensitivity_comparison.csv
-outputs/tables/seasonal_comparison/gtfs_seasonal_day_type_comparison.csv
+## 7. Analytical environment
 
-### Environment and dependencies
+The reference environment is:
 
-Python 3.13 and Jupyter in Visual Studio Code were used for development. The project uses libraries including pandas, numpy, matplotlib, scikit-learn, and geospatial tools such as geopandas and shapely in the upstream notebooks. Some notebooks may require additional profiling, mapping, and file-format packages.
+- Python 3.13.17.
+- Windows 11, 64-bit.
+- Visual Studio Code.
+- Jupyter Notebook / JupyterLab.
+- Git and Git Bash.
+- Python environment: hamilton-transit.
 
-Use the committed environment specification (requirements.txt or an equivalent environment file) as the authoritative dependency list. If no environment specification has been committed, generate and test one before claiming a fully reproducible environment.
+The documented reference environment uses an Intel
+Core i5-8250U processor and approximately 8 GB RAM.
 
-**Example Windows setup:**
+Hardware details are provided for reproducibility and
+interpretation of computational efficiency measurements.
 
-py -3.13 -m venv .venv
-.\.venv\Scripts\Activate.ps1
+Environment documentation is available in:
+
+[Environment documentation](docs/environment/)
+
+QGIS was not used in the analytical workflow.
+
+## 8. Installation and setup
+
+### 8.1 Obtain the repository
+
+```bash
+git clone https://github.com/DrakenBake/hamilton-transit-accessibility.git
+cd hamilton-transit-accessibility
+```
+
+Repository access requires authorization while the
+repository remains private.
+
+### 8.2 Create a Python environment
+
+Use Python 3.13, preferably the documented reference
+version where available.
+
+```bash
+python -m venv .venv
+```
+
+Windows Git Bash:
+
+```bash
+source .venv/Scripts/activate
+```
+
+Linux or macOS:
+
+```bash
+source .venv/bin/activate
+```
+
+### 8.3 Install dependencies
+
+```bash
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
+python -m pip check
+```
 
-The last command assumes requirements.txt exists in the repository. Select the .venv interpreter as the Jupyter kernel in VS Code.
+The requirements file contains explicitly identified
+analytical, notebook and profiling dependencies.
 
-### How to run the project
+It does not represent a complete transitive dependency
+lockfile. Installation in a clean environment has not
+yet been independently verified.
 
-#### Prerequisites
+### 8.4 Register the Jupyter kernel
 
-- Windows, macOS, or Linux with Python 3.13, Jupyter, and a suitable editor (VS Code was used for development).
-- The committed notebooks, verified dependency specification, and required source datasets or validated exported evidence.
-- Sufficient disk space for the GTFS, census, boundary files, and generated outputs.
-From a terminal opened in the project root, create and activate a virtual environment. On Windows PowerShell:
+```bash
+python -m ipykernel install --user --name hamilton-transit --display-name "Python (hamilton-transit)"
+```
 
-py -3.13 -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
+Select the registered kernel when opening the notebooks.
 
-On macOS/Linux, substitute python3.13 -m venv .venv and source .venv/bin/activate. Do not run the requirements command until requirements.txt has been created and tested. Select this environment as the Jupyter kernel in VS Code.
+### 8.5 Prepare source datasets
 
-#### Option A — Reproduce the full analytical pipeline
+Consult `docs/dataset_sources.md` and place the required
+source datasets in their documented relative locations.
 
-1. Obtain the 2021 Statistics Canada Census Profile, 2016 comparison/GeoSuite inputs, 2021 census tract boundary data, and the HSR GTFS static feed from their official sources. Document source URLs, release/feed version, and retrieval dates; respect redistribution terms.
-2. Place raw inputs in the locations expected by the numbered notebooks. Check each notebook's configuration section for exact filenames and paths; there is no verified universal raw-data folder layout.
-3. Open the project root in VS Code, select the configured Python kernel, and run notebooks 01–13 in the table above. Each notebook should run from its first cell after a kernel restart, without relying on variables from other open notebooks.
-4. Review the saved validation tables and any documented exclusions, especially GTFS calendar/date exceptions, census tract joins, and the 150-tract integrated dataset.
-5. Run the final technical analysis notebook and verify the consolidated metrics, charts, and figure notes. Save it with its executed outputs.
+The exact archived GTFS snapshot is required to reproduce
+historical schedule-based results.
 
-#### Option B — Reproduce the Milestone 3 technical analysis from validated outputs
+Downloading the current online GTFS feed may produce
+different results.
 
-This shorter workflow does not rerun upstream data cleaning or model fitting. It independently summarizes and checks the evidence that those notebooks previously exported.
-1. Ensure the validated CSVs and figure files are present in their expected outputs/ subfolders, including the integrated dataset, baseline/sensitivity evidence, and held-out model results.
-2. Open the final technical notebook in notebooks/. Confirm that PROJECT_ROOT resolves to the project root and that FILE_PATHS entries use verified, explicit project-relative paths. Do not select duplicate exports by a numeric index.
-3. Select the Python kernel, choose Restart Kernel and Run All, and inspect all assertions, tables, and graphics. Confirm that 14 figures have captions directly beneath them.
-4. Save the executed notebook with outputs. Review it alongside the milestone report, AI declaration, and video walkthrough.
-If a required file is absent, the notebook may stop with FileNotFoundError. That is an evidence-availability issue; obtain or regenerate the validated output rather than bypassing the check. A clean run of Option B does not prove that Option A is reproducible on a new machine.
+## 9. Notebook execution sequence
 
-#### Example portable project-root setup
+The following is the planned dependency-based execution
+sequence for the final analytical workflow.
 
-In a notebook inside notebooks/, this approach works when the Jupyter working directory is either the project root or notebooks/:
+Notebook numbering identifies the project organization.
+Execution order reflects dependencies between stages.
 
-from pathlib import Path
-cwd = Path.cwd().resolve()
-PROJECT_ROOT = cwd.parent if cwd.name.lower() == "notebooks" else cwd
-if not (PROJECT_ROOT / "notebooks").is_dir():
-    raise FileNotFoundError("Open Jupyter from the project root or notebooks directory")
-print("Project root:", PROJECT_ROOT)
+### Stage A — Census preparation
 
-The exact path configuration in each committed notebook remains authoritative. An absolute E:-drive path is not portable to another reviewer’s computer.
+| Order | Notebook | Purpose |
+| --- | --- | --- |
+| 1 | 06_census_profiling.ipynb | Census source profiling |
+| 2 | 07_census_geography_validation.ipynb | Geographic and historical count validation |
+| 3 | 08_census_data_exploration.ipynb | Census exploratory analysis |
+| 4 | 09_population_growth_analysis.ipynb | Population and dwelling growth |
+| 5 | 10_census_spatial_mapping.ipynb | Spatial census integration and mapping |
 
-### Validation and reproducibility safeguards
+### Stage B — GTFS preparation and accessibility
 
-The technical analysis includes checks for tract count and unique CTUID, GTFS service-date coverage, nonempty evidence exports, baseline category totals, threshold sensitivity, and independent recomputation of held-out classification metrics. Keep CTUID as a string when reading CSVs. Record which duplicate export is canonical and retain provenance for any manual exclusions or reconciliations.
+| Order | Notebook | Purpose |
+| --- | --- | --- |
+| 6 | 01_data_exploration.ipynb | Initial data profiling |
+| 7 | 02_gtfs_data_validation.ipynb | GTFS integrity validation |
+| 8 | 03_gtfs_exploratory_analysis.ipynb | Transit exploratory analysis |
+| 9 | 04_gtfs_cleaning_transformation.ipynb | GTFS cleaning and transformation |
+| 10 | 05_gtfs_spatial_accessibility.ipynb | Spatial accessibility calculations |
 
-A successful execution of the technical notebook validates its reporting calculations against existing evidence files. It does not, by itself, demonstrate that every upstream transformation can be reproduced from raw data on a new machine.
+### Stage C — Integrated analysis and evaluation
 
-### Limitations and responsible interpretation
+| Order | Notebook | Purpose |
+| --- | --- | --- |
+| 11 | 11_census_transit_integration.ipynb | Census-transit integration and gap screening |
+| 12 | 12_baseline_model_development_evaluation.ipynb | Baseline classification and sensitivity analysis |
+| 13 | 13_machine_learning_model.ipynb | Machine learning development and evaluation |
 
-- GTFS represents published scheduled service, not observed reliability, vehicle capacity, or passenger demand.
-- Census growth (2016–2021) and GTFS service (2026) are temporally mismatched.
-- Euclidean catchments and tract representative points can miss barriers, walk-network effects, and within-tract variation.
-- Relative percentile thresholds and zero-heavy service distributions affect screening categories.
-- A model trained to reproduce a rule-derived label cannot independently validate the rule or prove unmet transit need.
-- Census tract averages do not characterize every resident or establish individual-level accessibility.
+Run notebooks in the documented dependency order.
 
-### Data provenance, licensing, and privacy
+Use the correct Python kernel and restart the kernel
+before executing each notebook from beginning to end.
 
-Source data originate from Statistics Canada, City of Hamilton / Hamilton Street Railway, and associated official geographic datasets. Check the current provider-specific attribution, reuse terms, and distribution restrictions before redistributing raw files. Include source URLs and retrieval dates in the Milestone 3 report or a dedicated data-source inventory. No individual-level passenger records are required for this tract-level study.
+The final dependency sequence and execution instructions
+remain subject to end-to-end pipeline verification.
 
-### AI and coding assistance
+## 10. Shared project configuration
 
-AI-assisted support was used during development for code troubleshooting, notebook organization, explanatory Markdown, validation planning, and documentation. Analytical definitions, source provenance, numerical outputs, and conclusions must be checked against the executed code and source evidence. The formal AI-use/coding-assistance declaration accompanying the milestone submission is the authoritative disclosure.
+The shared configuration is stored in:
 
-### Submission components
+`config/project_config.json`
 
-The intended Milestone 3 package consists of the executed technical notebook, compiled milestone report, repository README, code and reproducibility instructions, appropriately shared source data or official download links, an AI/coding-assistance declaration, and the required video walkthrough. Confirm that each component is actually present in the submitted repository or learning platform; this README alone does not verify submission completeness.
+The configuration defines:
+
+- Project-relative paths.
+- Census years and geographic identifiers.
+- Primary and supplementary GTFS dates.
+- Coordinate reference systems.
+- Accessibility distances and indicators.
+- Descriptive classification settings.
+- Machine learning evaluation settings.
+
+The shared loader is:
+
+`src/project_config.py`
+
+From the project root, configuration can be loaded using:
+
+```python
+from src.project_config import (
+    load_config,
+    get_project_root,
+    get_path
+)
+
+config = load_config()
+project_root = get_project_root()
+output_path = get_path("outputs")
+```
+
+The loader resolves configured paths relative to the
+project directory.
+
+Shared configuration creation and basic validation are
+complete. Adoption across the analytical notebooks
+remains in progress.
+
+## 11. Model evaluation
+
+Model evaluation is organized around the following
+Milestone 4 dimensions.
+
+| Dimension | Evaluation focus |
+| --- | --- |
+| Effectiveness | Balanced accuracy, precision, recall, F1 and average precision |
+| Efficiency | Model fitting time, prediction time and computational resource measurements |
+| Stability | Cross-validation variability and geographic validation |
+| Interpretability | Feature importance, proxy relationships and actionability |
+| Champion selection | Evidence-based comparison of performance and trade-offs |
+
+Class imbalance is explicitly considered because potential
+growth-transit gap tracts represent a minority of the
+study cohort.
+
+Final model selection will be based on the corrected
+evaluation results rather than historical benchmark
+performance alone.
+
+Historical held-out results have already been examined.
+Consequently, reuse of those observations must not be
+described as a completely untouched independent test.
+
+## 12. Results and analytical benchmarks
+
+Historical analytical benchmarks are preserved in:
+
+- [Benchmark register](docs/analytical_benchmark_register.csv)
+- [Benchmark notes](docs/analytical_benchmark_notes.md)
+- [Benchmark manifest](docs/benchmark_reference_manifest.json)
+
+These records support comparison between milestone
+analyses and subsequent methodological corrections.
+
+Historical results are not automatically treated as
+final verified findings.
+
+Final quantitative research question answers, classification
+results, model metrics and champion selection will be
+reported after completion of the remaining analytical
+work packages.
+
+## 13. Limitations and ethical considerations
+
+The project recognizes the following limitations:
+
+- Historical census growth and 2026 transit schedules
+  represent different reference periods.
+- Scheduled departures do not establish actual transit
+  reliability, ridership or passenger demand.
+- Euclidean proximity does not account for all pedestrian
+  barriers or walking-network conditions.
+- Census tract representative points may not reflect
+  the spatial distribution of all residents.
+- Small population denominators can produce extreme
+  normalized accessibility indicators.
+- Geographic aggregation may conceal within-tract
+  differences and individual accessibility barriers.
+- Spatial dependence may affect conventional model
+  validation assumptions.
+- Transit-related features may act as proxies for the
+  rule-defined target, limiting predictive interpretation.
+- Source licensing and provenance exceptions remain
+  documented in the dataset source registry.
+
+The study uses aggregate census and public transit
+schedule information rather than individual passenger
+records.
+
+Identified geographic areas should be interpreted as
+candidates for further planning assessment, not as
+definitive evidence of service failure or community need.
+
+## 14. Reproducibility and code integrity
+
+The project maintains:
+
+- A preserved pre-correction repository checkpoint.
+- Historical analytical benchmark documentation.
+- Environment and dependency documentation.
+- A shared configuration and portable path loader.
+- Source dataset documentation.
+- Version-controlled analytical notebooks.
+
+The exhaustive configuration extraction audit was
+deferred in favour of a simplified shared configuration.
+
+Full notebook integration, clean-environment installation
+and end-to-end execution remain to be verified.
+
+## 15. Generative AI declaration
+
+Generative AI assistance has been used during project
+development for activities including:
+
+- Code development and troubleshooting.
+- Notebook organization and documentation.
+- Validation procedure development.
+- Methodological discussion.
+- Report structure and language refinement.
+
+AI-generated suggestions and code require author review,
+execution and verification before inclusion in the
+submitted analytical workflow.
+
+The final report will include the complete Generative AI
+declaration required for Milestone 4 and applicable
+Toronto Metropolitan University Policy 60 requirements.
+
+This README statement does not replace that declaration.
+
+## 16. References and attribution
+
+Primary data providers include Statistics Canada and
+the City of Hamilton / Hamilton Street Railway.
+
+Source references and licensing considerations are
+documented in `docs/dataset_sources.md`.
+
+The final academic report will contain the complete
+scholarly literature and dataset references in APA format.
+
+Dataset licensing does not automatically establish a
+licence for redistribution of the project source code
+or all repository contents.
+
+## 17. Project completion status
+
+| Activity | Status |
+| --- | --- |
+| Project preservation | Completed |
+| Historical benchmark documentation | Completed; reconciliation pending |
+| Environment documentation | Completed |
+| Shared configuration | Completed; notebook adoption pending |
+| Dataset source registry | Completed; provenance exceptions documented |
+| README and dependency specification | Initial submission structure prepared |
+| Census analytical corrections | Pending final verification |
+| GTFS analytical corrections | Pending final verification |
+| Integrated and baseline analysis | Pending final verification |
+| Machine learning corrections | Pending final verification |
+| End-to-end reproducibility | Pending |
+| Final Milestone 4 report | In progress |
+
+Target submission date: December 4, 2026.
+
+Final analytical results and completion statuses will be
+updated before submission.
