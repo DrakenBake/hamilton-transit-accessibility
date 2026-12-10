@@ -1,9 +1,9 @@
 evidence_category,candidate_cells
-Input datasets,28
-Temporal provenance,32
-Coordinate reference system,6
+Input datasets,30
+Temporal provenance,33
+Coordinate reference system,7
 Representative point and catchment,29
-Boarding and route aggregation,30
+Boarding and route aggregation,31
 Tract-wide coverage,12
 Nearest-stop distance,7
-Final accessibility export,13
+Final accessibility export,14

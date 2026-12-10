@@ -2,16 +2,16 @@ source_group,file_name,relative_path,extension,size_bytes,nonempty
 Notebooks,01_data_exploration.ipynb,notebooks\01_data_exploration.ipynb,.ipynb,89522,True
 Notebooks,02_gtfs_data_validation.ipynb,notebooks\02_gtfs_data_validation.ipynb,.ipynb,1082686,True
 Notebooks,03_gtfs_exploratory_analysis.ipynb,notebooks\03_gtfs_exploratory_analysis.ipynb,.ipynb,5527490,True
-Notebooks,04_gtfs_cleaning_transformation.ipynb,notebooks\04_gtfs_cleaning_transformation.ipynb,.ipynb,580212,True
-Notebooks,05_gtfs_spatial_accessibility.ipynb,notebooks\05_gtfs_spatial_accessibility.ipynb,.ipynb,563315,True
+Notebooks,04_gtfs_cleaning_transformation.ipynb,notebooks\04_gtfs_cleaning_transformation.ipynb,.ipynb,581850,True
+Notebooks,05_gtfs_spatial_accessibility.ipynb,notebooks\05_gtfs_spatial_accessibility.ipynb,.ipynb,571777,True
 Notebooks,06_census_profiling.ipynb,notebooks\06_census_profiling.ipynb,.ipynb,56136,True
-Notebooks,07_census_geography validation.ipynb,notebooks\07_census_geography validation.ipynb,.ipynb,45367,True
-Notebooks,08_census_data_exploration.ipynb,notebooks\08_census_data_exploration.ipynb,.ipynb,277031,True
-Notebooks,09_population_growth_analysis.ipynb,notebooks\09_population_growth_analysis.ipynb,.ipynb,320814,True
-Notebooks,10_census_spatial_mapping.ipynb,notebooks\10_census_spatial_mapping.ipynb,.ipynb,1116200,True
-Notebooks,11_census_transit_integration.ipynb,notebooks\11_census_transit_integration.ipynb,.ipynb,2588180,True
-Notebooks,12_baseline_model_development_evaluation.ipynb,notebooks\12_baseline_model_development_evaluation.ipynb,.ipynb,257124,True
-Notebooks,13_machine_learning_model.ipynb,notebooks\13_machine_learning_model.ipynb,.ipynb,473545,True
+Notebooks,07_census_geography_validation.ipynb,notebooks\07_census_geography_validation.ipynb,.ipynb,41651,True
+Notebooks,08_census_data_exploration.ipynb,notebooks\08_census_data_exploration.ipynb,.ipynb,277103,True
+Notebooks,09_population_growth_analysis.ipynb,notebooks\09_population_growth_analysis.ipynb,.ipynb,320856,True
+Notebooks,10_census_spatial_mapping.ipynb,notebooks\10_census_spatial_mapping.ipynb,.ipynb,1114836,True
+Notebooks,11_census_transit_integration.ipynb,notebooks\11_census_transit_integration.ipynb,.ipynb,843790,True
+Notebooks,12_baseline_model_development_evaluation.ipynb,notebooks\12_baseline_model_development_evaluation.ipynb,.ipynb,102343,True
+Notebooks,13_machine_learning_model.ipynb,notebooks\13_machine_learning_model.ipynb,.ipynb,371412,True
 Notebooks,Milestone_3_Technical_Analysis.ipynb,notebooks\Milestone_3_Technical_Analysis.ipynb,.ipynb,4888629,True
 GTFS validation,gtfs_analytical_limitations.md,outputs\validation_reports\gtfs_reports\final_audit\gtfs_analytical_limitations.md,.md,1950,True
 GTFS validation,gtfs_audit_manifest.json,outputs\validation_reports\gtfs_reports\final_audit\gtfs_audit_manifest.json,.json,1288,True
@@ -77,7 +77,7 @@ Cleaned GTFS,gtfs_restricted_stop_review.csv,outputs\cleaned_gtfs\gtfs_restricte
 Cleaned GTFS,gtfs_section5_final_validation_20261103.csv,outputs\cleaned_gtfs\gtfs_section5_final_validation_20261103.csv,.csv,552,True
 Cleaned GTFS,gtfs_section5_summary_20261103.csv,outputs\cleaned_gtfs\gtfs_section5_summary_20261103.csv,.csv,295,True
 Cleaned GTFS,gtfs_seven_day_service_summary.csv,outputs\cleaned_gtfs\gtfs_seven_day_service_summary.csv,.csv,356,True
-Cleaned GTFS,gtfs_source_file_manifest.csv,outputs\cleaned_gtfs\gtfs_source_file_manifest.csv,.csv,538,True
+Cleaned GTFS,gtfs_source_file_manifest.csv,outputs\cleaned_gtfs\gtfs_source_file_manifest.csv,.csv,622,True
 Cleaned GTFS,gtfs_stop_aggregation_validation.csv,outputs\cleaned_gtfs\gtfs_stop_aggregation_validation.csv,.csv,761,True
 Cleaned GTFS,gtfs_stop_boarding_summary_20261103.csv,outputs\cleaned_gtfs\gtfs_stop_boarding_summary_20261103.csv,.csv,22944,True
 Cleaned GTFS,gtfs_stop_service_availability_summary.csv,outputs\cleaned_gtfs\gtfs_stop_service_availability_summary.csv,.csv,168,True
@@ -96,8 +96,8 @@ Cleaned GTFS,gtfs_tuesday_stop_level_service.csv,outputs\cleaned_gtfs\gtfs_tuesd
 Cleaned GTFS,gtfs_tuesday_stop_level_validated.csv,outputs\cleaned_gtfs\gtfs_tuesday_stop_level_validated.csv,.csv,404593,True
 Cleaned GTFS,gtfs_tuesday_stop_times.csv,outputs\cleaned_gtfs\gtfs_tuesday_stop_times.csv,.csv,21702437,True
 Cleaned GTFS,gtfs_tuesday_stop_times_20261103.csv,outputs\cleaned_gtfs\gtfs_tuesday_stop_times_20261103.csv,.csv,24065697,True
-Cleaned GTFS,gtfs_validation_file_manifest.csv,outputs\cleaned_gtfs\gtfs_validation_file_manifest.csv,.csv,783,True
-Cleaned GTFS,gtfs_validation_input_inventory.csv,outputs\cleaned_gtfs\gtfs_validation_input_inventory.csv,.csv,216,True
+Cleaned GTFS,gtfs_validation_file_manifest.csv,outputs\cleaned_gtfs\gtfs_validation_file_manifest.csv,.csv,536,True
+Cleaned GTFS,gtfs_validation_input_inventory.csv,outputs\cleaned_gtfs\gtfs_validation_input_inventory.csv,.csv,158,True
 Transit accessibility,ambiguous_stop_tract_assignments.csv,outputs\accessibility\ambiguous_stop_tract_assignments.csv,.csv,30,True
 Transit accessibility,census_tract_spatial_validation.csv,outputs\accessibility\census_tract_spatial_validation.csv,.csv,232,True
 Transit accessibility,gtfs_multiple_tract_matches.csv,outputs\accessibility\gtfs_multiple_tract_matches.csv,.csv,25,True
@@ -106,10 +106,12 @@ Transit accessibility,gtfs_spatial_coordinate_validation.csv,outputs\accessibili
 Transit accessibility,gtfs_spatial_coverage_summary.csv,outputs\accessibility\gtfs_spatial_coverage_summary.csv,.csv,90,True
 Transit accessibility,hamilton_gtfs_stop_tract_integrated.gpkg,outputs\accessibility\hamilton_gtfs_stop_tract_integrated.gpkg,.gpkg,610304,True
 Transit accessibility,hamilton_gtfs_stops_prepared.gpkg,outputs\accessibility\hamilton_gtfs_stops_prepared.gpkg,.gpkg,585728,True
+Transit accessibility,hamilton_tract_catchment_sensitivity.csv,outputs\accessibility\hamilton_tract_catchment_sensitivity.csv,.csv,14634,True
 Transit accessibility,hamilton_tract_stop_summary.csv,outputs\accessibility\hamilton_tract_stop_summary.csv,.csv,4012,True
+Transit accessibility,hamilton_tract_temporal_sensitivity.csv,outputs\accessibility\hamilton_tract_temporal_sensitivity.csv,.csv,2870,True
 Transit accessibility,hamilton_tract_transit_accessibility.csv,outputs\accessibility\hamilton_tract_transit_accessibility.csv,.csv,12163,True
 Transit accessibility,hamilton_tract_transit_accessibility_2026_11_03.csv,outputs\accessibility\hamilton_tract_transit_accessibility_2026_11_03.csv,.csv,12163,True
-Transit accessibility,hamilton_tract_transit_accessibility_2026_11_03.gpkg,outputs\accessibility\hamilton_tract_transit_accessibility_2026_11_03.gpkg,.gpkg,770048,True
+Transit accessibility,hamilton_tract_transit_accessibility_2026_11_03.gpkg,outputs\accessibility\hamilton_tract_transit_accessibility_2026_11_03.gpkg,.gpkg,778240,True
 Transit accessibility,hamilton_zero_stop_tracts.csv,outputs\accessibility\hamilton_zero_stop_tracts.csv,.csv,236,True
 Baseline model,baseline_model_configuration.json,outputs\baseline_model\configuration\baseline_model_configuration.json,.json,1790,True
 Baseline model,hamilton_baseline_classification.csv,outputs\baseline_model\data\hamilton_baseline_classification.csv,.csv,38777,True
@@ -168,6 +170,19 @@ Baseline model,input_schema.csv,outputs\baseline_model\milestone3_revised\input_
 Baseline model,milestone3_baseline_summary.md,outputs\baseline_model\milestone3_revised\milestone3_baseline_summary.md,.md,1609,True
 Baseline model,threshold_sensitivity.csv,outputs\baseline_model\milestone3_revised\threshold_sensitivity.csv,.csv,615,True
 Baseline model,tract_gap_stability.csv,outputs\baseline_model\milestone3_revised\tract_gap_stability.csv,.csv,10911,True
+Baseline model,baseline_classified_tracts.csv,outputs\baseline_model\milestone4_expanded\baseline_classified_tracts.csv,.csv,59665,True
+Baseline model,baseline_computational_efficiency.csv,outputs\baseline_model\milestone4_expanded\baseline_computational_efficiency.csv,.csv,448,True
+Baseline model,baseline_configuration.json,outputs\baseline_model\milestone4_expanded\baseline_configuration.json,.json,1900,True
+Baseline model,baseline_coverage_evidence.csv,outputs\baseline_model\milestone4_expanded\baseline_coverage_evidence.csv,.csv,183,True
+Baseline model,baseline_coverage_sensitivity.csv,outputs\baseline_model\milestone4_expanded\baseline_coverage_sensitivity.csv,.csv,204,True
+Baseline model,baseline_effectiveness_comparison.csv,outputs\baseline_model\milestone4_expanded\baseline_effectiveness_comparison.csv,.csv,390,True
+Baseline model,baseline_gap_tracts.csv,outputs\baseline_model\milestone4_expanded\baseline_gap_tracts.csv,.csv,7088,True
+Baseline model,baseline_model_comparison.csv,outputs\baseline_model\milestone4_expanded\baseline_model_comparison.csv,.csv,400,True
+Baseline model,baseline_stability_summary.csv,outputs\baseline_model\milestone4_expanded\baseline_stability_summary.csv,.csv,277,True
+Baseline model,baseline_threshold_sensitivity.csv,outputs\baseline_model\milestone4_expanded\baseline_threshold_sensitivity.csv,.csv,914,True
+Baseline model,expanded_baseline_gap_details.csv,outputs\baseline_model\milestone4_expanded\expanded_baseline_gap_details.csv,.csv,2137,True
+Baseline model,expanded_reference_target.csv,outputs\baseline_model\milestone4_expanded\expanded_reference_target.csv,.csv,2128,True
+Baseline model,expanded_reference_target_summary.csv,outputs\baseline_model\milestone4_expanded\expanded_reference_target_summary.csv,.csv,128,True
 Baseline model,hamilton_baseline_spatial_classification.gpkg,outputs\baseline_model\spatial\hamilton_baseline_spatial_classification.gpkg,.gpkg,782336,True
 Machine learning,final_model_comparison.csv,outputs\machine_learning_model\final_model_selection\final_model_comparison.csv,.csv,561,True
 Machine learning,logistic_regression_robustness_summary.csv,outputs\machine_learning_model\final_model_selection\logistic_regression_robustness_summary.csv,.csv,635,True
@@ -180,6 +195,27 @@ Machine learning,milestone3_model_summary.json,outputs\machine_learning_model\fi
 Machine learning,model_artifact_validation.csv,outputs\machine_learning_model\final_reporting\model_artifact_validation.csv,.csv,261,True
 Machine learning,prediction_consistency_checks.csv,outputs\machine_learning_model\final_reporting\prediction_consistency_checks.csv,.csv,195,True
 Machine learning,reproducibility_checklist.csv,outputs\machine_learning_model\final_reporting\reproducibility_checklist.csv,.csv,426,True
+Machine learning,champion_selection_ranking.csv,outputs\machine_learning_model\milestone4_expanded\final_model_selection\champion_selection_ranking.csv,.csv,769,True
+Machine learning,final_model_comparison.csv,outputs\machine_learning_model\milestone4_expanded\final_model_selection\final_model_comparison.csv,.csv,2869,True
+Machine learning,selected_model_decision.json,outputs\machine_learning_model\milestone4_expanded\final_model_selection\selected_model_decision.json,.json,1995,True
+Machine learning,champion_feature_importance.csv,outputs\machine_learning_model\milestone4_expanded\tables\champion_feature_importance.csv,.csv,490,True
+Machine learning,champion_feature_importance_folds.csv,outputs\machine_learning_model\milestone4_expanded\tables\champion_feature_importance_folds.csv,.csv,1527,True
+Machine learning,cross_validation_fold_results.csv,outputs\machine_learning_model\milestone4_expanded\tables\cross_validation_fold_results.csv,.csv,1263,True
+Machine learning,cross_validation_summary.csv,outputs\machine_learning_model\milestone4_expanded\tables\cross_validation_summary.csv,.csv,932,True
+Machine learning,data_partition_membership.csv,outputs\machine_learning_model\milestone4_expanded\tables\data_partition_membership.csv,.csv,3129,True
+Machine learning,feature_audit.csv,outputs\machine_learning_model\milestone4_expanded\tables\feature_audit.csv,.csv,436,True
+Machine learning,feature_configurations.csv,outputs\machine_learning_model\milestone4_expanded\tables\feature_configurations.csv,.csv,570,True
+Machine learning,feature_dependence_results.csv,outputs\machine_learning_model\milestone4_expanded\tables\feature_dependence_results.csv,.csv,2237,True
+Machine learning,heldout_model_performance.csv,outputs\machine_learning_model\milestone4_expanded\tables\heldout_model_performance.csv,.csv,458,True
+Machine learning,heldout_predictions.csv,outputs\machine_learning_model\milestone4_expanded\tables\heldout_predictions.csv,.csv,5213,True
+Machine learning,ml_computational_efficiency.csv,outputs\machine_learning_model\milestone4_expanded\tables\ml_computational_efficiency.csv,.csv,626,True
+Machine learning,reference_target_distribution.csv,outputs\machine_learning_model\milestone4_expanded\tables\reference_target_distribution.csv,.csv,127,True
+Machine learning,spatial_cross_validation_folds.csv,outputs\machine_learning_model\milestone4_expanded\tables\spatial_cross_validation_folds.csv,.csv,875,True
+Machine learning,spatial_cross_validation_summary.csv,outputs\machine_learning_model\milestone4_expanded\tables\spatial_cross_validation_summary.csv,.csv,817,True
+Machine learning,spatial_fold_status.csv,outputs\machine_learning_model\milestone4_expanded\tables\spatial_fold_status.csv,.csv,200,True
+Machine learning,spatial_group_summary.csv,outputs\machine_learning_model\milestone4_expanded\tables\spatial_group_summary.csv,.csv,81,True
+Machine learning,spatial_training_groups.csv,outputs\machine_learning_model\milestone4_expanded\tables\spatial_training_groups.csv,.csv,1830,True
+Machine learning,train_holdout_distribution.csv,outputs\machine_learning_model\milestone4_expanded\tables\train_holdout_distribution.csv,.csv,141,True
 Machine learning,run_configuration.json,outputs\machine_learning_model\run_configuration.json,.json,1242,True
 Machine learning,geographic_grouping_sensitivity.csv,outputs\machine_learning_model\spatial_validation\geographic_grouping_sensitivity.csv,.csv,195,True
 Machine learning,spatial_cv_fold_metrics.csv,outputs\machine_learning_model\spatial_validation\spatial_cv_fold_metrics.csv,.csv,426,True

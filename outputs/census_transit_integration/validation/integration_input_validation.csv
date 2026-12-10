@@ -1,8 +1,10 @@
 dataset,role,path,exists,size_bytes,status
 Census population and dwelling growth,Analytical input,outputs/spatial/hamilton_population_dwelling_growth_2021_ct.gpkg,True,815104,PASS
-Transit accessibility,Analytical input,outputs/accessibility/hamilton_tract_transit_accessibility_2026_11_03.csv,True,12163,PASS
-2021 census tract boundaries,Analytical input,outputs/spatial/hamilton_2021_verified_tracts.gpkg,True,782336,PASS
-Notebook 10 run manifest,Supporting provenance,outputs/census/tables/census_spatial_mapping_run_manifest.json,True,5998,PASS
+Transit accessibility,Analytical input,outputs/accessibility/hamilton_tract_transit_accessibility.csv,True,12163,PASS
+2021 census tract boundaries,Analytical input,outputs/spatial/hamilton_2021_verified_tracts.gpkg,True,786432,PASS
+NB05 temporal sensitivity,Supporting provenance,outputs/accessibility/hamilton_tract_temporal_sensitivity.csv,True,2870,PASS
+NB04 dated stop events,Supporting provenance,outputs/cleaned_gtfs/gtfs_tuesday_stop_times_20261103.csv,True,24065697,PASS
+Notebook 10 run manifest,Supporting provenance,outputs/census/tables/census_spatial_mapping_run_manifest.json,True,6002,PASS
 Notebook 10 export schema,Supporting provenance,outputs/census/tables/census_spatial_export_schema.csv,True,1249,PASS
 Notebook 10 field rename register,Supporting provenance,outputs/census/tables/geopackage_field_renames.json,True,95,PASS
 Notebook 10 validation summary,Supporting provenance,outputs/census/tables/census_spatial_validation_stage_summary.csv,True,656,PASS

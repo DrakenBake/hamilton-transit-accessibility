@@ -5,12 +5,14 @@ Representative point and catchment,0,markdown,400,Pending review
 Temporal provenance,1,markdown,tuesday,Pending review
 Input datasets,5,code,cleaned_gtfs,Pending review
 Input datasets,6,markdown,cleaned_gtfs | validated,Pending review
-Temporal provenance,6,markdown,tuesday,Pending review
+Temporal provenance,6,markdown,20261103 | tuesday,Pending review
 Input datasets,7,markdown,validated,Pending review
 Temporal provenance,7,markdown,tuesday,Pending review
 Input datasets,8,code,read_csv | cleaned_gtfs | validated,Pending review
-Temporal provenance,8,code,tuesday,Pending review
+Temporal provenance,8,code,service_date | 2026-11-03 | 20261103 | tuesday,Pending review
+Boarding and route aggregation,8,code,boardable_departures | pickup_type | route_count,Pending review
 Input datasets,10,code,read_file,Pending review
+Coordinate reference system,10,code,26917 | to_crs,Pending review
 Input datasets,11,markdown,validated,Pending review
 Temporal provenance,11,markdown,tuesday,Pending review
 Coordinate reference system,11,markdown,26917 | 4326,Pending review
@@ -62,8 +64,11 @@ Boarding and route aggregation,67,code,nunique,Pending review
 Nearest-stop distance,67,code,nearest_stop_distance_m | sjoin_nearest,Pending review
 Nearest-stop distance,69,code,nearest_stop_distance_m,Pending review
 Representative point and catchment,70,markdown,400,Pending review
+Input datasets,71,code,read_csv,Pending review
+Temporal provenance,71,code,tuesday,Pending review
 Representative point and catchment,71,code,buffer( | 400 | sjoin | intersects,Pending review
-Boarding and route aggregation,71,code,boardable_departures | nunique | groupby,Pending review
+Boarding and route aggregation,71,code,boardable_departures | pickup_type | nunique | groupby,Pending review
+Final accessibility export,71,code,to_csv,Pending review
 Nearest-stop distance,73,code,nearest_stop_distance_m,Pending review
 Nearest-stop distance,75,code,nearest_stop_distance_m,Pending review
 Input datasets,76,markdown,validated,Pending review
@@ -102,7 +107,7 @@ Temporal provenance,91,markdown,tuesday,Pending review
 Representative point and catchment,91,markdown,400,Pending review
 Input datasets,92,markdown,validated,Pending review
 Temporal provenance,92,markdown,tuesday,Pending review
-Input datasets,93,code,validated,Pending review
+Input datasets,93,code,read_csv | cleaned_gtfs | validated,Pending review
 Temporal provenance,93,code,tuesday,Pending review
 Boarding and route aggregation,93,code,nunique,Pending review
 Input datasets,95,code,validated,Pending review
@@ -136,8 +141,9 @@ Input datasets,110,markdown,validated,Pending review
 Temporal provenance,110,markdown,tuesday,Pending review
 Representative point and catchment,110,markdown,400,Pending review
 Boarding and route aggregation,110,markdown,pickup_type | route_count,Pending review
+Input datasets,111,code,validated,Pending review
 Temporal provenance,111,code,tuesday,Pending review
-Boarding and route aggregation,111,code,pickup_type,Pending review
+Boarding and route aggregation,111,code,boardable_departures | pickup_type,Pending review
 Temporal provenance,113,code,tuesday,Pending review
 Boarding and route aggregation,113,code,route_count | nunique | groupby,Pending review
 Boarding and route aggregation,115,code,boardable_departures | route_count,Pending review

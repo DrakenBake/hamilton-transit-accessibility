@@ -4,7 +4,10 @@ Census,DGUID,object,150,0
 Census,CTNAME,object,150,0
 Census,LANDAREA,float64,150,0
 Census,PRUID,object,150,0
-Census,in_hamilton_city,object,150,0
+Census,geometry_issue,bool,150,0
+Census,selected_by_point,bool,150,0
+Census,overlap_pct,float64,150,0
+Census,boundary_classification,object,150,0
 Census,ctuid_export_2,object,150,0
 Census,CTdguid,object,150,0
 Census,CTname_export_2,object,150,0
@@ -22,7 +25,7 @@ Census,CTir_2021,object,150,0
 Census,PRuid_export_2,object,150,0
 Census,CMAcode,object,150,0
 Census,CTcode,object,150,0
-Census,geosuite_match_status,object,150,0
+Census,match_status,object,150,0
 Census,population_change,int64,150,0
 Census,population_growth_pct,float64,150,0
 Census,total_dwellings_change,int64,150,0
@@ -53,7 +56,8 @@ Boundaries,DGUID,object,150,0
 Boundaries,CTNAME,object,150,0
 Boundaries,LANDAREA,float64,150,0
 Boundaries,PRUID,object,150,0
-Boundaries,tract_area_m2,float64,150,0
-Boundaries,intersection_area_m2,float64,150,0
-Boundaries,pct_within_hamilton,float64,150,0
+Boundaries,geometry_issue,bool,150,0
+Boundaries,selected_by_point,bool,150,0
+Boundaries,overlap_pct,float64,150,0
+Boundaries,boundary_classification,object,150,0
 Boundaries,geometry,geometry,150,0
