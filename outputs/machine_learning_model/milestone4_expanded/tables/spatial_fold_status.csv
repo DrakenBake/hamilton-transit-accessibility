@@ -1,6 +1,6 @@
 fold,training_count,validation_count,training_positives,validation_positives,status
-1,72,40,10,0,Excluded
-2,84,28,6,4,Evaluated
-3,86,26,8,2,Evaluated
-4,98,14,6,4,Evaluated
-5,108,4,10,0,Excluded
+1,73,39,8,3,Evaluated
+2,88,24,9,1,Evaluated
+3,88,24,9,1,Evaluated
+4,93,19,8,3,Evaluated
+5,106,6,9,3,Evaluated

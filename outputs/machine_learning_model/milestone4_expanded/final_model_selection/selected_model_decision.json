@@ -1,14 +1,35 @@
 {
     "project": "Hamilton Transit Accessibility",
     "milestone": 4,
-    "selected_ml_champion": "Random forest",
+    "selected_ml_champion": "Logistic regression unweighted",
     "authoritative_screening_model": "Model B \u2014 Expanded",
     "selection_criterion": "Training cross-validation average precision",
     "secondary_selection_criteria": [
         "Mean F1-score",
         "Mean balanced accuracy"
     ],
-    "reference_target": "reference_gap_target",
+    "reference_target": "training-derived rule label",
+    "descriptive_reference_column": "reference_gap_target",
+    "outer_thresholds": {
+        "population_growth_pct_calculated": 6.854233514846829,
+        "total_dwellings_growth_pct": 4.18629468933691,
+        "accessible_boardable_departures": 0.0
+    },
+    "threshold_scope": "outer_training_and_fold_training_only",
+    "partition_design": "CTUID sorted, unstratified seed 42; shuffled KFold",
+    "historical_holdout_previously_examined": true,
+    "decision_rule": "estimator default predict (no threshold tuning)",
+    "class_weight": null,
+    "selection_keys": [
+        "average_precision_mean",
+        "f1_mean",
+        "recall_mean",
+        "balanced_accuracy_mean",
+        "average_precision_std",
+        "fit_time_mean_s",
+        "model"
+    ],
+    "integrated_sha256": "30d373bb790ce96efb7d1807c4250328ed90d2269a14917c05fdc152dc704ea3",
     "target_type": "Rule-derived binary classification",
     "independent_ground_truth_available": false,
     "features": [
@@ -25,16 +46,16 @@
     "cross_validation_folds": 5,
     "training_count": 112,
     "holdout_count": 38,
-    "training_positives": 10,
-    "holdout_positives": 4,
+    "training_positives": 11,
+    "holdout_positives": 3,
     "outperforms_dummy_cv_average_precision": true,
-    "cv_average_precision_mean": 0.865,
-    "cv_average_precision_std": 0.3018691769624716,
-    "holdout_average_precision": 0.251984126984127,
+    "cv_average_precision_mean": 0.5627777777777778,
+    "cv_average_precision_std": 0.31797730721111933,
+    "holdout_average_precision": 1.0,
     "holdout_f1": 0.0,
     "holdout_recall": 0.0,
-    "holdout_balanced_accuracy": 0.4411764705882353,
-    "spatial_folds_evaluated": 3,
+    "holdout_balanced_accuracy": 0.5,
+    "spatial_folds_evaluated": 5,
     "source_dataset": "outputs\\baseline_model\\milestone4_expanded\\baseline_classified_tracts.csv",
     "source_sha256": "b4bd40e13dd1b614956b4922a85cf8faeee7aad6ba8b5a8492f384b6ec882a92",
     "champion_model_path": "outputs\\machine_learning_model\\milestone4_expanded\\models\\selected_champion.joblib",
@@ -48,5 +69,5 @@
         "matplotlib": "3.10.0",
         "joblib": "1.6.0"
     },
-    "generated_utc": "2026-11-28T19:13:27.617009+00:00"
+    "generated_utc": "2026-12-11T01:55:42.894271+00:00"
 }
