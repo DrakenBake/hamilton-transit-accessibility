@@ -1,8 +1,8 @@
 {
     "project": {
         "name": "Hamilton Transit Accessibility",
-        "configuration_version": "1.0",
-        "configuration_status": "initial_shared_baseline"
+        "configuration_version": "1.1",
+        "configuration_status": "final_documented_settings"
     },
     "paths": {
         "data": "data",
@@ -97,6 +97,13 @@
                 10,
                 25,
                 50
+            ],
+            "extended_accessibility_sensitivity_quantiles": [
+                0.2,
+                0.25,
+                0.3,
+                0.4,
+                0.5
             ]
         }
     },
@@ -125,12 +132,40 @@
             "f1",
             "average_precision"
         ],
-        "champion_model": null
+        "champion_model": "Logistic regression unweighted",
+        "selection_criterion": "mean_cross_validation_average_precision",
+        "selection_keys": [
+            "average_precision_mean",
+            "f1_mean",
+            "recall_mean",
+            "balanced_accuracy_mean",
+            "average_precision_std",
+            "fit_time_mean_s",
+            "model"
+        ],
+        "selection_ascending": [
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true
+        ],
+        "candidate_configurations": [
+            "Dummy (majority)",
+            "Logistic regression",
+            "Logistic regression unweighted",
+            "Random forest",
+            "Random forest unweighted"
+        ]
     },
     "limitations": {
         "notebook_integration_complete": false,
         "full_pipeline_verified": false,
         "exhaustive_configuration_audit": "deferred",
-        "configuration_values_subject_to_review": true
+        "configuration_values_subject_to_review": true,
+        "controlled_existing_environment_execution_reported_complete": true,
+        "fresh_environment_installation_tested": false
     }
 }

@@ -1,3 +1,3 @@
 model,demographic_indicators,gap_count,gap_prevalence_pct,reference_gaps_retained,new_dwelling_gaps,median_time_ms,peak_python_memory_kib,interpretability,model_role
-Model A — Population-only,1,11,7.333333333333333,11,0,0.9940499439835548,6.40234375,High,Historical benchmark
-Model B — Expanded,2,14,9.333333333333334,11,3,1.183949992991984,8.072265625,High,Selected deterministic baseline
+Model A — Population-only,1,11,7.333333333333333,11,0,1.242400030605495,6.4033203125,High,Historical benchmark
+Model B — Expanded,2,14,9.333333333333334,11,3,1.9465499790385365,8.162109375,High,Selected deterministic baseline

@@ -1,10 +1,10 @@
 dataset,role,path,sha256,bytes,modified_utc
-Census population and dwelling growth,Analytical input,outputs/spatial/hamilton_population_dwelling_growth_2021_ct.gpkg,169a83fde12964b20591292d5c8713cf3cac55bdba7cb981d60789b97186c2a6,815104,2026-12-05T01:24:51.515275+00:00
-Transit accessibility,Analytical input,outputs/accessibility/hamilton_tract_transit_accessibility.csv,d4029fa7c589b8d14c3aaaca0919d6055711413564decca2a0448554374f3589,12163,2026-12-09T02:28:52.059720+00:00
-2021 census tract boundaries,Analytical input,outputs/spatial/hamilton_2021_verified_tracts.gpkg,9349ab6891e6787bfc7eca07e14ffe0d4326ab89b9516a6d420e79e443ae1d6c,786432,2026-12-01T18:07:42.417036+00:00
-NB05 temporal sensitivity,Supporting provenance,outputs/accessibility/hamilton_tract_temporal_sensitivity.csv,1dde043db72be186630205bf625d319206dd3c7d09008ad59b0d303335a7c4cf,2870,2026-12-09T02:28:47.853061+00:00
-NB04 dated stop events,Supporting provenance,outputs/cleaned_gtfs/gtfs_tuesday_stop_times_20261103.csv,1a0ac6a414b2e1ba03a60703762f45e2ec080bd18a1293e124cb9eb0e192f486,24065697,2026-12-09T01:30:08.016530+00:00
-Notebook 10 run manifest,Supporting provenance,outputs/census/tables/census_spatial_mapping_run_manifest.json,276cf91c40b8ac7c89020199cf3ebb01618c68a0d981fd95d54ee7fa85545f6a,6002,2026-12-05T01:24:53.559728+00:00
-Notebook 10 export schema,Supporting provenance,outputs/census/tables/census_spatial_export_schema.csv,417bb85fffe3252f57f13a7bd1342684828e607ea8e5d0cc0f4bba2564ed66a1,1249,2026-12-05T01:24:51.034074+00:00
-Notebook 10 field rename register,Supporting provenance,outputs/census/tables/geopackage_field_renames.json,2653fb71f5a572f43493280a777aabc4fdd78cace60be15ec9b7d51622277977,95,2026-12-05T01:24:50.876371+00:00
-Notebook 10 validation summary,Supporting provenance,outputs/census/tables/census_spatial_validation_stage_summary.csv,3998d59a00cdc00330670b514080fa0f7f94f0a7ce54559e1625d27fd2deca58,656,2026-12-05T01:24:53.010159+00:00
+Census population and dwelling growth,Analytical input,outputs/spatial/hamilton_population_dwelling_growth_2021_ct.gpkg,b89d795474c7bdae769cf6211469159184fafecfef8d074f6e9e28dda77b78a9,815104,2026-12-12T15:58:02.230241+00:00
+Transit accessibility,Analytical input,outputs/accessibility/hamilton_tract_transit_accessibility.csv,d4029fa7c589b8d14c3aaaca0919d6055711413564decca2a0448554374f3589,12163,2026-12-12T20:44:42.778754+00:00
+2021 census tract boundaries,Analytical input,outputs/spatial/hamilton_2021_verified_tracts.gpkg,7af1656cde51d0d85a7c05cb80e1085ea9775887905b29ec3a5c4132ccec6cc1,786432,2026-12-12T15:22:09.565273+00:00
+NB05 temporal sensitivity,Supporting provenance,outputs/accessibility/hamilton_tract_temporal_sensitivity.csv,1dde043db72be186630205bf625d319206dd3c7d09008ad59b0d303335a7c4cf,2870,2026-12-12T20:44:37.609137+00:00
+NB04 dated stop events,Supporting provenance,outputs/cleaned_gtfs/gtfs_tuesday_stop_times_20261103.csv,1a0ac6a414b2e1ba03a60703762f45e2ec080bd18a1293e124cb9eb0e192f486,24065697,2026-12-12T20:39:18.167935+00:00
+Notebook 10 run manifest,Supporting provenance,outputs/census/tables/census_spatial_mapping_run_manifest.json,dee4a145d363afbaa0ec4b84159911cba3540d00e0a5ddb1fa3871e0bcf155d1,6002,2026-12-12T15:58:03.568950+00:00
+Notebook 10 export schema,Supporting provenance,outputs/census/tables/census_spatial_export_schema.csv,417bb85fffe3252f57f13a7bd1342684828e607ea8e5d0cc0f4bba2564ed66a1,1249,2026-12-12T15:58:01.954404+00:00
+Notebook 10 field rename register,Supporting provenance,outputs/census/tables/geopackage_field_renames.json,2653fb71f5a572f43493280a777aabc4fdd78cace60be15ec9b7d51622277977,95,2026-12-12T15:58:01.837381+00:00
+Notebook 10 validation summary,Supporting provenance,outputs/census/tables/census_spatial_validation_stage_summary.csv,3998d59a00cdc00330670b514080fa0f7f94f0a7ce54559e1625d27fd2deca58,656,2026-12-12T15:58:03.317455+00:00

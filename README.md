@@ -6,7 +6,7 @@ Toronto Metropolitan University
 
 Milestone 4 — Final Results and Report
 
-**Project status:** Analytical refinement and final reporting.
+**Project status:** Controlled analytical execution completed; final report, video and repository closure pending (12 December 2026).
 
 ## 1. Project overview
 
@@ -59,7 +59,7 @@ stakeholder decision-making value.
    scheduled HSR accessibility, and how robust are these
    classifications to alternative analytical assumptions?
 
-Each research question will be addressed using quantitative
+Each research question is addressed using quantitative
 results, supporting tables, figures and interpretation.
 
 ## 4. Data sources
@@ -196,8 +196,7 @@ partition.
 Preprocessing, model fitting and decision-threshold
 selection must not use held-out evaluation observations.
 
-Final implementation and evaluation remain subject to
-the analytical verification work packages.
+The final evaluation uses a CTUID-sorted unstratified outer split (seed 42), 112 training and 38 holdout tracts, five shuffled random folds and five geographic groups within outer training. Balanced and unweighted logistic regression and random forest are compared with a majority dummy. Default estimator decisions are used without threshold tuning.
 
 ## 6. Repository structure
 
@@ -324,7 +323,7 @@ different results.
 
 ## 9. Notebook execution sequence
 
-The following is the planned dependency-based execution
+The following is the executed dependency-based execution
 sequence for the final analytical workflow.
 
 Notebook numbering identifies the project organization.
@@ -363,8 +362,7 @@ Run notebooks in the documented dependency order.
 Use the correct Python kernel and restart the kernel
 before executing each notebook from beginning to end.
 
-The final dependency sequence and execution instructions
-remain subject to end-to-end pipeline verification.
+All 13 notebooks were reported successfully executed on 12 December 2026 in the existing environment. Preserve the historical Milestone_3_Technical_Analysis.ipynb outside this sequence. Do not delete historical baseline artifacts: Notebook 11 uses the preserved outputs/baseline_model/milestone3_revised/ configuration, classifications and sensitivity tables for reconciliation. This was not a clean-install or empty-output test.
 
 ## 10. Shared project configuration
 
@@ -424,9 +422,7 @@ Class imbalance is explicitly considered because potential
 growth-transit gap tracts represent a minority of the
 study cohort.
 
-Final model selection will be based on the corrected
-evaluation results rather than historical benchmark
-performance alone.
+The selected ML champion is unweighted logistic regression. Selection excludes the dummy and sorts by mean AP, mean F1, mean recall and mean balanced accuracy (descending), then AP standard deviation, mean fit time and model name (ascending). Model B remains the authoritative deterministic planning framework.
 
 Historical held-out results have already been examined.
 Consequently, reuse of those observations must not be
@@ -446,14 +442,36 @@ analyses and subsequent methodological corrections.
 Historical results are not automatically treated as
 final verified findings.
 
-Final quantitative research question answers, classification
-results, model metrics and champion selection will be
-reported after completion of the remaining analytical
-work packages.
+### Final analytical findings
+
+- RQ1: Across 150 study tracts, population rose from 536,917 to 569,353 (+6.04%) and total dwellings from 222,918 to 233,564 (+4.78%). These are cohort totals, not official municipal totals. One dwelling growth percentage is undefined because its historical denominator is zero.
+- RQ2: The Spearman association of boardable departures with density is 0.572, compared with 0.164 for population growth and -0.037 for dwelling growth. Of 54 zero-departure tracts, 46 have positive area-based service coverage. A zero point-based count does not imply absence of service throughout a tract.
+- RQ3: Model A identifies 11 candidates; Model B identifies 14, retaining all 11 and adding three dwelling-driven candidates. Six have stronger convergent evidence: 5370100.04, 5370100.05, 5370144.01, 5370100.03, 5370140.08 and 5370140.05. These are investigation priorities, not automatic service expansion recommendations.
+
+The primary 400 m catchment yields 96 tracts with positive departures; 600 m and 800 m yield 122 and 126. Extended threshold scenarios include accessibility quantiles 0.20, 0.25, 0.30, 0.40 and 0.50; tied cutoffs reduce 45 nominal combinations to 27 distinct scenarios. Stronger evidence requires stability across the extended thresholds, fixed catchments and both dates, with service coverage strictly below 25%.
+
+| Model | Mean CV AP | Mean CV recall | Mean CV F1 | Median fit time (ms) |
+| --- | ---: | ---: | ---: | ---: |
+| Dummy | 0.098 | 0.000 | 0.000 | 14.71 |
+| Logistic regression, balanced | 0.547 | 0.733 | 0.398 | 21.18 |
+| Logistic regression, unweighted | 0.563 | 0.067 | 0.100 | 16.08 |
+| Random forest, balanced | 0.482 | 0.467 | 0.294 | 1180.22 |
+| Random forest, unweighted | 0.425 | 0.267 | 0.200 | 878.34 |
+
+The ML champion has holdout AP 1.000 but recall 0.000 (three false negatives). Its mean CV AP standard deviation is 0.318; the small AP advantage over balanced logistic regression does not establish statistical superiority. Balanced logistic regression is an operational alternative for investigation, not a retrospectively selected champion. Feature importance is variable across folds and is not causal. Geographic mean and pooled AP give different rankings. No independent ground truth is available.
+
+Latest deterministic median execution times are 1.242 ms (A) and 1.947 ms (B), with peak measured Python memory 6.403 and 8.162 KiB respectively. ML timings use five fits and 100 predictions; Python memory measurements do not represent total process memory.
+
+Evidence locations: `outputs/census_transit_integration/`, `outputs/baseline_model/milestone4_expanded/` and `outputs/machine_learning_model/milestone4_expanded/`. Historical benchmark documents remain preserved.
 
 ## 13. Limitations and ethical considerations
 
 The project recognizes the following limitations:
+
+- Rule-derived targets and transit proxy predictors do not establish future demand or independent predictive validity.
+- Only three positive holdout cases; default champion recall is zero.
+- Threshold, catchment and service-date sensitivity; two Tuesdays do not establish seasonality.
+- Aggregate data reduce individual privacy exposure but may obscure disability, socioeconomic disadvantage and pedestrian barriers.
 
 - Historical census growth and 2026 transit schedules
   represent different reference periods.
@@ -496,8 +514,7 @@ The project maintains:
 The exhaustive configuration extraction audit was
 deferred in favour of a simplified shared configuration.
 
-Full notebook integration, clean-environment installation
-and end-to-end execution remain to be verified.
+Controlled end-to-end execution was reported complete in the existing environment. Exported GTFS and integration checks report 39/39 and 9/9 passes respectively. Complete shared configuration adoption and clean-environment installation remain unverified. See [code evolution](docs/code_evolution.md).
 
 ## 15. Generative AI declaration
 
@@ -518,7 +535,7 @@ The final report will include the complete Generative AI
 declaration required for Milestone 4 and applicable
 Toronto Metropolitan University Policy 60 requirements.
 
-This README statement does not replace that declaration.
+See the [draft GenAI declaration](docs/genai_declaration.md) for author review. This README statement does not replace the course-required declaration.
 
 ## 16. References and attribution
 
@@ -539,20 +556,13 @@ or all repository contents.
 
 | Activity | Status |
 | --- | --- |
-| Project preservation | Completed |
-| Historical benchmark documentation | Completed; reconciliation pending |
-| Environment documentation | Completed |
-| Shared configuration | Completed; notebook adoption pending |
-| Dataset source registry | Completed; provenance exceptions documented |
-| README and dependency specification | Initial submission structure prepared |
-| Census analytical corrections | Pending final verification |
-| GTFS analytical corrections | Pending final verification |
-| Integrated and baseline analysis | Pending final verification |
-| Machine learning corrections | Pending final verification |
-| End-to-end reproducibility | Pending |
-| Final Milestone 4 report | In progress |
+| Preservation, historical benchmarks and dataset registry | Complete; provenance exceptions retained |
+| Census, GTFS, integration and model development | Executed; core exported evidence reviewed |
+| Working environment | 22/22 pinned versions match; pip check passes |
+| Shared configuration | Final settings documented; exhaustive adoption unverified |
+| End-to-end execution | 13/13 reported complete in existing environment |
+| Fresh environment reproduction | Not tested |
+| Final report and video | Pending completion and submission |
+| Final GitHub closure | Pending |
 
-Target submission date: December 4, 2026.
-
-Final analytical results and completion statuses will be
-updated before submission.
+Target submission date: December 14, 2026 (author-reported deadline).
