@@ -5,7 +5,7 @@
 **Institution:** Toronto Metropolitan University  
 **Coverage:** Milestones 1–4  
 **Revision date:** December 15, 2026  
-**Status:** Revised draft pending final author approval
+**Status:** Final author-reviewed declaration
 
 ## 1. Generative AI tools
 
@@ -132,4 +132,4 @@ I understand that disclosure does not replace compliance with applicable CIND820
 
 This repository declaration supplements the formal author declaration presented in Section 9.5 of the final academic report.
 
-Final author approval remains required before academic submission.
+The author has reviewed and approved this declaration for inclusion in the final academic submission.
