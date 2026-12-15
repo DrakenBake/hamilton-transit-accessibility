@@ -1,8 +1,12 @@
 {
     "project": {
         "name": "Hamilton Transit Accessibility",
-        "configuration_version": "1.1",
-        "configuration_status": "final_documented_settings"
+        "configuration_version": "1.2",
+        "configuration_status": "final_documented_settings",
+        "configuration_role": "centralized_analytical_settings_reference",
+        "configuration_scope": "Documented geographic, temporal, spatial, accessibility, classification and machine learning settings.",
+        "runtime_integration_status": "not_fully_verified",
+        "configuration_revision_type": "documentation_only"
     },
     "paths": {
         "data": "data",
@@ -166,6 +170,11 @@
         "exhaustive_configuration_audit": "deferred",
         "configuration_values_subject_to_review": true,
         "controlled_existing_environment_execution_reported_complete": true,
-        "fresh_environment_installation_tested": false
+        "fresh_environment_installation_tested": false,
+        "shared_configuration_integration_complete": false,
+        "empty_output_regeneration_verified": false,
+        "independent_end_to_end_reproduction_verified": false,
+        "verification_scope": "Controlled execution within the existing project environment using retained analytical artifacts.",
+        "legacy_verification_fields_note": "Existing notebook_integration_complete and full_pipeline_verified fields are retained for compatibility; they do not negate reported controlled execution completion. Complete shared configuration integration and independent reproduction have not been established."
     }
 }

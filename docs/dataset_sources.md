@@ -6,7 +6,7 @@ This registry documents primary, supporting and candidate datasets identified du
 
 The analytical study concerns 2016–2021 demographic growth and scheduled HSR accessibility in 2026 across the 150-tract Hamilton study cohort.
 
-Paths are relative to the project root. Availability indicates local file presence, not analytical validation.
+Paths are relative to the project root. Availability indicates local file presence as documented in the registry and December 14, 2026 inventory, not analytical validation. Product URLs identify sources, not proof of the exact downloaded archive. Raw source datasets are Git-ignored in the supplied inventory; preserve local originals and document access and reconstruction requirements.
 
 Acquisition dates are not inferred from file modification timestamps. Exact dates remain unconfirmed unless supported by original acquisition records.
 
@@ -30,30 +30,36 @@ Acquisition dates are not inferred from file modification timestamps. Exact date
 
 - **Provider:** Statistics Canada
 - **Analytical role:** Primary census input
-- **Source:** https://www12.statcan.gc.ca/census-recensement/2021/
+- **Source:** Census Profile, 2021 Census of Population
+- **Product page:** https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E
+- **Download page:** https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/download-telecharger.cfm?Lang=E
 - **Temporal coverage:** 2021, including historical comparison fields
 - **Geographic coverage:** Canadian census geography; Hamilton subset
 - **Analytical purpose:** Census characteristics and geographic reconciliation.
 - **Licence:** Statistics Canada Open Licence
 - **Licence reference:** https://www.statcan.gc.ca/en/terms-conditions/open-licence
 - **Acquisition date:** Not independently confirmed.
-- **Limitations:** Exact original download URL and acquisition date require confirmation. Historical comparisons must use harmonized geography.
+- **Limitations:** Exact downloaded archive version and acquisition date require confirmation. Historical comparisons must use harmonized geography.
 - **Local source files:**
   - `data/census/2021_Hamilton_census.csv` — Present
 
 ### DS02 — Combined 2016–2021 Census Dataset
 
-- **Provider:** Original provenance to confirm
+- **Provider:** Statistics Canada
 - **Analytical role:** Supporting historical and exploratory input
-- **Source:** Exact source URL requires confirmation.
+- **Source:** Population and dwelling counts: Census metropolitan areas, tracted census agglomerations and census tracts
+- **Table identifier:** 98-10-0014-01
+- **Source URL:** https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810001401
+- **DOI:** https://doi.org/10.25318/9810001401-eng
 - **Temporal coverage:** 2016–2021
-- **Geographic coverage:** Hamilton-related census records
+- **Geographic coverage:** Census metropolitan areas, tracted census agglomerations and census tracts; Hamilton-related records used for exploratory analysis
 - **Analytical purpose:** Initial historical comparison and profiling.
-- **Licence:** Source-specific licence requires confirmation
-- **Licence reference:** Pending provenance confirmation
+- **Licence:** Statistics Canada Open Licence
+- **Licence reference:** https://www.statcan.gc.ca/en/terms-conditions/open-licence
 - **Acquisition date:** Not independently confirmed.
 - **Limitations:** Not the authoritative source for final harmonized tract-level growth calculations.
 - **Local source files:**
+  - Original source filename (reported): `98100014.csv`
   - `data/census/2016_2021_census.csv` — Present
 
 ### DS03 — GeoSuite Adjusted Historical Census Counts
@@ -76,6 +82,10 @@ Acquisition dates are not inferred from file modification timestamps. Exact date
 - **Provider:** Statistics Canada
 - **Analytical role:** Primary spatial input
 - **Source:** https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/index2021-eng.cfm?year=21
+- **Boundary type:** Cartographic Boundary File (CBF)
+- **Boundary format:** ESRI Shapefile
+- **Configured census CRS:** EPSG:3347 (source projection metadata not independently inspected)
+- **Distance-analysis CRS:** EPSG:26917
 - **Temporal coverage:** 2021 census geography
 - **Geographic coverage:** Canadian census tracts
 - **Analytical purpose:** Identify the Hamilton tract cohort and support spatial integration and accessibility mapping.
@@ -94,6 +104,10 @@ Acquisition dates are not inferred from file modification timestamps. Exact date
 - **Provider:** Statistics Canada
 - **Analytical role:** Geographic validation input
 - **Source:** https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/index2021-eng.cfm?year=21
+- **Boundary type:** Cartographic Boundary File (CBF)
+- **Boundary format:** ESRI Shapefile
+- **Configured census CRS:** EPSG:3347 (source projection metadata not independently inspected)
+- **Distance-analysis CRS:** EPSG:26917
 - **Temporal coverage:** 2021 census geography
 - **Geographic coverage:** Canadian census subdivisions
 - **Analytical purpose:** Identify the City of Hamilton using CSDUID 3525005 and validate tract membership.
@@ -112,7 +126,14 @@ Acquisition dates are not inferred from file modification timestamps. Exact date
 - **Provider:** City of Hamilton / Hamilton Street Railway
 - **Analytical role:** Primary transit input
 - **Source:** https://opendata.hamilton.ca/GTFS-Static/
-- **Temporal coverage:** 2026-06-28 to 2026-12-26; primary service date 2026-11-03; supplementary date 2026-07-07
+- **Feed publisher:** HSR
+- **Feed version:** 2026 Summer & 2026 Fall Merged
+- **Feed language:** English
+- **Temporal coverage:** 2026-06-28 to 2026-12-26
+- **Primary service date:** 2026-11-03
+- **Supplementary service date:** 2026-07-07
+- **Representative weekday:** Tuesday
+- **Version evidence:** Previously supplied `feed_info.txt` metadata; original archive checksum not independently verified.
 - **Geographic coverage:** HSR service network
 - **Analytical purpose:** Date-specific scheduled boarding opportunities, route availability and spatial accessibility.
 - **Licence:** Feed-specific licensing requires confirmation
@@ -171,7 +192,8 @@ Acquisition dates are not inferred from file modification timestamps. Exact date
 - **Acquisition date:** Not independently confirmed.
 - **Limitations:** Final pipeline dependency not established. Do not assume this is the source of DS02.
 - **Local source files:**
-  - Local path and final usage not confirmed.
+  - `data/census/Census Profile 2016/Census_Profile_by_Census_Tract_2016.csv` — Listed in December 14, 2026 inventory; final usage not confirmed.
+  - Associated shapefile components and `OH_CENSUS_2016_TRACT_metadata.pdf` are also listed in the same directory.
 
 ## 4. Data governance and attribution
 
@@ -187,11 +209,13 @@ Census tract results describe geographic aggregates, not individual residents. A
 
 ## 5. Outstanding source documentation
 
-- Confirm the original provenance and licence of DS02.
-- Confirm exact Census Profile and GeoSuite acquisition links.
+- Confirm the exact downloaded Census Profile archive and GeoSuite export/acquisition links.
+- Preserve the original DS02 archive or acquisition record where available; product identity is documented from the reported original filename and table URL.
+- Confirm source boundary CRS against the original `.prj` files.
 - Recover acquisition dates where records are available.
 - Confirm the HSR GTFS feed-specific licence.
-- Confirm actual use of supplementary spatial datasets.
+- Confirm actual use of DS07–DS09; DS07 and DS08 local paths remain unconfirmed.
+- Establish the provenance and role of `data/census/2021_Hamilton_CMA_Census_Tracts.csv`, listed in the inventory but not assigned a source ID pending verification.
 - Resolve missing required inputs before pipeline execution.
 
 These items are tracked here rather than in a separate source-validation register.
