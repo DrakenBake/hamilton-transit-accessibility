@@ -618,5 +618,10 @@ The report documents the research findings, analytical methodology,
 model evaluation, stakeholder implications, ethical considerations,
 reproducibility evidence and mandatory Generative AI declaration.
 
-The submitted report will be preserved in the private project
-repository as part of the final academic submission checkpoint.
+The submitted final academic report is preserved in the private project repository:
+
+- [Final Hamilton Transit Accessibility Report (Word)](docs/final_report/CIND820-500468016_Wendo_Muange_Final_Report.docx)
+
+The archived report corresponds to the academic submission dated December 
+15, 2026. Subsequent analytical or methodological changes are not 
+incorporated into this preserved submission.
