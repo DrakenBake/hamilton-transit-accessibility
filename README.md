@@ -620,8 +620,8 @@ reproducibility evidence and mandatory Generative AI declaration.
 
 The submitted final academic report is preserved in the private project repository:
 
-- [Final Hamilton Transit Accessibility Report (Word)](docs/final_report/CIND820-500468016_Wendo_Muange_Final_Report.docx)
+- [Final Hamilton Transit Accessibility Report (DOCX)](docs/final_report/CIND820-500468016_Wendo_Muange_Final_Report_Dec152026.docx)
 
-The archived report corresponds to the academic submission dated December 
-15, 2026. Subsequent analytical or methodological changes are not 
+The archived report corresponds to the academic submission dated December
+15, 2026. Subsequent analytical or methodological changes are not
 incorporated into this preserved submission.
