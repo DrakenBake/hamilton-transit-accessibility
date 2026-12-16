@@ -6,7 +6,7 @@ Toronto Metropolitan University
 
 Milestone 4 — Final Results and Report
 
-**Project status:** Controlled analytical execution completed; final report, video and repository closure pending (12 December 2026).
+**Project status:** Final academic report submitted on December 15, 2026. Controlled analytical execution and technical verification have been completed within the documented reference environment. Final repository verification and administrative project closeout are in progress.
 
 ## 1. Project overview
 
@@ -43,6 +43,12 @@ investment.
 
 Technical model performance is evaluated separately from
 stakeholder decision-making value.
+
+### Business questions
+
+1. Which areas of Hamilton should be prioritized for further transit service evaluation based on historical population and dwelling growth, population density and scheduled public transit accessibility?
+
+2. How can integrated demographic and scheduled transit accessibility information support municipal transportation planning, potential service improvements and coordination between residential development and transit service provision?
 
 ## 3. Research questions
 
@@ -91,6 +97,26 @@ generated through the analytical notebooks.
 
 The archived GTFS feed should not be redistributed until
 the applicable feed-specific licensing terms are confirmed.
+
+### 4.1 Data Sources and Licensing
+
+The Hamilton Transit Accessibility project uses publicly available demographic, geographic and scheduled public transit datasets.
+
+#### Statistics Canada
+
+Census Profile, GeoSuite, population and dwelling counts, and census boundary datasets are subject to the Statistics Canada Open Licence.
+
+Licence: https://www.statcan.gc.ca/en/terms-conditions/open-licence
+
+#### City of Hamilton
+
+Applicable municipal open datasets are subject to the City of Hamilton Open Data Licence, Version 1.1 (January 2017).
+
+Licence: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+
+The project uses the archived HSR GTFS feed identified as **2026 Summer & 2026 Fall Merged**, covering June 28 to December 26, 2026.
+
+Feed-specific licensing and redistribution permissions remain subject to confirmation. The original archived GTFS files should not be redistributed until the applicable conditions have been established.
 
 ## 5. Analytical methodology
 
@@ -323,8 +349,8 @@ different results.
 
 ## 9. Notebook execution sequence
 
-The following is the executed dependency-based execution
-sequence for the final analytical workflow.
+The following dependency-based execution sequence was used for the
+final analytical workflow.
 
 Notebook numbering identifies the project organization.
 Execution order reflects dependencies between stages.
@@ -401,9 +427,10 @@ output_path = get_path("outputs")
 The loader resolves configured paths relative to the
 project directory.
 
-Shared configuration creation and basic validation are
-complete. Adoption across the analytical notebooks
-remains in progress.
+Shared configuration creation and basic validation are complete.
+The configuration documents the final analytical settings,
+although comprehensive adoption across all notebooks has not been
+independently verified.
 
 ## 11. Model evaluation
 
@@ -514,28 +541,35 @@ The project maintains:
 The exhaustive configuration extraction audit was
 deferred in favour of a simplified shared configuration.
 
-Controlled end-to-end execution was reported complete in the existing environment. Exported GTFS and integration checks report 39/39 and 9/9 passes respectively. Complete shared configuration adoption and clean-environment installation remain unverified. See [code evolution](docs/code_evolution.md).
+All 13 authoritative notebooks completed controlled execution on December 12, 2026, within the existing reference environment.
+
+Technical verification documented:
+
+- 22 of 22 explicitly pinned dependencies matching the reference environment.
+- No broken package requirements.
+- 32 successful historical geospatial verification checks.
+- 39 successful GTFS validation checks.
+- 9 successful critical integration validation checks.
+- 33 successful technical artifact verification checks.
+- Preservation of 223 historical analytical benchmark records.
+
+Independent fresh-environment execution, empty-output regeneration, complete shared configuration adoption and cross-platform compatibility remain unverified.
+
+See [Code evolution](docs/code_evolution.md) and [Environment documentation](docs/environment/) for supporting evidence.
 
 ## 15. Generative AI declaration
 
-Generative AI assistance has been used during project
-development for activities including:
+Generative AI tools, including OpenAI's ChatGPT and GitHub Copilot, were used during Milestones 1–4 of the Hamilton Transit Accessibility project.
 
-- Code development and troubleshooting.
-- Notebook organization and documentation.
-- Validation procedure development.
-- Methodological discussion.
-- Report structure and language refinement.
+Assistance included research planning, methodology, code generation and revision, debugging, validation, spatial and statistical analysis, model development, interpretation, literature discovery and synthesis, repository management, technical documentation, figure development and substantive academic report drafting and editing.
 
-AI-generated suggestions and code require author review,
-execution and verification before inclusion in the
-submitted analytical workflow.
+The author executed the analytical notebooks locally and participated in reviewing analytical outputs, technical issues and methodological decisions.
 
-The final report will include the complete Generative AI
-declaration required for Milestone 4 and applicable
-Toronto Metropolitan University Policy 60 requirements.
+Generative AI assistance does not constitute independent empirical or scholarly evidence. The author remains responsible for the accuracy, integrity and interpretation of the submitted work.
 
-See the [draft GenAI declaration](docs/genai_declaration.md) for author review. This README statement does not replace the course-required declaration.
+The submitted final report contains the mandatory Generative AI declaration. Further details are provided in the [GenAI declaration](docs/genai_declaration.md).
+
+Disclosure does not replace compliance with CIND820 course-specific permissions or Toronto Metropolitan University Policy 60 — Academic Integrity.
 
 ## 16. References and attribution
 
@@ -545,8 +579,9 @@ the City of Hamilton / Hamilton Street Railway.
 Source references and licensing considerations are
 documented in `docs/dataset_sources.md`.
 
-The final academic report will contain the complete
-scholarly literature and dataset references in APA format.
+The submitted final academic report contains the
+scholarly literature, technical documentation and
+dataset references in APA format.
 
 Dataset licensing does not automatically establish a
 licence for redistribution of the project source code
@@ -556,13 +591,32 @@ or all repository contents.
 
 | Activity | Status |
 | --- | --- |
-| Preservation, historical benchmarks and dataset registry | Complete; provenance exceptions retained |
-| Census, GTFS, integration and model development | Executed; core exported evidence reviewed |
-| Working environment | 22/22 pinned versions match; pip check passes |
+| Research design and methodological development | Complete |
+| Historical benchmarks and dataset registry | Complete; provenance exceptions documented |
+| Census and GTFS processing | Complete |
+| Spatial integration and accessibility analysis | Complete |
+| Deterministic baseline development and evaluation | Complete |
+| Machine learning development and evaluation | Complete |
+| Reference environment verification | 22/22 pinned versions matched at technical checkpoint |
 | Shared configuration | Final settings documented; exhaustive adoption unverified |
-| End-to-end execution | 13/13 reported complete in existing environment |
-| Fresh environment reproduction | Not tested |
-| Final report and video | Pending completion and submission |
-| Final GitHub closure | Pending |
+| Controlled analytical execution | 13/13 authoritative notebooks completed |
+| Independent fresh-environment reproduction | Not tested |
+| Final academic report | Submitted December 15, 2026 |
+| Video submission | Pending confirmation |
+| Final GitHub repository verification | In progress |
+| Academic evaluation | Awaiting results |
 
-Target submission date: December 14, 2026 (author-reported deadline).
+The analytical results and submitted report are preserved as the final academic submission.
+Subsequent analytical changes should be documented separately as post-submission development.
+
+## 18. Final academic report
+
+The final Hamilton Transit Accessibility report was submitted on December 15, 2026,
+in fulfilment of the CIND820 Milestone 4 reporting requirements.
+
+The report documents the research findings, analytical methodology,
+model evaluation, stakeholder implications, ethical considerations,
+reproducibility evidence and mandatory Generative AI declaration.
+
+The submitted report will be preserved in the private project
+repository as part of the final academic submission checkpoint.
