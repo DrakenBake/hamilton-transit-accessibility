@@ -3,8 +3,8 @@
 **Project:** Hamilton Transit Accessibility  
 **Course:** CIND820 — Big Data Analytics Project  
 **Institution:** Toronto Metropolitan University  
-**Coverage:** Milestones 1–4  
-**Revision date:** December 15, 2026  
+**Coverage:** Milestones 1–5, including post-presentation report revision
+**Revision date:** December 16, 2026
 **Status:** Final author-reviewed declaration
 
 ## 1. Generative AI tools
@@ -118,17 +118,20 @@ This document does not assert institutional approval of generative AI use.
 
 ## 6. Final author declaration
 
-I declare that I used generative AI tools, including OpenAI's ChatGPT and GitHub Copilot, during the development of the Hamilton Transit Accessibility project across Milestones 1–4.
+I declare that I used OpenAI's ChatGPT (OpenAI, 2026) and GitHub Copilot (GitHub, n.d.) as supporting tools during the development of the Hamilton Transit Accessibility project across Milestones 1–4 and the subsequent report revision following the Milestone 5 presentation.
+Generative AI assistance supported research planning, methodological development, dataset identification, code development and refinement, debugging, data validation, spatial and statistical analysis, model development, results interpretation, literature discovery and synthesis, repository management, figure development, technical documentation and presentation preparation. Assistance also included substantive report drafting, editing, organization and condensation. Accordingly, the use of generative AI extended beyond proofreading and formatting to support both technical implementation and academic writing.
 
-The assistance included research planning, methodological development, dataset identification, Python and Jupyter code generation and revision, debugging, data validation, spatial and statistical analysis, deterministic and machine learning model development, analytical interpretation, literature discovery and synthesis, repository management, figure development, technical documentation, presentation preparation and substantive academic report drafting, editing and condensation.
+The analytical methodology, model configurations, validation procedures and evaluation results were established during Milestone 4. However, certain technical explanations were condensed, insufficiently elaborated or not fully incorporated into the original final report.
 
-I acknowledge that generative AI contributed to both the technical implementation and written presentation of this project. Its use was not limited to proofreading, grammar correction or formatting.
+Following feedback received during the Milestone 5 presentation, I revisited the established methodology to address areas requiring further clarification. Particular attention was given to target variable construction, statistical data types, predictor selection, preprocessing, cross-validation design, algorithm selection, class weighting, evaluation metrics, champion model interpretation and methodological limitations. ChatGPT supported this revision process by assisting with the identification of documentation gaps, organization of technical explanations and refinement of their clarity and presentation. Supporting literature, mathematical formulations and appendix documentation were also incorporated or expanded to strengthen methodological justification and evidence traceability.
 
-I executed the analytical notebooks within my local computing environment and participated in the iterative review of analytical outputs, technical issues and methodological decisions. Validation reports, analytical exports, execution records and version control documentation provide supporting evidence of these activities.
+These revisions were documentation-focused and intended to provide a more comprehensive explanation of the analytical work undertaken during Milestone 4. The underlying analytical implementation, model configurations, evaluation results and champion model selection remained unchanged. No additional model training, hyperparameter optimization or alternative cross-validation experiments were conducted as part of the post-presentation revision.
 
-I acknowledge that AI-generated material may contain errors and that successful code execution alone does not establish analytical correctness. Generative AI is not treated as independent empirical evidence or a substitute for scholarly research. I accept responsibility for reviewing the submitted methodology, code, results, interpretations, figures and references, including verification of AI-assisted literature information against original sources.
+Throughout the project, I executed the analytical notebooks locally, reviewed analytical outputs, investigated technical issues and evaluated methodological decisions. Supporting evidence of this work includes validation reports, analytical exports, notebook execution records and version-control documentation.
 
-I understand that disclosure does not replace compliance with applicable CIND820 course-specific permissions and Toronto Metropolitan University Policy 60. I remain responsible for ensuring that the final submission accurately represents my knowledge and understanding.
+I acknowledge that AI-generated material may contain errors, that successful code execution does not independently establish analytical correctness, and that generative AI does not constitute independent empirical or scholarly evidence. I retain responsibility for the accuracy, integrity and interpretation of the submitted methodology, code, results, figures and references, including the verification of AI-assisted literature information against original sources.
+
+This declaration does not replace compliance with CIND820 course-specific permissions or Toronto Metropolitan University Policy 60 — Academic Integrity (Toronto Metropolitan University, 2026). I remain responsible for ensuring that the submission accurately reflects my knowledge, understanding and contribution to the project.
 
 This repository declaration supplements the formal author declaration presented in Section 9.5 of the final academic report.
 

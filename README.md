@@ -4,9 +4,9 @@
 
 Toronto Metropolitan University
 
-Milestone 4 — Final Results and Report
+Milestones 4–5 — Final Results, Report and Presentation
 
-**Project status:** Final academic report submitted on December 15, 2026. Controlled analytical execution and technical verification have been completed within the documented reference environment. Final repository verification and administrative project closeout are in progress.
+**Project status:** Analytical development and controlled technical verification are complete. The original academic report was submitted on December 15, 2026, and revised on December 16, 2026, following feedback received during the Milestone 5 presentation. The repository documents the final analytical methodology, results, reproducibility evidence and methodological limitations.
 
 ## 1. Project overview
 
@@ -219,10 +219,30 @@ to be derived from training data, with fold-specific
 thresholds derived from each cross-validation training
 partition.
 
+The machine learning target is a rule-derived, discrete binary 
+categorical variable measured on a nominal scale. Class 
+labels of 0 and 1 represent non-gap and growth–transit gap 
+classifications, respectively.
+
+Five-fold cross-validation was selected to balance training 
+sample availability, validation partition size, minority-class 
+representation and computational requirements. Ten-fold 
+cross-validation was not experimentally evaluated, and no 
+claim of empirical superiority is made.
+
+The supplementary machine learning analysis evaluates the 
+reproducibility of the analytical screening classification 
+rather than independently observed transit demand.
+
 Preprocessing, model fitting and decision-threshold
 selection must not use held-out evaluation observations.
 
-The final evaluation uses a CTUID-sorted unstratified outer split (seed 42), 112 training and 38 holdout tracts, five shuffled random folds and five geographic groups within outer training. Balanced and unweighted logistic regression and random forest are compared with a majority dummy. Default estimator decisions are used without threshold tuning.
+The final evaluation uses a CTUID-sorted unstratified outer 
+split (seed 42), 112 training and 38 holdout tracts, five 
+shuffled random folds and five geographic groups within outer 
+training. Balanced and unweighted logistic regression and 
+random forest are compared with a majority dummy. Default 
+estimator decisions are used without threshold tuning.
 
 ## 6. Repository structure
 
@@ -289,8 +309,11 @@ git clone https://github.com/DrakenBake/hamilton-transit-accessibility.git
 cd hamilton-transit-accessibility
 ```
 
-Repository access requires authorization while the
-repository remains private.
+The repository is publicly accessible. 
+Some original source datasets and historical analytical 
+artifacts may not be distributed because of licensing, 
+privacy or redistribution considerations. Consult the dataset 
+source registry before attempting to reproduce the analytical workflow.
 
 ### 8.2 Create a Python environment
 
@@ -439,7 +462,7 @@ Milestone 4 dimensions.
 
 | Dimension | Evaluation focus |
 | --- | --- |
-| Effectiveness | Balanced accuracy, precision, recall, F1 and average precision |
+| Effectiveness | Accuracy, balanced accuracy, precision, recall, F1 and average precision |
 | Efficiency | Model fitting time, prediction time and computational resource measurements |
 | Stability | Cross-validation variability and geographic validation |
 | Interpretability | Feature importance, proxy relationships and actionability |
@@ -485,7 +508,7 @@ The primary 400 m catchment yields 96 tracts with positive departures; 600 m and
 | Random forest, balanced | 0.482 | 0.467 | 0.294 | 1180.22 |
 | Random forest, unweighted | 0.425 | 0.267 | 0.200 | 878.34 |
 
-The ML champion has holdout AP 1.000 but recall 0.000 (three false negatives). Its mean CV AP standard deviation is 0.318; the small AP advantage over balanced logistic regression does not establish statistical superiority. Balanced logistic regression is an operational alternative for investigation, not a retrospectively selected champion. Feature importance is variable across folds and is not causal. Geographic mean and pooled AP give different rankings. No independent ground truth is available.
+The ML champion has holdout AP 1.000 but recall 0.000 (three false negatives). Its cross-validation AP standard deviation is 0.318; the small AP advantage over balanced logistic regression does not establish statistical superiority. Balanced logistic regression is an operational alternative for investigation, not a retrospectively selected champion. Feature importance is variable across folds and is not causal. Geographic mean and pooled AP give different rankings. No independent ground truth is available.
 
 Latest deterministic median execution times are 1.242 ms (A) and 1.947 ms (B), with peak measured Python memory 6.403 and 8.162 KiB respectively. ML timings use five fits and 100 predictions; Python memory measurements do not represent total process memory.
 
@@ -567,6 +590,8 @@ The author executed the analytical notebooks locally and participated in reviewi
 
 Generative AI assistance does not constitute independent empirical or scholarly evidence. The author remains responsible for the accuracy, integrity and interpretation of the submitted work.
 
+Following the Milestone 5 presentation, ChatGPT supported the review and refinement of technical documentation addressing methodological questions raised during the presentation. These revisions expanded the explanation of the established analytical methodology without changing the underlying implementation, model configurations, evaluation results or champion model selection.
+
 The submitted final report contains the mandatory Generative AI declaration. Further details are provided in the [GenAI declaration](docs/genai_declaration.md).
 
 Disclosure does not replace compliance with CIND820 course-specific permissions or Toronto Metropolitan University Policy 60 — Academic Integrity.
@@ -601,27 +626,31 @@ or all repository contents.
 | Shared configuration | Final settings documented; exhaustive adoption unverified |
 | Controlled analytical execution | 13/13 authoritative notebooks completed |
 | Independent fresh-environment reproduction | Not tested |
-| Final academic report | Submitted December 15, 2026 |
+| Original Milestone 4 academic report | Submitted December 15, 2026 |
+| Milestone 5 presentation | Complete |
+| Post-presentation report revision | Completed December 16, 2026 |
+| Revised final academic report | Submitted December 16, 2026 |
 | Video submission | Pending confirmation |
+| Repository visibility | Public |
 | Final GitHub repository verification | In progress |
 | Academic evaluation | Awaiting results |
 
-The analytical results and submitted report are preserved as the final academic submission.
-Subsequent analytical changes should be documented separately as post-submission development.
+The final analytical implementation, results and academic reports are preserved for research traceability. Subsequent analytical changes should be documented separately as post-submission development.
 
 ## 18. Final academic report
 
-The final Hamilton Transit Accessibility report was submitted on December 15, 2026,
-in fulfilment of the CIND820 Milestone 4 reporting requirements.
+The original Hamilton Transit Accessibility report was submitted on December 15, 2026, in fulfilment of the CIND820 Milestone 4 reporting requirements.
 
-The report documents the research findings, analytical methodology,
-model evaluation, stakeholder implications, ethical considerations,
-reproducibility evidence and mandatory Generative AI declaration.
+Following feedback received during the Milestone 5 presentation, the final report was revised on December 16, 2026, to provide additional methodological explanations, technical justification and supporting documentation.
 
-The submitted final academic report is preserved in the private project repository:
+The revisions addressed target variable construction, statistical data types, predictor selection, preprocessing, cross-validation design, classification algorithms, class weighting, evaluation metrics, champion model interpretation and methodological limitations.
 
-- [Final Hamilton Transit Accessibility Report (DOCX)](docs/final_report/CIND820-500468016_Wendo_Muange_Final_Report_Dec152026.docx)
+The underlying analytical implementation, model configurations, evaluation results and champion model selection remained unchanged.
 
-The archived report corresponds to the academic submission dated December
-15, 2026. Subsequent analytical or methodological changes are not
-incorporated into this preserved submission.
+### Current final report
+
+- [Final Hamilton Transit Accessibility Report (PDF)](docs/final_report/Hamilton_Transit_Accessibility_Final_Report.pdf)
+
+The original December 15, 2026 academic submission is retained separately for historical and academic traceability.
+
+Further information regarding generative AI assistance is provided in the [Generative AI Declaration](docs/genai_declaration.md).
